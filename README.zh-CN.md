@@ -11,6 +11,8 @@
 
 **猫包是怎么来的。** 作者在移植一款叫 Consed 的生物信息软件（做 DNA 序列收尾的），它也用 Motif，本来打算移植到 Qt 6 就收手。后来想到：能不能用微软的编译器（MSVC）直接编 Motif，连 X server 都不要？缺什么就补什么，一路补下来就成了猫包。Consed 是学术授权，不能公开展示；XEphem 是开源的，也用 Motif，所以选它来展示猫包能做什么。
 
+作者还把 Vital 合成器搬到了 Qt 6。Vital 是用 JUCE 写的，JUCE 有而 Qt 没有的东西，就让 Claude 用 C++17 实现出来，这就是 `cowkit_juce`。然后就一发不可收拾了：下一步想把纯 Win32 程序直接搬到 Linux 和安卓，不用 Wine。这就是 `cowkit_winapi`，现在正在补 Win32 的 API。
+
 **猫包 CowKit**（MIT）收的是别的界面库和系统有、而你手上这套没有的东西。0.38.00 就在这个仓库里：[`third_party/cowkit_0.38.00`](third_party/cowkit_0.38.00/README.zh-CN.md)，它自己的仓库是 [forrestcowcat/cowkit](https://github.com/forrestcowcat/cowkit)。
 
 | 部分 | 能干什么 | XEphem 用在哪 |

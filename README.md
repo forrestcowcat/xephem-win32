@@ -40,6 +40,8 @@ Porting old programs leaves behind code that other ports can use. It is collecte
 
 **How CowKit came about.** The author was porting Consed, a bioinformatics program for finishing DNA sequences that also uses Motif, and meant to stop once it ran on Qt 6. Then came another idea: build Motif itself with Microsoft's compiler (MSVC), with no X server at all. The pieces that were missing for that were written one after another, and they grew into CowKit. Consed has an academic license, so that work cannot be shown in public. XEphem is open source and uses Motif too, so it was chosen to show what CowKit can do.
 
+The author also moved the Vital synthesizer to Qt 6. Vital is built on JUCE, and what JUCE has and Qt lacks was written in C++17 with Claude; that is `cowkit_juce`. After that there was no stopping. The next goal is to take native Win32 programs straight to Linux and Android, without Wine. That is `cowkit_winapi`, and the missing Win32 functions are being added now.
+
 **CowKit** (猫包, "cat bag", MIT) holds what other toolkits and systems have and yours does not. Version 0.38.00 is in this repository, in [`third_party/cowkit_0.38.00`](third_party/cowkit_0.38.00/README.md), and its own repository is [forrestcowcat/cowkit](https://github.com/forrestcowcat/cowkit).
 
 | Part | What it can do | In XEphem |
