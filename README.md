@@ -38,6 +38,8 @@ On Windows, CowKit's POSIX prelude (`cowkit_posix/prelude`) is force-included in
 
 Porting old programs leaves behind code that other ports can use. It is collected in two packages by the same author.
 
+**How CowKit came about.** The author was porting Consed, a bioinformatics program for finishing DNA sequences that also uses Motif, and meant to stop once it ran on Qt 6. Then came another idea: build Motif itself with Microsoft's compiler (MSVC), with no X server at all. The pieces that were missing for that were written one after another, and they grew into CowKit. Consed has an academic license, so that work cannot be shown in public. XEphem is open source and uses Motif too, so it was chosen to show what CowKit can do.
+
 **CowKit** (猫包, "cat bag", MIT) holds what other toolkits and systems have and yours does not. Version 0.38.00 is in this repository, in [`third_party/cowkit_0.38.00`](third_party/cowkit_0.38.00/README.md), and its own repository is [forrestcowcat/cowkit](https://github.com/forrestcowcat/cowkit).
 
 | Part | What it can do | In XEphem |
