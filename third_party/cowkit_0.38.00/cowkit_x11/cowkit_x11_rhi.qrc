@@ -1,0 +1,13 @@
+<!-- CowKit 0.37.7 (requested by Forrest Cowcat): cowkit_x11's QRhi presenter shaders (qt/rhi/make_shaders.sh) -->
+<RCC>
+    <qresource prefix="/cowkit_x11/rhi">
+        <file alias="present.vert.qsb">qt/rhi/present.vert.qsb</file>
+        <file alias="present.frag.qsb">qt/rhi/present.frag.qsb</file>
+        <!-- 0.37.35.08: the HDR window's of Consed's Qt line (cowkit_originals/rhi), as it is -->
+        <file alias="hdr.frag.qsb">qt/rhi/rhiHdr_qt.frag.qsb</file>
+        <!-- 0.37.35.17: "drawn by the GPU" (qt/rhidraw_qt.cpp) -->
+        <file alias="shape.vert.qsb">qt/rhi/shape.vert.qsb</file>
+        <file alias="shape.frag.qsb">qt/rhi/shape.frag.qsb</file>
+        <file alias="sprite.frag.qsb">qt/rhi/sprite.frag.qsb</file>
+    </qresource>
+</RCC>

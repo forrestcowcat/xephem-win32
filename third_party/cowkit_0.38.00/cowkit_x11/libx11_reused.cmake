@@ -1,0 +1,146 @@
+# CowKit 0.37.4 (requested by Forrest Cowcat): the libX11 files cowkit_x11 builds as they are (130; 132 since 0.37.14: + SetPMask.c, SetTile.c).
+# None of them sends a request to an X server (Consed's tools/xlib_closure.py found them in 3b-M1;
+# FreeEData.c and SetBack.c added for cowkit_x11 and x3btest).  Every other libX11 file that a
+# Motif / Xt program needs is replaced by cowkit_x11/Xlib/*.cpp, one for one.
+# Paths are relative to COWKIT_X11_LIBX11_DIR (a libX11 tree laid out as VcXsrv's / Consed's
+# third_party/x11: include/, generated/, libX11/src/, libX11/modules/).  Moved here from the
+# Consed 29 Motif tree's CMakeLists.txt (qt3b_m5_04), same files, same per-file defines:
+#   COWKIT_X11_LIBX11_CORE: X11_t TRANS_CLIENT     COWKIT_X11_LIBX11_XIM: XIM_t TRANS_CLIENT
+set(COWKIT_X11_LIBX11_CORE
+    libX11/src/Context.c
+    libX11/src/CrBFData.c
+    libX11/src/CrPFBData.c
+    libX11/src/Cursor.c
+    libX11/src/Depths.c
+    libX11/src/DisName.c
+    libX11/src/ErrDes.c
+    libX11/src/FSWrap.c
+    libX11/src/FilterEv.c
+    libX11/src/Flush.c
+    libX11/src/FreeEData.c
+    libX11/src/GCMisc.c
+    libX11/src/GetDflt.c
+    libX11/src/GetFProp.c
+    libX11/src/GetGCVals.c
+    libX11/src/GetNrmHint.c
+    libX11/src/GetRGBCMap.c
+    libX11/src/GetWMCMapW.c
+    libX11/src/Iconify.c
+    libX11/src/ImUtil.c
+    libX11/src/InitExt.c
+    libX11/src/KeyBind.c
+    libX11/src/KeysymStr.c
+    libX11/src/Misc.c
+    libX11/src/OCWrap.c
+    libX11/src/OMWrap.c
+    libX11/src/ParseCmd.c
+    libX11/src/ParseGeom.c
+    libX11/src/PolyReg.c
+    libX11/src/PropAlloc.c
+    libX11/src/PutBEvent.c
+    libX11/src/Quarks.c
+    libX11/src/RdBitF.c
+    libX11/src/Region.c
+    libX11/src/RegstFlt.c
+    libX11/src/ScrResStr.c
+    libX11/src/SetBack.c
+    libX11/src/SetClOrig.c
+    libX11/src/SetFore.c
+    libX11/src/SetFunc.c
+    libX11/src/SetPMask.c   # [patched] 0.37.14, requested by Forrest Cowcat: XSetPlaneMask (found missing by tests/xfilltest.c)
+    libX11/src/SetHints.c
+    libX11/src/SetLStyle.c
+    libX11/src/SetLocale.c
+    libX11/src/SetNrmHint.c
+    libX11/src/SetRGBCMap.c
+    libX11/src/SetTSOrig.c
+    libX11/src/SetTile.c    # [patched] 0.37.14: XSetTile (likewise; only GC state, the request goes nowhere)
+    libX11/src/SetTxtProp.c
+    libX11/src/SetWMCMapW.c
+    libX11/src/SetWMProto.c
+    libX11/src/StBytes.c
+    libX11/src/StName.c
+    libX11/src/StrKeysym.c
+    libX11/src/Synchro.c
+    libX11/src/TextExt.c
+    libX11/src/TextExt16.c
+    libX11/src/TextToStr.c
+    libX11/src/VisUtil.c
+    libX11/src/WMGeom.c
+    libX11/src/WMProps.c
+    libX11/src/Withdraw.c
+    libX11/src/Xrm.c
+    libX11/src/evtomask.c
+    libX11/src/imConv.c
+    libX11/src/locking.c
+    libX11/src/reallocarray.c
+)
+set(COWKIT_X11_LIBX11_XIM
+    libX11/modules/im/ximcp/imCallbk.c
+    libX11/modules/im/ximcp/imDefFlt.c
+    libX11/modules/im/ximcp/imDefIc.c
+    libX11/modules/im/ximcp/imDefIm.c
+    libX11/modules/im/ximcp/imDefLkup.c
+    libX11/modules/im/ximcp/imDispch.c
+    libX11/modules/im/ximcp/imEvToWire.c
+    libX11/modules/im/ximcp/imExten.c
+    libX11/modules/im/ximcp/imImSw.c
+    libX11/modules/im/ximcp/imInsClbk.c
+    libX11/modules/im/ximcp/imInt.c
+    libX11/modules/im/ximcp/imLcFlt.c
+    libX11/modules/im/ximcp/imLcGIc.c
+    libX11/modules/im/ximcp/imLcIc.c
+    libX11/modules/im/ximcp/imLcIm.c
+    libX11/modules/im/ximcp/imLcLkup.c
+    libX11/modules/im/ximcp/imLcPrs.c
+    libX11/modules/im/ximcp/imLcSIc.c
+    libX11/modules/im/ximcp/imRm.c
+    libX11/modules/im/ximcp/imRmAttr.c
+    libX11/modules/im/ximcp/imThaiFlt.c
+    libX11/modules/im/ximcp/imThaiIc.c
+    libX11/modules/im/ximcp/imThaiIm.c
+    libX11/modules/im/ximcp/imTrX.c
+    libX11/modules/im/ximcp/imTrans.c
+    libX11/modules/im/ximcp/imTransR.c
+)
+set(COWKIT_X11_LIBX11_OTHER
+    libX11/modules/lc/Utf8/lcUTF8Load.c
+    libX11/modules/lc/def/lcDefConv.c
+    libX11/modules/lc/gen/lcGenConv.c
+    libX11/modules/om/generic/omDefault.c
+    libX11/modules/om/generic/omGeneric.c
+    libX11/modules/om/generic/omImText.c
+    libX11/modules/om/generic/omText.c
+    libX11/modules/om/generic/omTextEsc.c
+    libX11/modules/om/generic/omTextExt.c
+    libX11/modules/om/generic/omTextPer.c
+    libX11/modules/om/generic/omXChar.c
+    libX11/src/xkb/XKBAlloc.c
+    libX11/src/xkb/XKBBind.c
+    libX11/src/xkb/XKBCvt.c
+    libX11/src/xkb/XKBGAlloc.c
+    libX11/src/xkb/XKBMAlloc.c
+    libX11/src/xkb/XKBMisc.c
+    libX11/src/xlibi18n/ICWrap.c
+    libX11/src/xlibi18n/IMWrap.c
+    libX11/src/xlibi18n/imKStoUCS.c
+    libX11/src/xlibi18n/lcCT.c
+    libX11/src/xlibi18n/lcCharSet.c
+    libX11/src/xlibi18n/lcConv.c
+    libX11/src/xlibi18n/lcDB.c
+    libX11/src/xlibi18n/lcFile.c
+    libX11/src/xlibi18n/lcGeneric.c
+    libX11/src/xlibi18n/lcInit.c
+    libX11/src/xlibi18n/lcPrTxt.c
+    libX11/src/xlibi18n/lcPubWrap.c
+    libX11/src/xlibi18n/lcPublic.c
+    libX11/src/xlibi18n/lcRM.c
+    libX11/src/xlibi18n/lcStd.c
+    libX11/src/xlibi18n/lcTxtPr.c
+    libX11/src/xlibi18n/lcUTF8.c
+    libX11/src/xlibi18n/lcUtil.c
+    libX11/src/xlibi18n/lcWrap.c
+    libX11/src/xlibi18n/mbWrap.c
+    libX11/src/xlibi18n/wcWrap.c
+    libX11/src/xlibi18n/xim_trans.c
+)

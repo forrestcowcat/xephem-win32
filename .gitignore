@@ -1,0 +1,4 @@
+# build folders and what deploy/deploy_win.cmd makes
+/build*/
+/dist/
+/*.log

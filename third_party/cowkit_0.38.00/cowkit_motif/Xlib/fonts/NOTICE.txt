@@ -1,0 +1,7 @@
+CowKit9x15.ttf and CowKit7x13B.ttf are TrueType copies of X's misc-fixed bitmap fonts 9x15 and
+7x13B (Latin-1 only), made with tools/bdf2ttf.py (tools/move_from_consed/move_fonts.py says
+how).  Their glyphs are not Forrest Cowcat's work and are not under CowKit's MIT licence; they
+are public domain, and he chose to keep them in CowKit (2026-12-01), so that whoever moves an X
+program to Qt can use them.  The X fonts' own notice, kept in each font (name ID 0):
+
+    Public domain font.  Share and enjoy.

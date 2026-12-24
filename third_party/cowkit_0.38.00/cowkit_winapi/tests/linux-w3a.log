@@ -1,0 +1,187 @@
+=== out offscreen ===
+Test project out
+    Start 1: emptywin
+1/5 Test #1: emptywin .........................   Passed    0.01 sec
+    Start 2: msgtrace
+2/5 Test #2: msgtrace .........................   Passed    0.04 sec
+    Start 3: gditest
+3/5 Test #3: gditest ..........................   Passed    0.06 sec
+    Start 4: qt_smoke
+4/5 Test #4: qt_smoke .........................   Passed    0.03 sec
+    Start 5: hellowin
+5/5 Test #5: hellowin .........................   Passed    0.17 sec
+
+100% tests passed out of 5
+
+Total Test time (real) =   0.32 sec
+=== san offscreen ===
+Test project san
+    Start 1: emptywin
+1/5 Test #1: emptywin .........................   Passed    0.02 sec
+    Start 2: msgtrace
+2/5 Test #2: msgtrace .........................   Passed    0.08 sec
+    Start 3: gditest
+3/5 Test #3: gditest ..........................   Passed    0.18 sec
+    Start 4: qt_smoke
+4/5 Test #4: qt_smoke .........................   Passed    0.12 sec
+    Start 5: hellowin
+5/5 Test #5: hellowin .........................   Passed    0.22 sec
+
+100% tests passed out of 5
+
+Total Test time (real) =   0.61 sec
+=== desk offscreen ===
+Test project desk
+    Start 1: emptywin
+1/8 Test #1: emptywin .........................   Passed    0.02 sec
+    Start 2: msgtrace
+2/8 Test #2: msgtrace .........................   Passed    0.11 sec
+    Start 3: gditest
+3/8 Test #3: gditest ..........................   Passed    0.11 sec
+    Start 4: qt_smoke
+4/8 Test #4: qt_smoke .........................   Passed    0.83 sec
+    Start 5: hellowin
+5/8 Test #5: hellowin .........................   Passed    0.23 sec
+    Start 6: touch_1
+6/8 Test #6: touch_1 ..........................   Passed    0.76 sec
+    Start 7: touch_1.25
+7/8 Test #7: touch_1.25 .......................   Passed    0.76 sec
+    Start 8: touch_2
+8/8 Test #8: touch_2 ..........................   Passed    0.80 sec
+
+100% tests passed out of 8
+
+Total Test time (real) =   3.62 sec
+=== dasan offscreen ===
+Test project dasan
+    Start 1: emptywin
+1/8 Test #1: emptywin .........................   Passed    0.02 sec
+    Start 2: msgtrace
+2/8 Test #2: msgtrace .........................   Passed    0.21 sec
+    Start 3: gditest
+3/8 Test #3: gditest ..........................   Passed    0.14 sec
+    Start 4: qt_smoke
+4/8 Test #4: qt_smoke .........................   Passed    0.82 sec
+    Start 5: hellowin
+5/8 Test #5: hellowin .........................   Passed    0.25 sec
+    Start 6: touch_1
+6/8 Test #6: touch_1 ..........................   Passed    0.80 sec
+    Start 7: touch_1.25
+7/8 Test #7: touch_1.25 .......................   Passed    0.81 sec
+    Start 8: touch_2
+8/8 Test #8: touch_2 ..........................   Passed    0.81 sec
+
+100% tests passed out of 8
+
+Total Test time (real) =   3.88 sec
+=== dsan offscreen ===
+Test project dsan
+    Start 1: emptywin
+1/8 Test #1: emptywin .........................   Passed    0.02 sec
+    Start 2: msgtrace
+2/8 Test #2: msgtrace .........................***Failed    0.07 sec
+This plugin does not support propagateSizeHints()
+kit/cowkit_originals/android/androidDesktop_qt.cpp:465:36: runtime error: downcast of address 0x504000003b50 which does not point to an object of type 'QMdiSubWindow'
+0x504000003b50: note: object is of type 'QMainWindow'
+ 00 00 00 00  30 00 99 9c 98 7f 00 00  80 0f 00 00 60 51 00 00  e8 01 99 9c 98 7f 00 00  00 00 be be
+              ^~~~~~~~~~~~~~~~~~~~~~~
+              vptr for 'QMainWindow'
+
+    Start 3: gditest
+3/8 Test #3: gditest ..........................***Failed    0.09 sec
+This plugin does not support propagateSizeHints()
+kit/cowkit_originals/android/androidDesktop_qt.cpp:465:36: runtime error: downcast of address 0x504000003850 which does not point to an object of type 'QMdiSubWindow'
+0x504000003850: note: object is of type 'QMainWindow'
+ 00 00 00 00  30 00 99 85 cb 7f 00 00  80 0f 00 00 60 51 00 00  e8 01 99 85 cb 7f 00 00  00 00 be be
+              ^~~~~~~~~~~~~~~~~~~~~~~
+              vptr for 'QMainWindow'
+
+    Start 4: qt_smoke
+4/8 Test #4: qt_smoke .........................***Failed    0.08 sec
+This plugin does not support propagateSizeHints()
+kit/cowkit_originals/android/androidDesktop_qt.cpp:465:36: runtime error: downcast of address 0x504000003790 which does not point to an object of type 'QMdiSubWindow'
+0x504000003790: note: object is of type 'QMainWindow'
+ 00 00 00 00  30 00 79 66 87 7f 00 00  80 0f 00 00 60 51 00 00  e8 01 79 66 87 7f 00 00  00 00 be be
+              ^~~~~~~~~~~~~~~~~~~~~~~
+              vptr for 'QMainWindow'
+
+    Start 5: hellowin
+5/8 Test #5: hellowin .........................***Failed    0.09 sec
+This plugin does not support propagateSizeHints()
+kit/cowkit_originals/android/androidDesktop_qt.cpp:465:36: runtime error: downcast of address 0x5040000036d0 which does not point to an object of type 'QMdiSubWindow'
+0x5040000036d0: note: object is of type 'QMainWindow'
+ 00 00 00 00  30 00 59 a4 1e 7f 00 00  80 0f 00 00 60 51 00 00  e8 01 59 a4 1e 7f 00 00  00 00 be be
+              ^~~~~~~~~~~~~~~~~~~~~~~
+              vptr for 'QMainWindow'
+
+    Start 6: touch_1
+6/8 Test #6: touch_1 ..........................***Failed    0.08 sec
+This plugin does not support propagateSizeHints()
+kit/cowkit_originals/android/androidDesktop_qt.cpp:465:36: runtime error: downcast of address 0x504000003750 which does not point to an object of type 'QMdiSubWindow'
+0x504000003750: note: object is of type 'QMainWindow'
+ 00 00 00 00  30 00 99 b0 be 7f 00 00  80 0f 00 00 60 51 00 00  e8 01 99 b0 be 7f 00 00  00 00 be be
+              ^~~~~~~~~~~~~~~~~~~~~~~
+              vptr for 'QMainWindow'
+
+    Start 7: touch_1.25
+7/8 Test #7: touch_1.25 .......................***Failed    0.06 sec
+This plugin does not support propagateSizeHints()
+kit/cowkit_originals/android/androidDesktop_qt.cpp:465:36: runtime error: downcast of address 0x504000003750 which does not point to an object of type 'QMdiSubWindow'
+0x504000003750: note: object is of type 'QMainWindow'
+ 00 00 00 00  30 00 d9 76 e8 7f 00 00  80 0f 00 00 60 51 00 00  e8 01 d9 76 e8 7f 00 00  00 00 be be
+              ^~~~~~~~~~~~~~~~~~~~~~~
+              vptr for 'QMainWindow'
+
+    Start 8: touch_2
+8/8 Test #8: touch_2 ..........................***Failed    0.08 sec
+This plugin does not support propagateSizeHints()
+kit/cowkit_originals/android/androidDesktop_qt.cpp:465:36: runtime error: downcast of address 0x504000003750 which does not point to an object of type 'QMdiSubWindow'
+0x504000003750: note: object is of type 'QMainWindow'
+ 00 00 00 00  30 00 19 a4 5a 7f 00 00  80 0f 00 00 60 51 00 00  e8 01 19 a4 5a 7f 00 00  00 00 be be
+              ^~~~~~~~~~~~~~~~~~~~~~~
+              vptr for 'QMainWindow'
+
+
+13% tests passed, 7 tests failed out of 8
+
+Total Test time (real) =   0.57 sec
+
+The following tests FAILED:
+	  2 - msgtrace (Failed)
+	  3 - gditest (Failed)
+	  4 - qt_smoke (Failed)
+	  5 - hellowin (Failed)
+	  6 - touch_1 (Failed)
+	  7 - touch_1.25 (Failed)
+	  8 - touch_2 (Failed)
+Errors while running CTest
+=== UBSan continue (not a clean pass) ===
+2: kit/cowkit_originals/android/androidDesktop_qt.cpp:465:36: runtime error: downcast of address 0x504000003b50 which does not point to an object of type 'QMdiSubWindow'
+2: PASS msgtrace
+3: kit/cowkit_originals/android/androidDesktop_qt.cpp:465:36: runtime error: downcast of address 0x504000003850 which does not point to an object of type 'QMdiSubWindow'
+3: PASS gditest
+4: kit/cowkit_originals/android/androidDesktop_qt.cpp:465:36: runtime error: downcast of address 0x504000003790 which does not point to an object of type 'QMdiSubWindow'
+4: PASS title drag + coordinates
+4: PASS direct touch tap + long press
+4: PASS touchpad two-finger wheel
+4: PASS qt_smoke
+5: kit/cowkit_originals/android/androidDesktop_qt.cpp:465:36: runtime error: downcast of address 0x5040000036d0 which does not point to an object of type 'QMdiSubWindow'
+6: kit/cowkit_originals/android/androidDesktop_qt.cpp:465:36: runtime error: downcast of address 0x504000003750 which does not point to an object of type 'QMdiSubWindow'
+6: PASS title drag + coordinates
+6: PASS direct touch tap + long press
+6: PASS touchpad two-finger wheel
+6: PASS qt_smoke
+7: kit/cowkit_originals/android/androidDesktop_qt.cpp:465:36: runtime error: downcast of address 0x504000003750 which does not point to an object of type 'QMdiSubWindow'
+7: PASS title drag + coordinates
+7: PASS direct touch tap + long press
+7: PASS touchpad two-finger wheel
+7: PASS qt_smoke
+8: kit/cowkit_originals/android/androidDesktop_qt.cpp:465:36: runtime error: downcast of address 0x504000003750 which does not point to an object of type 'QMdiSubWindow'
+8: PASS title drag + coordinates
+8: PASS direct touch tap + long press
+8: PASS touchpad two-finger wheel
+8: PASS qt_smoke
+100% tests passed out of 8
+=== root ===
+[ 85%] Linking CXX static library libcowkit_winapi.a
+[100%] Built target cowkit_winapi

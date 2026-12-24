@@ -1,0 +1,70 @@
+# deploy.conf -- the settings of CowKit's deploy_linux.sh and deploy_msvc.ps1 (CowKit 0.16.12) for one
+# program.  Copy it
+# into the program's source folder as deploy.conf and change the values; it is read by the shell
+# (NAME="value"; a value may use one set above it, as $DEB_DEST below).
+
+# the program file (built in the source folder: ./myapp) -- needed
+PROG="myapp"
+# the version: written here, or read from a qmake .pro file's "VERSION = ..." line
+VERSION="1.0.0"
+#PRO_FILE="myapp.pro"
+# the menu entry's name and its tooltip -- APP_NAME is needed; APP_SHORT: the name in the
+# messages of the Windows .bat (default: PROG)
+APP_NAME="My App"
+APP_COMMENT="What My App does"
+APP_SHORT="myapp"
+# copied into the package as README.txt, and the menu icon (PNG) of the .deb; both optional
+README="README.md"
+ICON="myapp.png"
+
+# a home folder the program keeps beside it (its helper programs in bin/, its data in lib/):
+# bundled with -c DIR (or the folder the variable names); the program to start then sets the
+# variable to the bundled copy, puts its bin/ first on the PATH and sets each NAME=file in
+# HOME_FILE_VARIABLES (relative to the folder) when the file is there.  Leave empty for none.
+HOME_FOLDER=""
+HOME_VARIABLE=""
+HOME_FILE_VARIABLES=""
+#HOME_FOLDER="myapp_home"
+#HOME_VARIABLE="MYAPP_HOME"
+#HOME_FILE_VARIABLES="MYAPP_SETTINGS=lib/settings.dat MYAPP_DATA=lib/data.bin"
+
+# a second kind of build of the same program: when the program file has this text in it, the
+# package's name gets the suffix (e.g. a build without the GPU parts)
+VARIANT_MARKER=""
+VARIANT_SUFFIX=""
+
+# the .deb (-d): package name, where it installs, who made it, its section and menu categories,
+# and its description (the first line is the summary; the lines under it are the long text)
+DEB_PACKAGE="myapp"
+DEB_DEST="/opt/myapp"
+DEB_MAINTAINER="Your Name <you@example.com>"
+DEB_SECTION="misc"
+DEB_CATEGORIES="Utility;"
+DEB_DESCRIPTION="My App, a Qt 6 program
+Installed in $DEB_DEST; start it with myapp or from the menu."
+# more packages to recommend (space between them), e.g. a font the program's buttons use
+DEB_RECOMMENDS_EXTRA=""
+# more packages the .deb depends on (space between them; names only, no versions), for the
+# libraries that neither dpkg -S on this computer nor deploy_linux.sh's own table of package names
+# knows (the script lists them).  Not needed for the arm64 .deb of a Qt 6 program made on an
+# x86_64 computer: the table has the libraries Qt 6 and its plugins use.
+DEB_DEPENDS_EXTRA=""
+
+# ---- Windows (deploy_msvc.ps1 and its installer, app.iss)
+# the exe the build makes (default: release\<PROG>.exe, a qmake build; CMake: e.g. build\myapp.exe)
+WIN_EXE="build\myapp.exe"
+# Qt plugin folders to add when windeployqt leaves them out (space between them)
+WIN_PLUGIN_DIRS="tls"
+# "yes": the .exe in the home folder's bin\ also go next to the program
+WIN_HOME_EXES_NEXT_TO_EXE=""
+# licenses to put in licenses\: source=name.txt (source relative to the source folder)
+WIN_LICENSES="LICENSE=myapp.txt"
+# the installer (-s): its AppId (a GUID of the program's own, made once, e.g. with
+# [guid]::NewGuid() in PowerShell; "{{" is how Inno Setup writes "{"), the folder under Program
+# Files, the publisher, what Windows' list of programs shows after the name and version
+# (optional), and files an older version left in the program folder (removed; up to four)
+WIN_APP_ID="{{00000000-0000-0000-0000-000000000000}"
+WIN_APP_DIR="MyApp"
+WIN_PUBLISHER="Your Name"
+WIN_APP_VERNAME=""
+WIN_INSTALL_DELETE=""

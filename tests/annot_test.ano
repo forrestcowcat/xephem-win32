@@ -1,0 +1,32 @@
+<Annotations>
+  <annotation hide='0' window='JupiterMap' textdx='-90' textdy='-40' linedx='-45' linedy='-20' clientarg='0' worldx='2' worldy='-1.5'>
+    Jupiter &amp; moons
+  </annotation>
+  <annotation hide='0' window='JupiterTop' textdx='30' textdy='25' linedx='15' linedy='12' clientarg='0' worldx='3' worldy='2'>
+    top &lt;view>
+  </annotation>
+  <annotation hide='0' window='MarsMap' textdx='40' textdy='-60' linedx='20' linedy='-30' clientarg='0' worldx='0.2' worldy='4.6'>
+    on Mars
+  </annotation>
+  <annotation hide='0' window='MoonMap' textdx='-70' textdy='50' linedx='-35' linedy='25' clientarg='0' worldx='0.3' worldy='-0.4'>
+    Moon spot
+  </annotation>
+  <annotation hide='0' window='EarthMap' textdx='30' textdy='-50' linedx='15' linedy='-25' clientarg='0' worldx='0.7' worldy='-1.5'>
+    Chicago &amp; co
+  </annotation>
+  <annotation hide='1' window='EarthMap' textdx='30' textdy='50' linedx='15' linedy='25' clientarg='0' worldx='0.2' worldy='-1'>
+    hidden one
+  </annotation>
+  <annotation hide='0' window='SolSysMap' textdx='40' textdy='40' linedx='20' linedy='20' clientarg='0' worldx='200' worldy='150'>
+    pixels here
+  </annotation>
+  <annotation hide='1' window='SkyMap' textdx='10' textdy='10' linedx='5' linedy='5' clientarg='0' worldx='0' worldy='0'>
+    hidden
+  </annotation>
+  <annotation hide='0' window='SkyMap' textdx='-60' textdy='-30' linedx='-30' linedy='-15' clientarg='1' worldx='1.2' worldy='1'>
+    Alt/Az mark
+  </annotation>
+  <annotation hide='0' window='SkyMap' textdx='50' textdy='30' linedx='25' linedy='15' clientarg='0' worldx='0.9' worldy='5'>
+    RA/Dec mark
+  </annotation>
+</Annotations>

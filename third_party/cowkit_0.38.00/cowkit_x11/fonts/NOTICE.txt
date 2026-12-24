@@ -1,0 +1,125 @@
+cowkit_x11's fonts ([patched] CowKit 0.37.17 (tier 3a-M6), requested by Forrest Cowcat): X's misc-fixed bitmap
+fonts, ISO 8859-1, as an X server has them -- compiled into cowkit_x11 (core/fontdata.inc, made from the
+BDFs here by bdf2glyphs.py) and drawn by cowkit_x11 itself (core/text.cpp), on every backend:
+
+    6x13-ISO8859-1.bdf    6x13   ("fixed")   -misc-fixed-medium-r-semicondensed--13-120-75-75-c-60-iso8859-1
+    6x10-ISO8859-1.bdf    6x10               -misc-fixed-medium-r-normal--10-100-75-75-c-60-iso8859-1
+    7x13-ISO8859-1.bdf    7x13               -misc-fixed-medium-r-normal--13-120-75-75-c-70-iso8859-1
+    7x13B-ISO8859-1.bdf   7x13B / 7x13bold   -misc-fixed-bold-r-normal--13-120-75-75-c-70-iso8859-1
+    8x13-ISO8859-1.bdf    8x13               -misc-fixed-medium-r-normal--13-120-75-75-c-80-iso8859-1
+    9x15-ISO8859-1.bdf    9x15               -misc-fixed-medium-r-normal--15-140-75-75-c-90-iso8859-1
+
+Made from X.Org's misc fonts in VcXsrv's font sources (xorg-server/fonts.src/misc/<name>.bdf) by X.Org's own
+tool, as X.Org builds its ISO 8859-1 fonts (fonts.src/misc/Makefile.am):
+
+    ucs2any <name>.bdf fonts.src/font-util/map-ISO8859-1 ISO8859-1
+
+Their glyphs are not Forrest Cowcat's work and are not under CowKit's MIT licence; they are public domain.
+The fonts' own notices (their COPYRIGHT property):
+
+    Public domain font.  Share and enjoy.                         (6x13, 7x13, 7x13B, 8x13, 9x15)
+    Public domain terminal emulator font.  Share and enjoy.       (6x10)
+
+(Until CowKit 0.37.16 this folder held TrueType copies of these fonts, CowKit*.ttf, drawn by the Qt backend.)
+
+----------------------------------------------------------------------------------------------------------
+[patched] CowKit 0.37.23.04, requested by Forrest Cowcat, found while porting XEphem (xephem-cpp17): the
+fonts XEphem's resources ask for, as an X server with X.Org's 75dpi and 100dpi fonts gives them (Xvfb,
+Ubuntu 24.04's font path, checked by tests/xfonttest.c with XEphem's own patterns):
+
+    lutRS10-ISO8859-1.bdf   -b&h-lucidatypewriter-medium-r-normal-sans-10-100-75-75-m-60-iso8859-1
+    lutRS12-ISO8859-1.bdf   -b&h-lucidatypewriter-medium-r-normal-sans-12-120-75-75-m-70-iso8859-1
+    helvR10-ISO8859-1.bdf   -adobe-helvetica-medium-r-normal--10-100-75-75-p-56-iso8859-1
+    helvB10-ISO8859-1.bdf   -adobe-helvetica-bold-r-normal--10-100-75-75-p-60-iso8859-1
+    timR10-ISO8859-1.bdf    -adobe-times-medium-r-normal--10-100-75-75-p-54-iso8859-1
+    timI14-ISO8859-1.bdf    -adobe-times-medium-i-normal--14-100-100-100-p-73-iso8859-1   (100 dpi timI10)
+    symb10-FontSpecific.bdf -adobe-symbol-medium-r-normal--10-100-75-75-p-61-adobe-fontspecific
+
+Made from Ubuntu 24.04's xfonts-75dpi / xfonts-100dpi 1:1.0.5 (X.Org's font-bh-lucidatypewriter-75dpi,
+font-adobe-75dpi, font-adobe-100dpi; the ISO 8859-1 PCFs X.Org builds with ucs2any, as for the misc ones)
+by pcf2bdf 1.07.  Their glyphs are not Forrest Cowcat's work, are not public domain and are not under
+CowKit's MIT licence: they keep their owners' notices, which follow as X.Org and Debian give them.
+Redistributing them (in source or compiled into cowkit_x11) needs these notices to go with it.
+
+== Adobe Helvetica, Times, Symbol (font-adobe-75dpi, font-adobe-100dpi) ==
+  Copyright 1984-1989, 1994 Adobe Systems Incorporated.
+  Copyright 1988, 1994 Digital Equipment Corporation.
+
+  Adobe is a trademark of Adobe Systems Incorporated which may be
+  registered in certain jurisdictions.
+  Permission to use these trademarks is hereby granted only in
+  association with the images described in this file.
+
+  Permission to use, copy, modify, distribute and sell this software
+  and its documentation for any purpose and without fee is hereby
+  granted, provided that the above copyright notices appear in all
+  copies and that both those copyright notices and this permission
+  notice appear in supporting documentation, and that the names of
+  Adobe Systems and Digital Equipment Corporation not be used in
+  advertising or publicity pertaining to distribution of the software
+  without specific, written prior permission.  Adobe Systems and
+  Digital Equipment Corporation make no representations about the
+  suitability of this software for any purpose.  It is provided "as
+  is" without express or implied warranty.
+
+== B&H LucidaTypewriter (font-bh-lucidatypewriter-75dpi: "Copyright Bigelow & Holmes 1986, 1985.") ==
+   X.Org's legal notice for the Bigelow & Holmes Lucida fonts:
+  This is the LEGAL NOTICE pertaining to the Lucida fonts from Bigelow & Holmes:
+
+  	NOTICE TO USER: The source code, including the glyphs or icons 
+  	forming a par of the OPEN LOOK TM Graphic User Interface, on this 
+  	tape and in these files is copyrighted under U.S. and international
+  	laws. Sun Microsystems, Inc. of Mountain View, California owns
+  	the copyright and has design patents pending on many of the icons. 
+  	AT&T is the owner of the OPEN LOOK trademark associated with the
+  	materials on this tape. Users and possessors of this source code 
+  	are hereby granted a nonexclusive, royalty-free copyright and 
+  	design patent license to use this code in individual and 
+  	commercial software. A royalty-free, nonexclusive trademark
+  	license to refer to the code and output as "OPEN LOOK" compatible 
+  	is available from AT&T if, and only if, the appearance of the 
+  	icons or glyphs is not changed in any manner except as absolutely
+  	necessary to accommodate the standard resolution of the screen or
+  	other output device, the code and output is not changed except as 
+  	authorized herein, and the code and output is validated by AT&T. 
+  	Bigelow & Holmes is the owner of the Lucida (R) trademark for the
+  	fonts and bit-mapped images associated with the materials on this 
+  	tape. Users are granted a royalty-free, nonexclusive license to use
+  	the trademark only to identify the fonts and bit-mapped images if, 
+  	and only if, the fonts and bit-mapped images are not modified in any
+  	way by the user. 
+
+
+  	Any use of this source code must include, in the user documentation 
+  	and internal comments to the code, notices to the end user as  
+  	follows:
+
+
+  	(c) Copyright 1989 Sun Microsystems, Inc. Sun design patents
+  	pending in the U.S. and foreign countries. OPEN LOOK is a 
+  	trademark of AT&T. Used by written permission of the owners.
+
+
+   	(c) Copyright Bigelow & Holmes 1986, 1985. Lucida is a registered 
+  	trademark of Bigelow & Holmes. Permission to use the Lucida 
+  	trademark is hereby granted only in association with the images 
+  	and fonts described in this file.
+
+
+
+  	SUN MICROSYSTEMS, INC., AT&T, AND BIGELOW & HOLMES 
+  	MAKE NO REPRESENTATIONS ABOUT THE SUITABILITY OF
+   	THIS SOURCE CODE FOR ANY PURPOSE. IT IS PROVIDED "AS IS" 
+  	WITHOUT EXPRESS OR IMPLIED WARRANTY OF ANY KIND. 
+  	SUN  MICROSYSTEMS, INC., AT&T AND BIGELOW  & HOLMES, 
+  	SEVERALLY AND INDIVIDUALLY, DISCLAIM ALL WARRANTIES 
+  	WITH REGARD TO THIS SOURCE CODE, INCLUDING ALL IMPLIED
+  	WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A
+  	PARTICULAR PURPOSE. IN NO EVENT SHALL SUN MICROSYSTEMS,
+  	INC., AT&T OR BIGELOW & HOLMES BE LIABLE FOR ANY
+  	SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL DAMAGES,
+  	OR ANY DAMAGES WHATSOEVER RESULTING FROM LOSS OF USE, DATA 	
+  	OR PROFITS, WHETHER IN AN ACTION OF  CONTRACT, NEGLIGENCE
+  	OR OTHER TORTIOUS ACTION, ARISING OUT OF OR IN CONNECTION
+  	WITH THE USE OR PERFORMANCE OF THIS SOURCE CODE.
+

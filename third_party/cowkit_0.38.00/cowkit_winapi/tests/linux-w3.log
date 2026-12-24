@@ -1,0 +1,108 @@
+=== out offscreen ===
+Test project out
+    Start 1: emptywin
+1/5 Test #1: emptywin .........................   Passed    0.02 sec
+    Start 2: msgtrace
+2/5 Test #2: msgtrace .........................   Passed    0.04 sec
+    Start 3: gditest
+3/5 Test #3: gditest ..........................   Passed    0.07 sec
+    Start 4: qt_smoke
+4/5 Test #4: qt_smoke .........................   Passed    0.02 sec
+    Start 5: hellowin
+5/5 Test #5: hellowin .........................   Passed    0.17 sec
+
+100% tests passed out of 5
+
+Total Test time (real) =   0.32 sec
+=== san offscreen ===
+Test project san
+    Start 1: emptywin
+1/5 Test #1: emptywin .........................   Passed    0.02 sec
+    Start 2: msgtrace
+2/5 Test #2: msgtrace .........................   Passed    0.06 sec
+    Start 3: gditest
+3/5 Test #3: gditest ..........................   Passed    0.14 sec
+    Start 4: qt_smoke
+4/5 Test #4: qt_smoke .........................   Passed    0.05 sec
+    Start 5: hellowin
+5/5 Test #5: hellowin .........................   Passed    0.18 sec
+
+100% tests passed out of 5
+
+Total Test time (real) =   0.46 sec
+=== desk offscreen ===
+Test project desk
+    Start 1: emptywin
+1/5 Test #1: emptywin .........................   Passed    0.02 sec
+    Start 2: msgtrace
+2/5 Test #2: msgtrace .........................   Passed    0.09 sec
+    Start 3: gditest
+3/5 Test #3: gditest ..........................   Passed    0.09 sec
+    Start 4: qt_smoke
+4/5 Test #4: qt_smoke .........................   Passed    0.08 sec
+    Start 5: hellowin
+5/5 Test #5: hellowin .........................   Passed    0.21 sec
+
+100% tests passed out of 5
+
+Total Test time (real) =   0.48 sec
+=== dsan offscreen ===
+Test project dsan
+    Start 1: emptywin
+1/5 Test #1: emptywin .........................   Passed    0.02 sec
+    Start 2: msgtrace
+2/5 Test #2: msgtrace .........................***Failed    0.08 sec
+This plugin does not support propagateSizeHints()
+kit/cowkit_originals/android/androidDesktop_qt.cpp:465:36: runtime error: downcast of address 0x504000003b50 which does not point to an object of type 'QMdiSubWindow'
+0x504000003b50: note: object is of type 'QMainWindow'
+ 00 00 00 00  30 00 19 9d 5c 7f 00 00  80 0f 00 00 60 51 00 00  e8 01 19 9d 5c 7f 00 00  00 00 be be
+              ^~~~~~~~~~~~~~~~~~~~~~~
+              vptr for 'QMainWindow'
+
+    Start 3: gditest
+3/5 Test #3: gditest ..........................***Failed    0.07 sec
+This plugin does not support propagateSizeHints()
+kit/cowkit_originals/android/androidDesktop_qt.cpp:465:36: runtime error: downcast of address 0x504000003850 which does not point to an object of type 'QMdiSubWindow'
+0x504000003850: note: object is of type 'QMainWindow'
+ 00 00 00 00  30 00 19 58 68 7f 00 00  80 0f 00 00 60 51 00 00  e8 01 19 58 68 7f 00 00  00 00 be be
+              ^~~~~~~~~~~~~~~~~~~~~~~
+              vptr for 'QMainWindow'
+
+    Start 4: qt_smoke
+4/5 Test #4: qt_smoke .........................***Failed    0.07 sec
+This plugin does not support propagateSizeHints()
+kit/cowkit_originals/android/androidDesktop_qt.cpp:465:36: runtime error: downcast of address 0x5040000036d0 which does not point to an object of type 'QMdiSubWindow'
+0x5040000036d0: note: object is of type 'QMainWindow'
+ 00 00 00 00  30 00 59 5a 54 7f 00 00  80 0f 00 00 60 51 00 00  e8 01 59 5a 54 7f 00 00  00 00 be be
+              ^~~~~~~~~~~~~~~~~~~~~~~
+              vptr for 'QMainWindow'
+
+    Start 5: hellowin
+5/5 Test #5: hellowin .........................***Failed    0.07 sec
+This plugin does not support propagateSizeHints()
+kit/cowkit_originals/android/androidDesktop_qt.cpp:465:36: runtime error: downcast of address 0x5040000036d0 which does not point to an object of type 'QMdiSubWindow'
+0x5040000036d0: note: object is of type 'QMainWindow'
+ 00 00 00 00  30 00 99 30 87 7f 00 00  80 0f 00 00 60 51 00 00  e8 01 99 30 87 7f 00 00  00 00 be be
+              ^~~~~~~~~~~~~~~~~~~~~~~
+              vptr for 'QMainWindow'
+
+
+20% tests passed, 4 tests failed out of 5
+
+Total Test time (real) =   0.31 sec
+
+The following tests FAILED:
+	  2 - msgtrace (Failed)
+	  3 - gditest (Failed)
+	  4 - qt_smoke (Failed)
+	  5 - hellowin (Failed)
+Errors while running CTest
+=== UBSan continue (not a clean pass) ===
+2: kit/cowkit_originals/android/androidDesktop_qt.cpp:465:36: runtime error: downcast of address 0x504000003b50 which does not point to an object of type 'QMdiSubWindow'
+3: kit/cowkit_originals/android/androidDesktop_qt.cpp:465:36: runtime error: downcast of address 0x504000003850 which does not point to an object of type 'QMdiSubWindow'
+4: kit/cowkit_originals/android/androidDesktop_qt.cpp:465:36: runtime error: downcast of address 0x5040000036d0 which does not point to an object of type 'QMdiSubWindow'
+5: kit/cowkit_originals/android/androidDesktop_qt.cpp:465:36: runtime error: downcast of address 0x5040000036d0 which does not point to an object of type 'QMdiSubWindow'
+100% tests passed out of 5
+=== root ===
+[ 57%] Linking CXX static library libcowkit_winapi.a
+[100%] Built target cowkit_winapi

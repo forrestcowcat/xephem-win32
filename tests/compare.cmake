@@ -1,0 +1,5 @@
+execute_process(COMMAND ${EXE} OUTPUT_VARIABLE got RESULT_VARIABLE rc)
+file(READ ${REF} want)
+if(NOT rc EQUAL 0 OR NOT got STREQUAL want)
+  message(FATAL_ERROR "astro output differs from ${REF}")
+endif()

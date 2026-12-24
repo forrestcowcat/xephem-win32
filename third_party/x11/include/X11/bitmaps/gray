@@ -1,0 +1,7 @@
+/* X11/bitmaps/gray: the standard 2x2 50% gray stipple (as in X.Org's
+   xbitmaps). Motif's I18List.c and IconButton.c include it. Added for the
+   Consed 29 Motif MSVC builds, requested by Forrest Cowcat. */
+#define gray_width 2
+#define gray_height 2
+static char gray_bits[] = {
+   0x01, 0x02};

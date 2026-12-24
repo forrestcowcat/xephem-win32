@@ -1,0 +1,16 @@
+# fails if libastro, libip, liblilxml or data include any GUI or OS window header,
+# or reach back up into GUI/
+set(bad 0)
+foreach(d libastro libip liblilxml data)
+  file(GLOB files ${ROOT}/${d}/*.cpp ${ROOT}/${d}/*.h)
+  foreach(f ${files})
+    file(STRINGS ${f} hits REGEX "^[ \t]*#[ \t]*include[ \t]*[<\"](Xm/|X11/|Mrm/|Q[A-Z]|Qt|windows\\.h|windowsx\\.h|xephem\\.h|.*GUI/)")
+    foreach(h ${hits})
+      message(SEND_ERROR "${f}: ${h}")
+      set(bad 1)
+    endforeach()
+  endforeach()
+endforeach()
+if(NOT bad)
+  message(STATUS "layers clean")
+endif()

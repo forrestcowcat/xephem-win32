@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="zh">
+<head>
+<meta charset="utf-8">
+<title>CowKit 图形（软猫包版）</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<style>
+body{margin:0}
+.ol{stroke:#141414;stroke-width:4;stroke-linejoin:round;stroke-linecap:round}
+.strap{fill:none;stroke:#141414;stroke-width:13;stroke-linecap:round}
+.zip{fill:none;stroke:#8a8a8a;stroke-width:4;stroke-dasharray:3 4}
+.mesh{fill:none;stroke:#4a4a4a;stroke-width:1.5}
+.stitch{fill:none;stroke:#3b3b3b;stroke-width:2;stroke-dasharray:6 5}
+.thin{fill:none;stroke:#141414;stroke-width:3;stroke-linecap:round}
+.swing{fill:none;stroke:#b9b4aa;stroke-width:5;stroke-linecap:round}
+.headclip{clip-path:url(#ck-head)}
+.meshclip{clip-path:url(#ck-mesh)}
+.pipe{fill:none;stroke:#454545;stroke-width:2.5}
+.web{fill:none;stroke:#3c3c3c;stroke-width:1.5}
+</style>
+</helmet>
+<div style="width: 400px; height: 400px">
+<svg viewBox="0 0 400 400" width="400" height="400" role="img" aria-label="一只奶牛猫从拉链没拉严的黑色软猫包里探出头，猫包被一只手提着">
+<defs>
+<clipPath id="ck-head">
+<ellipse cx="240" cy="168" rx="50" ry="44"></ellipse>
+<path d="M196 140 L204 94 L232 126 Z"></path>
+<path d="M248 126 L276 94 L284 140 Z"></path>
+</clipPath>
+<clipPath id="ck-mesh">
+<rect x="70" y="208" width="34" height="108" rx="10"></rect>
+<rect x="132" y="208" width="152" height="108" rx="12"></rect>
+<rect x="312" y="208" width="20" height="108" rx="8"></rect>
+</clipPath>
+</defs>
+<ellipse cx="200" cy="380" rx="116" ry="9" fill="#e4dfd4"></ellipse>
+<path class="swing" d="M30 238 Q20 264 30 290"></path>
+<path class="swing" d="M14 248 Q6 264 14 280"></path>
+<g transform="rotate({{tilt}} 200 66)">
+<path class="strap" d="M118 182 C116 112 158 72 188 66"></path>
+<path class="strap" d="M298 182 C300 112 244 72 212 66"></path>
+<g transform="translate(-21 4)">
+<path d="M192 170 C204 128 282 120 298 168 Z" fill="#232323"></path>
+<path class="zip" d="M194 166 C208 132 278 126 294 164"></path>
+<path class="ol" d="M196 140 L204 94 L232 126 Z" fill="#ffffff"></path>
+<path class="ol" d="M248 126 L276 94 L284 140 Z" fill="#ffffff"></path>
+<ellipse class="ol" cx="240" cy="168" rx="50" ry="44" fill="#ffffff"></ellipse>
+<g class="headclip">
+<path d="M186 176 C184 150 190 118 204 90 L236 120 C244 132 240 150 232 162 C224 174 206 180 186 176 Z" fill="#141414"></path>
+<path d="M244 128 L276 88 L292 146 Z" fill="#141414"></path>
+<circle cx="262" cy="140" r="6" fill="#141414"></circle>
+</g>
+<path class="ol" d="M196 140 L204 94 L232 126" fill="none"></path>
+<path class="ol" d="M248 126 L276 94 L284 140" fill="none"></path>
+<ellipse class="ol" cx="240" cy="168" rx="50" ry="44" fill="none"></ellipse>
+<circle cx="220" cy="160" r="9" fill="{{eye}}"></circle>
+<ellipse cx="220" cy="160" rx="3" ry="6.5" fill="#141414"></ellipse>
+<circle cx="223" cy="156" r="2" fill="#ffffff"></circle>
+<circle cx="260" cy="160" r="9" fill="{{eye}}" class="ol"></circle>
+<ellipse cx="260" cy="160" rx="3" ry="6.5" fill="#141414"></ellipse>
+<circle cx="263" cy="156" r="2" fill="#ffffff"></circle>
+<path d="M234 174 L246 174 L240 181 Z" fill="#f08f8c"></path>
+<path class="thin" d="M240 181 L240 185 M240 185 Q234 191 228 187 M240 185 Q246 191 252 187"></path>
+<circle cx="230" cy="188" r="3.5" fill="#141414"></circle>
+</g>
+<path d="M78 176 L167 176 C177 176 179 196 193 196 L245 196 C259 196 261 176 271 176 L322 176 Q344 176 344 198 L344 312 Q344 334 322 334 L78 334 Q56 334 56 312 L56 198 Q56 176 78 176 Z" fill="#141414"></path>
+<path class="zip" d="M70 186 L163 186"></path>
+<path class="zip" d="M169 184 C177 200 185 203 193 203 L245 203 C257 203 263 196 269 184"></path>
+<path class="zip" d="M275 186 L330 186"></path>
+<rect x="70" y="208" width="34" height="108" rx="10" fill="#2a2a2a"></rect>
+<rect x="132" y="208" width="152" height="108" rx="12" fill="#2a2a2a"></rect>
+<rect x="312" y="208" width="20" height="108" rx="8" fill="#2a2a2a"></rect>
+<g class="meshclip">
+<path class="mesh" d="M60 218 L340 218 M60 228 L340 228 M60 238 L340 238 M60 248 L340 248 M60 258 L340 258 M60 268 L340 268 M60 278 L340 278 M60 288 L340 288 M60 298 L340 298 M60 308 L340 308 M80 200 L80 320 M90 200 L90 320 M100 200 L100 320 M142 200 L142 320 M152 200 L152 320 M162 200 L162 320 M172 200 L172 320 M182 200 L182 320 M192 200 L192 320 M202 200 L202 320 M212 200 L212 320 M222 200 L222 320 M232 200 L232 320 M242 200 L242 320 M252 200 L252 320 M262 200 L262 320 M272 200 L272 320 M322 200 L322 320"></path>
+</g>
+<rect class="pipe" x="70" y="208" width="34" height="108" rx="10"></rect>
+<rect class="pipe" x="132" y="208" width="152" height="108" rx="12"></rect>
+<rect class="pipe" x="312" y="208" width="20" height="108" rx="8"></rect>
+<rect x="110" y="180" width="16" height="154" fill="#0a0a0a"></rect>
+<path class="web" d="M112 182 L112 332 M124 182 L124 332"></path>
+<rect x="290" y="180" width="16" height="154" fill="#0a0a0a"></rect>
+<path class="web" d="M292 182 L292 332 M304 182 L304 332"></path>
+<path class="stitch" d="M66 326 L334 326"></path>
+<rect x="158" y="179" width="12" height="9" rx="3" fill="#d6d3cc"></rect>
+<rect x="156" y="186" width="16" height="30" rx="6" fill="#d6d3cc" transform="rotate(8 164 186)"></rect>
+<rect x="161" y="198" width="6" height="11" rx="3" fill="#141414" transform="rotate(8 164 186)"></rect>
+<ellipse class="ol" cx="193" cy="198" rx="15" ry="10" fill="#ffffff"></ellipse>
+<path class="thin" d="M188 194 L188 201 M198 194 L198 201"></path>
+<ellipse class="ol" cx="245" cy="198" rx="15" ry="10" fill="#ffffff"></ellipse>
+<path class="thin" d="M240 194 L240 201 M250 194 L250 201"></path>
+<rect x="176" y="54" width="48" height="26" rx="13" fill="#141414"></rect>
+<g transform="translate(-19 0)">
+<path class="ol" d="M190 74 L190 52 Q190 34 206 34 L232 34 Q248 34 248 52 L248 74 Q248 82 240 82 L198 82 Q190 82 190 74 Z" fill="#f0c8a6"></path>
+<path class="thin" d="M200 56 L200 76 M210 56 L210 76 M220 56 L220 76 M230 56 L230 76 M240 56 L240 76"></path>
+<path class="ol" d="M218 34 L216 10 M236 34 L240 10" fill="none"></path>
+</g>
+</g>
+</svg>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"tilt":{"editor":"range","min":-14,"max":14,"step":1,"unit":"°","default":-6},"eye":{"editor":"color","default":"#c9d63c","options":["#c9d63c","#e0a930","#5fb7d4"]},"$preview":{"width":400,"height":400}}'>
+class Component extends DCLogic {
+renderVals() {
+return { tilt: this.props.tilt ?? -6, eye: this.props.eye ?? '#c9d63c' };
+}
+}
+</script>
+</body>
+</html>

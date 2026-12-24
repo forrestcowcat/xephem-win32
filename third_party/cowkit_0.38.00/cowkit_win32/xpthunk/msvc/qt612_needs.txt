@@ -1,0 +1,153 @@
+# what Qt 6.12.1 (official MSVC x64 DLLs: Core, Gui, Widgets, Network, qwindows, qmodernwindowsstyle,
+# qgif / qico / qjpeg; from the PySide6-Essentials 6.12.1 wheel) imports and Windows XP (5.1.2600, x86)
+# or Vista x64 (6.0.6000) does not export, by YY-Thunks' lists (cowkit 0.16.16, part 6, 2026-12-02).
+# Not here: icuuc.dll (configure Qt with -no-feature-winsdkicu), and the four functions only a 64-bit
+# build imports (RtlLookupFunctionEntry, RtlVirtualUnwind, Get/SetWindowLongPtrW).
+# cowkit 0.23.5: re-measured with the PySide6-Essentials 6.12.0 wheel; D3D12SerializeVersionedRootSignature
+# added (d3d12.dll cannot be configured away: QtGui links it on Windows unconditionally).
+# cowkit 0.23.7: four more, from a real static build (Consed 29.2.5.70, Vista x64: static Qt 6.12.0 +
+# VS 2026's static runtime /MT): d3d12.dll's D3D12CreateDevice / D3D12GetDebugInterface, imported BY
+# ORDINAL (101 / 102; 0.23.5's measurement looked at names only and passed over them -- they are in the
+# PySide6 Qt6Gui.dll too), and kernel32's CreateFile2 / CopyFile2 (Windows 8; the static libraries
+# import them, the DLLs did not).  First importer for these: consed_qt6.exe (static).
+# cowkit 0.23.8: sixteen more, from the real static XP build (Consed 29.2.5.71, x86: static Qt 6.12.0
+# + VS 2026 /MT) checked against XP SP3 (5.1.2600): bcrypt.dll (9) and ncrypt.dll (5) -- the CNG DLLs,
+# which XP does not have at all (QtNetwork's Schannel TLS backend) -- and kernel32's GetLocaleInfoEx and
+# CreateSymbolicLinkW (Vista).  Vista x64 has them all, so the x64 build had not shown them.
+# check_without_msvc.sh checks that every name here is thunked.  Format: name dll first-importer
+# CowKit 0.37.35.01: seven more, from a real static build with Qt Multimedia (mmxptest, Qt 6.12.0 x86
+# static, 2026-12-22; windowsmediaplugin left out, its Media Foundation imports are not counted):
+# avrt.dll x2 and propsys.dll x3 (no such DLLs on XP), kernel32 InitOnceBeginInitialize / InitOnceComplete.
+# CowKit 0.37.35.55: four more, from the real static XP build with Qt Multimedia's FFmpeg plugin (mm4test,
+# Qt 6.12.0 x86 static + static FFmpeg 9.0.1, 2026-12-22): kernel32's thread-pool work functions, which
+# MSVC's std::async runs on (the plugin lists FFmpeg's codecs with std::async).
+AcquireSRWLockExclusive kernel32.dll Qt6Core.dll
+AcquireSRWLockShared kernel32.dll Qt6Gui.dll
+AddClipboardFormatListener user32.dll qwindows.dll
+AdjustWindowRectExForDpi user32.dll qwindows.dll
+AreDpiAwarenessContextsEqual user32.dll qwindows.dll
+AvSetMmThreadCharacteristicsA avrt.dll Qt6Multimedia
+AvSetMmThreadPriority avrt.dll Qt6Multimedia
+BCryptCloseAlgorithmProvider bcrypt.dll consed_qt6.exe
+BCryptDecrypt bcrypt.dll consed_qt6.exe
+BCryptDestroyKey bcrypt.dll consed_qt6.exe
+BCryptEncrypt bcrypt.dll consed_qt6.exe
+BCryptEnumContextFunctions bcrypt.dll consed_qt6.exe
+BCryptFreeBuffer bcrypt.dll consed_qt6.exe
+BCryptGenerateSymmetricKey bcrypt.dll consed_qt6.exe
+BCryptOpenAlgorithmProvider bcrypt.dll consed_qt6.exe
+BCryptSetProperty bcrypt.dll consed_qt6.exe
+CancelIoEx kernel32.dll Qt6Core.dll
+ChangeWindowMessageFilter user32.dll qwindows.dll
+ChangeWindowMessageFilterEx user32.dll qwindows.dll
+CloseThreadpoolWait kernel32.dll Qt6Core.dll
+CloseThreadpoolWork kernel32.dll mm4test.exe
+CompareStringEx kernel32.dll Qt6Core.dll
+ConvertInterfaceIndexToLuid iphlpapi.dll Qt6Network.dll
+ConvertInterfaceLuidToIndex iphlpapi.dll Qt6Network.dll
+ConvertInterfaceLuidToNameW iphlpapi.dll Qt6Network.dll
+ConvertInterfaceNameToLuidW iphlpapi.dll Qt6Network.dll
+CopyFile2 kernel32.dll consed_qt6.exe
+CreateDXGIFactory2 dxgi.dll Qt6Gui.dll
+CreateFile2 kernel32.dll consed_qt6.exe
+CreateSymbolicLinkW kernel32.dll consed_qt6.exe
+CreateThreadpoolWait kernel32.dll Qt6Core.dll
+CreateThreadpoolWork kernel32.dll mm4test.exe
+CreateWaitableTimerExW kernel32.dll Qt6Core.dll
+D3D11CreateDevice d3d11.dll Qt6Gui.dll
+D3D12CreateDevice d3d12.dll Qt6Gui.dll
+D3D12GetDebugInterface d3d12.dll Qt6Gui.dll
+D3D12SerializeVersionedRootSignature d3d12.dll Qt6Gui.dll
+DWriteCreateFactory dwrite.dll Qt6Gui.dll
+DisplayConfigGetDeviceInfo user32.dll Qt6Gui.dll
+DnsQueryEx dnsapi.dll Qt6Network.dll
+DrawThemeTextEx uxtheme.dll Qt6Widgets.dll
+DwmDefWindowProc dwmapi.dll Qt6Widgets.dll
+DwmEnableBlurBehindWindow dwmapi.dll qwindows.dll
+DwmExtendFrameIntoClientArea dwmapi.dll Qt6Widgets.dll
+DwmSetWindowAttribute dwmapi.dll qmodernwindowsstyle.dll
+EnableNonClientDpiScaling user32.dll qwindows.dll
+FreeLibraryWhenCallbackReturns kernel32.dll mm4test.exe
+GetActiveProcessorCount kernel32.dll Qt6Core.dll
+GetCurrentPackageFullName kernel32.dll Qt6Core.dll
+GetDisplayConfigBufferSizes user32.dll Qt6Gui.dll
+GetDpiForMonitor api-ms-win-shcore-scaling-l1-1-1.dll qwindows.dll
+GetDpiForSystem user32.dll qwindows.dll
+GetDpiForWindow user32.dll qwindows.dll
+GetFileInformationByHandleEx kernel32.dll Qt6Core.dll
+GetLocaleInfoEx kernel32.dll consed_qt6.exe
+GetPointerDeviceRects user32.dll qwindows.dll
+GetPointerFrameTouchInfo user32.dll qwindows.dll
+GetPointerFrameTouchInfoHistory user32.dll qwindows.dll
+GetPointerInfo user32.dll qwindows.dll
+GetPointerPenInfo user32.dll qwindows.dll
+GetPointerPenInfoHistory user32.dll qwindows.dll
+GetPointerType user32.dll qwindows.dll
+GetProcessGroupAffinity kernel32.dll Qt6Core.dll
+GetSystemMetricsForDpi user32.dll Qt6Widgets.dll
+GetThemeTransitionDuration uxtheme.dll qmodernwindowsstyle.dll
+GetThreadDescription kernel32.dll Qt6Core.dll
+GetThreadDpiAwarenessContext user32.dll qwindows.dll
+GetTickCount64 kernel32.dll Qt6Core.dll
+GetUserDefaultLocaleName kernel32.dll Qt6Gui.dll
+GetUserPreferredUILanguages kernel32.dll Qt6Core.dll
+GetWindowDpiAwarenessContext user32.dll qwindows.dll
+InitOnceBeginInitialize kernel32.dll msvcp (static C++ library)
+InitOnceComplete kernel32.dll msvcp (static C++ library)
+InitializeSRWLock kernel32.dll Qt6Gui.dll
+IsTouchWindow user32.dll qwindows.dll
+IsValidDpiAwarenessContext user32.dll qwindows.dll
+K32GetModuleFileNameExW kernel32.dll Qt6Core.dll
+LCMapStringEx kernel32.dll Qt6Core.dll
+LocaleNameToLCID kernel32.dll Qt6Core.dll
+NCryptExportKey ncrypt.dll consed_qt6.exe
+NCryptFreeObject ncrypt.dll consed_qt6.exe
+NCryptImportKey ncrypt.dll consed_qt6.exe
+NCryptOpenStorageProvider ncrypt.dll consed_qt6.exe
+NCryptSetProperty ncrypt.dll consed_qt6.exe
+PropVariantToGUID propsys.dll Qt6Multimedia
+PropVariantToStringAlloc propsys.dll Qt6Multimedia
+PropVariantToUInt32 propsys.dll Qt6Multimedia
+QueryDisplayConfig user32.dll Qt6Gui.dll
+RegisterPowerSettingNotification user32.dll qwindows.dll
+RegisterTouchWindow user32.dll qwindows.dll
+ReleaseSRWLockExclusive kernel32.dll Qt6Core.dll
+ReleaseSRWLockShared kernel32.dll Qt6Gui.dll
+RemoveClipboardFormatListener user32.dll qwindows.dll
+RoGetActivationFactory api-ms-win-core-winrt-l1-1-0.dll Qt6Core.dll
+RoOriginateLanguageException api-ms-win-core-winrt-error-l1-1-1.dll Qt6Core.dll
+SHCreateItemFromIDList shell32.dll qwindows.dll
+SHCreateItemFromParsingName shell32.dll Qt6Core.dll
+SHGetKnownFolderIDList shell32.dll qwindows.dll
+SHGetKnownFolderPath shell32.dll Qt6Core.dll
+SHGetStockIconInfo shell32.dll qwindows.dll
+SetCoalescableTimer user32.dll Qt6Core.dll
+SetDisplayAutoRotationPreferences user32.dll qwindows.dll
+SetFileInformationByHandle kernel32.dll Qt6Core.dll
+SetProcessDpiAwarenessContext user32.dll qwindows.dll
+SetThreadDescription kernel32.dll Qt6Core.dll
+SetThreadInformation kernel32.dll Qt6Core.dll
+SetThreadpoolWait kernel32.dll Qt6Core.dll
+SetWaitableTimerEx kernel32.dll Qt6Core.dll
+SetWindowThemeAttribute uxtheme.dll Qt6Widgets.dll
+Shell_NotifyIconGetRect shell32.dll qwindows.dll
+SkipPointerFrameMessages user32.dll qwindows.dll
+SleepConditionVariableSRW kernel32.dll Qt6Core.dll
+SubmitThreadpoolWork kernel32.dll mm4test.exe
+SystemParametersInfoForDpi user32.dll Qt6Gui.dll
+UiaClientsAreListening uiautomationcore.dll qwindows.dll
+UiaHostProviderFromHwnd uiautomationcore.dll qwindows.dll
+UiaRaiseAutomationEvent uiautomationcore.dll qwindows.dll
+UiaRaiseAutomationPropertyChangedEvent uiautomationcore.dll qwindows.dll
+UiaRaiseNotificationEvent uiautomationcore.dll qwindows.dll
+UiaReturnRawElementProvider uiautomationcore.dll qwindows.dll
+UnregisterPowerSettingNotification user32.dll qwindows.dll
+UnregisterTouchWindow user32.dll qwindows.dll
+UpdateLayeredWindowIndirect user32.dll qwindows.dll
+WaitForThreadpoolWaitCallbacks kernel32.dll Qt6Core.dll
+WaitOnAddress api-ms-win-core-synch-l1-2-0.dll Qt6Core.dll
+WakeAllConditionVariable kernel32.dll Qt6Core.dll
+WakeByAddressAll api-ms-win-core-synch-l1-2-0.dll Qt6Core.dll
+WakeByAddressSingle api-ms-win-core-synch-l1-2-0.dll Qt6Core.dll
+WcsCreateIccProfile mscms.dll qwindows.dll
+WindowsCreateStringReference api-ms-win-core-winrt-string-l1-1-0.dll qwindows.dll

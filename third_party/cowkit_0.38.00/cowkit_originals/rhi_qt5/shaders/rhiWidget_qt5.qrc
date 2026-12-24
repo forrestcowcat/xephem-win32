@@ -1,0 +1,7 @@
+<RCC>
+    <qresource prefix="/cowkit_rhi_qt5">
+        <file>rhiWidgetBlit_qt5.vert.qsb</file>
+        <file>rhiWidgetBlit_qt5.frag.qsb</file>
+        <file>rhiHdr_qt5.frag.qsb</file>
+    </qresource>
+</RCC>

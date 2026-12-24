@@ -1,0 +1,6 @@
+<EyepiecePlacements>
+  <placement altdec='0.0523599' azra='3.03687' aamode='0' width='0.0436332' height='0.0436332' angle='0.3' isRound='1' isSolid='1' />
+  <placement altdec='0.0814487' azra='3.07178' aamode='0' width='0.0349066' height='0.0218166' angle='0.7' isRound='1' isSolid='0' />
+  <placement altdec='0.0232711' azra='3.00197' aamode='0' width='0.0290888' height='0.0218166' angle='1' isRound='0' isSolid='1' />
+  <placement altdec='0.0174533' azra='3.07178' aamode='0' width='0.0349066' height='0.0249333' angle='-0.4' isRound='0' isSolid='0' />
+</EyepiecePlacements>

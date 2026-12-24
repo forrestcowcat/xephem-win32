@@ -1,0 +1,21 @@
+<Favorites>
+  <favorite on='true'>  Sun,P</favorite>
+  <favorite on='true'>  Moon,P</favorite>
+  <favorite on='true'>  Mercury,P</favorite>
+  <favorite on='true'>  Venus,P</favorite>
+  <favorite on='true'>  Mars,P</favorite>
+  <favorite on='true'>  Jupiter,P</favorite>
+  <favorite on='true'>  Saturn,P</favorite>
+  <favorite on='true'>  Uranus,P</favorite>
+  <favorite on='true'>  Neptune,P</favorite>
+  <favorite on='true'>  Pluto,P</favorite>
+  <favorite on='true'>Sirius,f|D|A1,6:45:8.92|-546.06,-16:42:58.02|-1223.1,-1.43,2000</favorite>
+  <favorite on='true'>Polaris,f|D|F7,2:31:49.08|44.22,89:15:50.79|-11.8,2.00,2000</favorite>
+  <favorite on='true'>Polaris Australis,f|S|F0,21:8:46.85|25.96,-88:57:23.40|5,5.45,2000</favorite>
+  <favorite on='true'>M31,f|G|Sb,0:42:44.3,41:16:8,3.5,2000,11346|3702|35</favorite>
+  <favorite on='true'>Test 001,e,0.50,0,0,1.600,0,0.000,0,12/19/2026,2000,H10.0,0.15</favorite>
+  <favorite on='true'>C/2026 T1,h,01/15/2027,40,30,60,1.002,1.2,2000,g5,4</favorite>
+  <favorite on='true'>C/2026 T4,p,03/01/2027,70,120,0.9,40,2000,g6,4</favorite>
+  <favorite on='true'>TestSat LEO,E,12/19.5/2026,51.64,123.456,0.0005,90.0,270.0,15.5,0.00001,45000</favorite>
+  <favorite on='true'>TestSat GEO,E,12/19.5/2026,0.05,80.0,0.0002,180.0,100.0,1.00273,0,9000</favorite>
+</Favorites>

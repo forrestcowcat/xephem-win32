@@ -1,0 +1,5 @@
+cmake_minimum_required(VERSION 3.21)
+project(YOURS LANGUAGES CXX)
+enable_testing()
+option(YOURS_TESTS "Build conformance tests" ON)
+include(cowkit_winapi.cmake)

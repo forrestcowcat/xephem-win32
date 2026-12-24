@@ -1,0 +1,4588 @@
+load nowhere: -1 auxil/moon.fts: No such file or directory
+
+readdb nowhere: -1 lo/lodb.xml: No such file or directory
+load f 1 bw 0 670x670 marg 25 25 rad 311 image 7bd01c5a4b55387b
+ fliplr 670x670 marg 25 25 rad 311 image 21160f6af07435fb
+ fliptb 0
+ both 670x670 marg 25 25 rad 311 image 431cf6fde82e95af
+ fliptb 670x670 marg 25 25 rad 311 image f5dff466d691bd67
+ back 670x670 marg 25 25 rad 311 image 7bd01c5a4b55387b
+load f 1 bw 1 670x670 marg 25 25 rad 311 image 280d83c52950e7eb
+load f 2 bw 0 335x335 marg 13 13 rad 156 image 90535baca30c1fa9
+load f 2 bw 1 335x335 marg 13 13 rad 156 image e58eca298b8afb55
+load f 3 bw 0 223x223 marg 8 8 rad 104 image d7c93f1c7d530b97
+ fliplr 223x223 marg 8 8 rad 104 image 27ccee7f32817aeb
+ fliptb 0
+ both 223x223 marg 8 8 rad 104 image e8417e43637f8c87
+ fliptb 223x223 marg 8 8 rad 104 image 31390bc82a7645c3
+ back 223x223 marg 8 8 rad 104 image d7c93f1c7d530b97
+load f 3 bw 1 223x223 marg 8 8 rad 104 image 5d14a213d112c7d8
+load f 4 bw 0 167x167 marg 6 6 rad 78 image 9a7745625f90b393
+load f 4 bw 1 167x167 marg 6 6 rad 78 image 6978d3bc52577f89
+load f 5 bw 0 134x134 marg 5 5 rad 62 image c01aef51c515f5d4
+load f 5 bw 1 134x134 marg 5 5 rad 62 image 958043d1993aabf3
+load f 6 bw 0 111x111 marg 4 4 rad 52 image d67293fd0bae801a
+load f 6 bw 1 111x111 marg 4 4 rad 52 image 5e706386882c203f
+xy 0 0: -1 0.000000000 0.000000000 -> 0 -1 -1
+xy 23 0: -1 0.000000000 0.000000000 -> 0 -1 -1
+xy 46 0: -1 0.000000000 0.000000000 -> 0 -1 -1
+xy 69 0: -1 0.000000000 0.000000000 -> 0 -1 -1
+xy 92 0: -1 0.000000000 0.000000000 -> 0 -1 -1
+xy 115 0: -1 0.000000000 0.000000000 -> 0 -1 -1
+xy 138 0: -1 0.000000000 0.000000000 -> 0 -1 -1
+xy 161 0: -1 0.000000000 0.000000000 -> 0 -1 -1
+xy 184 0: -1 0.000000000 0.000000000 -> 0 -1 -1
+xy 207 0: -1 0.000000000 0.000000000 -> 0 -1 -1
+xy 0 23: -1 0.000000000 0.000000000 -> 0 -1 -1
+xy 23 23: -1 0.000000000 0.000000000 -> 0 -1 -1
+xy 46 23: -1 0.000000000 0.000000000 -> 0 -1 -1
+xy 69 23: 0 1.044489154 5.276971700 -> 0 69 23
+xy 92 23: 0 1.044489154 5.822048486 -> 0 92 23
+xy 115 23: 0 1.044489154 6.258685780 -> 0 115 23
+xy 138 23: 0 1.044489154 0.424049043 -> 0 138 23
+xy 161 23: 0 1.044489154 1.064672424 -> 0 161 23
+xy 184 23: -1 0.000000000 0.000000000 -> 0 -1 -1
+xy 207 23: -1 0.000000000 0.000000000 -> 0 -1 -1
+xy 0 46: -1 0.000000000 0.000000000 -> 0 -1 -1
+xy 23 46: -1 0.000000000 0.000000000 -> 0 -1 -1
+xy 46 46: 0 0.704964038 5.239459869 -> 0 46 46
+xy 69 46: 0 0.704964038 5.638394726 -> 0 69 46
+xy 92 46: 0 0.704964038 5.951421584 -> 0 92 46
+xy 115 46: 0 0.704964038 6.240234279 -> 0 115 46
+xy 138 46: 0 0.704964038 0.249127374 -> 0 138 46
+xy 161 46: 0 0.704964038 0.575332484 -> 0 161 46
+xy 184 46: 0 0.704964038 1.029966790 -> 0 184 46
+xy 207 46: -1 0.000000000 0.000000000 -> 0 -1 -1
+xy 0 69: -1 0.000000000 0.000000000 -> 0 -1 -1
+xy 23 69: 0 0.443705797 4.980659347 -> 0 23 69
+xy 46 69: 0 0.443705797 5.431722718 -> 0 46 69
+xy 69 69: 0 0.443705797 5.731546147 -> 0 69 69
+xy 92 69: 0 0.443705797 5.990091453 -> 0 92 69
+xy 115 69: 0 0.443705797 6.234586375 -> 0 115 69
+xy 138 69: 0 0.443705797 0.197855158 -> 0 138 69
+xy 161 69: 0 0.443705797 0.463588856 -> 0 161 69
+xy 184 69: 0 0.443705797 0.783554161 -> 0 184 69
+xy 207 69: -1 0.000000000 0.000000000 -> 0 -1 -1
+xy 0 92: -1 0.000000000 0.000000000 -> 0 -1 -1
+xy 23 92: 0 0.210966485 5.143532339 -> 0 23 92
+xy 46 92: 0 0.210966485 5.499668557 -> 0 46 92
+xy 69 92: 0 0.210966485 5.767993539 -> 0 69 92
+xy 92 92: 0 0.210966485 6.005658268 -> 0 92 92
+xy 115 92: 0 0.210966485 6.232299214 -> 0 115 92
+xy 138 92: 0 0.210966485 0.177309278 -> 0 138 92
+xy 161 92: 0 0.210966485 0.420501063 -> 0 161 92
+xy 184 92: 0 0.210966485 0.702808862 -> 0 184 92
+xy 207 92: 0 0.210966485 1.116408443 -> 0 207 92
+xy 0 115: -1 0.000000000 0.000000000 -> 0 -1 -1
+xy 23 115: 0 -0.011396863 5.175175283 -> 0 23 115
+xy 46 115: 0 -0.011396863 5.515047511 -> 0 46 115
+xy 69 115: 0 -0.011396863 5.776458605 -> 0 69 115
+xy 92 115: 0 -0.011396863 6.009305386 -> 0 92 115
+xy 115 115: 0 -0.011396863 6.231762331 -> 0 115 115
+xy 138 115: 0 -0.011396863 0.172502602 -> 0 138 115
+xy 161 115: 0 -0.011396863 0.410535704 -> 0 161 115
+xy 184 115: 0 -0.011396863 0.684796518 -> 0 184 115
+xy 207 115: 0 -0.011396863 1.072361397 -> 0 207 115
+xy 0 138: -1 0.000000000 0.000000000 -> 0 -1 -1
+xy 23 138: 0 -0.235226963 5.118903151 -> 0 23 138
+xy 46 138: 0 -0.235226963 5.488151051 -> 0 46 138
+xy 69 138: 0 -0.235226963 5.761704164 -> 0 69 138
+xy 92 138: 0 -0.235226963 6.002956076 -> 0 92 138
+xy 115 138: 0 -0.235226963 6.232696750 -> 0 115 138
+xy 138 138: 0 -0.235226963 0.180872265 -> 0 138 138
+xy 161 138: 0 -0.235226963 0.427914950 -> 0 161 138
+xy 184 138: 0 -0.235226963 0.716356569 -> 0 184 138
+xy 207 138: 0 -0.235226963 1.152508969 -> 0 207 138
+xy 0 161: -1 0.000000000 0.000000000 -> 0 -1 -1
+xy 23 161: 0 -0.473145169 4.876829853 -> 0 23 161
+xy 46 161: 0 -0.473145169 5.399851274 -> 0 46 161
+xy 69 161: 0 -0.473145169 5.715024874 -> 0 69 161
+xy 92 161: 0 -0.473145169 5.983111562 -> 0 92 161
+xy 115 161: 0 -0.473145169 6.235609491 -> 0 115 161
+xy 138 161: 0 -0.473145169 0.207084072 -> 0 138 161
+xy 161 161: 0 -0.473145169 0.483225248 -> 0 161 161
+xy 184 161: 0 -0.473145169 0.822223639 -> 0 184 161
+xy 207 161: -1 0.000000000 0.000000000 -> 0 -1 -1
+xy 0 184: -1 0.000000000 0.000000000 -> 0 -1 -1
+xy 23 184: -1 0.000000000 0.000000000 -> 0 -1 -1
+xy 46 184: 0 -0.747228885 5.128188473 -> 0 46 184
+xy 69 184: 0 -0.747228885 5.592766604 -> 0 69 184
+xy 92 184: 0 -0.747228885 5.933139361 -> 0 92 184
+xy 115 184: 0 -0.747228885 6.242885950 -> 0 115 184
+xy 138 184: 0 -0.747228885 0.273500170 -> 0 138 184
+xy 161 184: 0 -0.747228885 0.631157571 -> 0 161 184
+xy 184 184: 0 -0.747228885 1.204593457 -> 0 184 184
+xy 207 184: -1 0.000000000 0.000000000 -> 0 -1 -1
+xy 0 207: -1 0.000000000 0.000000000 -> 0 -1 -1
+xy 23 207: -1 0.000000000 0.000000000 -> 0 -1 -1
+xy 46 207: -1 0.000000000 0.000000000 -> 0 -1 -1
+xy 69 207: -1 0.000000000 0.000000000 -> 0 -1 -1
+xy 92 207: 0 -1.134257738 5.710675663 -> 0 92 207
+xy 115 207: 0 -1.134257738 6.273847787 -> 0 115 207
+xy 138 207: 0 -1.134257738 0.581294141 -> 0 138 207
+xy 161 207: -1 0.000000000 0.000000000 -> 0 -1 -1
+xy 184 207: -1 0.000000000 0.000000000 -> 0 -1 -1
+xy 207 207: -1 0.000000000 0.000000000 -> 0 -1 -1
+ll 20 0: 0 120 78
+ll 20 15: 0 145 78
+ll 20 30: 0 168 78
+ll 20 45: 0 187 78
+ll 20 60: 0 201 78
+ll 20 75: 0 209 78
+ll 20 90: -1 210 78
+ll 20 105: -1 205 78
+ll 20 120: -1 193 78
+ll 20 135: -1 176 78
+ll 20 150: -1 154 78
+ll 20 165: -1 130 78
+ll 20 180: -1 104 78
+ll 20 195: -1 79 78
+ll 20 210: -1 56 78
+ll 20 225: -1 37 78
+ll 20 240: -1 23 78
+ll 20 255: -1 15 78
+ll 20 270: 0 14 78
+ll 20 285: 0 19 78
+ll 20 300: 0 31 78
+ll 20 315: 0 48 78
+ll 20 330: 0 70 78
+ll 20 345: 0 94 78
+info 12/19.9/2026 zone 0 at 0 0: 0.000000000 0.000000000 0.696276640 46400.448289635 46385.683289635 5.586699209 -0.022398563 -0.107065332 -0.128599779 2.265070227 9.587569778 10.863556399 0.696276640
+info 12/19.9/2026 zone 0 at 30 -40: 0.523598776 -0.698131701 -0.012623198 46374.199400746 46388.964400746 5.586699209 -0.022398563 -0.107065332 -0.128599779 2.265070227 9.587569778 10.863556399 -0.012623198
+info 12/19.9/2026 zone 0 at -60 100: -1.047197551 1.745329252 0.348340966 46392.245511857 46377.480511857 5.586699209 -0.022398563 -0.107065332 -0.128599779 2.265070227 9.587569778 10.863556399 0.348340966
+info 12/19.9/2026 zone 1 at 0 0: 0.000000000 0.000000000 0.696276640 46400.656622968 46385.891622968 5.586699209 -0.022398563 -0.107065332 -0.128599779 2.265070227 9.587569778 10.863556399 0.696276640
+info 12/19.9/2026 zone 1 at 30 -40: 0.523598776 -0.698131701 -0.012623198 46374.407734079 46389.172734079 5.586699209 -0.022398563 -0.107065332 -0.128599779 2.265070227 9.587569778 10.863556399 -0.012623198
+info 12/19.9/2026 zone 1 at -60 100: -1.047197551 1.745329252 0.348340966 46392.453845190 46377.688845190 5.586699209 -0.022398563 -0.107065332 -0.128599779 2.265070227 9.587569778 10.863556399 0.348340966
+ es 0 y 0: -1 -1 223
+ es 0 y 40: 0 36 69
+ es 0 y 80: 0 13 55
+ es 0 y 120: 0 8 52
+ es 0 y 160: 0 19 59
+ es 0 y 200: 0 56 80
+ es 0 all 4e8d4de26600ac70
+ shade 0 0 esf 0 gray 2: 49729 20d1bb0975376e23
+ shade 0 0 esf 0 gray 31: 49729 f571f78f4c27f7ef
+ shade 0 0 esf 0 gray 64: 49729 2748282f225a876d
+ shade 0 0 esf 3 gray 2: 49729 20d1bb0975376e23
+ shade 0 0 esf 3 gray 31: 49729 56eb7952819ea656
+ shade 0 0 esf 3 gray 64: 49729 099be52e195a505f
+ shade 0 0 esf 10 gray 2: 49729 9f7641e6a4ad2af2
+ shade 0 0 esf 10 gray 31: 49729 f5010bdc7ab85d59
+ shade 0 0 esf 10 gray 64: 49729 f299feba6b1bc295
+ shade 0 1 esf 0 gray 2: 49729 f77df0a8ec1240a2
+ shade 0 1 esf 0 gray 31: 49729 d758d57fc5c2472f
+ shade 0 1 esf 0 gray 64: 49729 ec5b329e8effdffa
+ shade 0 1 esf 3 gray 2: 49729 f77df0a8ec1240a2
+ shade 0 1 esf 3 gray 31: 49729 d3424355a8deb1cd
+ shade 0 1 esf 3 gray 64: 49729 b2c539ece4b4f4d4
+ shade 0 1 esf 10 gray 2: 49729 9f7641e6a4ad2af2
+ shade 0 1 esf 10 gray 31: 49729 f5010bdc7ab85d59
+ shade 0 1 esf 10 gray 64: 49729 f299feba6b1bc295
+ es 1 y 0: -1 -1 223
+ es 1 y 40: 0 153 186
+ es 1 y 80: 0 167 209
+ es 1 y 120: 0 170 214
+ es 1 y 160: 0 163 203
+ es 1 y 200: 0 142 166
+ es 1 all e3980a10901c9bce
+ shade 1 0 esf 0 gray 2: 49729 cef53e7fc4973fa3
+ shade 1 0 esf 0 gray 31: 49729 4d3096565c0c4be4
+ shade 1 0 esf 0 gray 64: 49729 feb252355632ad98
+ shade 1 0 esf 3 gray 2: 49729 cef53e7fc4973fa3
+ shade 1 0 esf 3 gray 31: 49729 fef544316c343e59
+ shade 1 0 esf 3 gray 64: 49729 1e2ccd73c4314ab0
+ shade 1 0 esf 10 gray 2: 49729 9f7641e6a4ad2af2
+ shade 1 0 esf 10 gray 31: 49729 f5010bdc7ab85d59
+ shade 1 0 esf 10 gray 64: 49729 f299feba6b1bc295
+ shade 1 1 esf 0 gray 2: 49729 c5b71af7c795c7a2
+ shade 1 1 esf 0 gray 31: 49729 9c607aab47e75103
+ shade 1 1 esf 0 gray 64: 49729 0c0aeaa8d1c23b4c
+ shade 1 1 esf 3 gray 2: 49729 c5b71af7c795c7a2
+ shade 1 1 esf 3 gray 31: 49729 9a49a2eb24fbb945
+ shade 1 1 esf 3 gray 64: 49729 3cd7969a4664df7d
+ shade 1 1 esf 10 gray 2: 49729 9f7641e6a4ad2af2
+ shade 1 1 esf 10 gray 31: 49729 f5010bdc7ab85d59
+ shade 1 1 esf 10 gray 64: 49729 f299feba6b1bc295
+info 12/4.4/2026 zone 0 at 0 0: 0.000000000 0.000000000 -0.549200702 46370.874586208 46385.639586208 2.592195769 -0.025417895 0.096286051 0.109757367 5.432499110 8.365514084 25.106758408 -0.549200702
+info 12/4.4/2026 zone 0 at 30 -40: 0.523598776 -0.698131701 0.115842266 46374.155697319 46359.390697319 2.592195769 -0.025417895 0.096286051 0.109757367 5.432499110 8.365514084 25.106758408 0.115842266
+info 12/4.4/2026 zone 0 at -60 100: -1.047197551 1.745329252 -0.360212002 46362.671808430 46377.436808430 2.592195769 -0.025417895 0.096286051 0.109757367 5.432499110 8.365514084 25.106758408 -0.360212002
+info 12/4.4/2026 zone 1 at 0 0: 0.000000000 0.000000000 -0.549200702 46371.082919541 46385.847919541 2.592195769 -0.025417895 0.096286051 0.109757367 5.432499110 8.365514084 25.106758408 -0.549200702
+info 12/4.4/2026 zone 1 at 30 -40: 0.523598776 -0.698131701 0.115842266 46374.364030652 46359.599030652 2.592195769 -0.025417895 0.096286051 0.109757367 5.432499110 8.365514084 25.106758408 0.115842266
+info 12/4.4/2026 zone 1 at -60 100: -1.047197551 1.745329252 -0.360212002 46362.880141763 46377.645141763 2.592195769 -0.025417895 0.096286051 0.109757367 5.432499110 8.365514084 25.106758408 -0.360212002
+ es 0 y 0: -1 -1 223
+ es 0 y 40: 0 78 188
+ es 0 y 80: 0 68 211
+ es 0 y 120: 0 65 216
+ es 0 y 160: 0 70 205
+ es 0 y 200: 0 87 168
+ es 0 all 775e5bd4b68b948b
+ shade 0 0 esf 0 gray 2: 49729 c307384f8d90a4f3
+ shade 0 0 esf 0 gray 31: 49729 c2e34c3c374789d5
+ shade 0 0 esf 0 gray 64: 49729 75e60eeb6c1d3199
+ shade 0 0 esf 3 gray 2: 49729 c307384f8d90a4f3
+ shade 0 0 esf 3 gray 31: 49729 8d21f0443a13d016
+ shade 0 0 esf 3 gray 64: 49729 06f0a5582b253016
+ shade 0 0 esf 10 gray 2: 49729 9f7641e6a4ad2af2
+ shade 0 0 esf 10 gray 31: 49729 f5010bdc7ab85d59
+ shade 0 0 esf 10 gray 64: 49729 f299feba6b1bc295
+ shade 0 1 esf 0 gray 2: 49729 1602a487ecb38232
+ shade 0 1 esf 0 gray 31: 49729 70b8e9aa83248c53
+ shade 0 1 esf 0 gray 64: 49729 fd903befc24af6a2
+ shade 0 1 esf 3 gray 2: 49729 1602a487ecb38232
+ shade 0 1 esf 3 gray 31: 49729 7fba2ad7d89fa4b8
+ shade 0 1 esf 3 gray 64: 49729 3965d67da953bc34
+ shade 0 1 esf 10 gray 2: 49729 9f7641e6a4ad2af2
+ shade 0 1 esf 10 gray 31: 49729 f5010bdc7ab85d59
+ shade 0 1 esf 10 gray 64: 49729 f299feba6b1bc295
+ es 1 y 0: -1 -1 223
+ es 1 y 40: 0 34 144
+ es 1 y 80: 0 11 154
+ es 1 y 120: 0 6 157
+ es 1 y 160: 0 17 152
+ es 1 y 200: 0 54 135
+ es 1 all f8196b71ea832e4b
+ shade 1 0 esf 0 gray 2: 49729 4127bc4775565a42
+ shade 1 0 esf 0 gray 31: 49729 18a57885b4c00541
+ shade 1 0 esf 0 gray 64: 49729 d6347b059997ad84
+ shade 1 0 esf 3 gray 2: 49729 4127bc4775565a42
+ shade 1 0 esf 3 gray 31: 49729 8835e1a565986063
+ shade 1 0 esf 3 gray 64: 49729 f0e69e6696f8f7a9
+ shade 1 0 esf 10 gray 2: 49729 9f7641e6a4ad2af2
+ shade 1 0 esf 10 gray 31: 49729 f5010bdc7ab85d59
+ shade 1 0 esf 10 gray 64: 49729 f299feba6b1bc295
+ shade 1 1 esf 0 gray 2: 49729 f8a4eac2e51672f2
+ shade 1 1 esf 0 gray 31: 49729 13a2abfc6224bb3b
+ shade 1 1 esf 0 gray 64: 49729 652b5de8bc002f10
+ shade 1 1 esf 3 gray 2: 49729 f8a4eac2e51672f2
+ shade 1 1 esf 3 gray 31: 49729 ff22535ced830cd0
+ shade 1 1 esf 3 gray 64: 49729 9e76b024d92eddd4
+ shade 1 1 esf 10 gray 2: 49729 9f7641e6a4ad2af2
+ shade 1 1 esf 10 gray 31: 49729 f5010bdc7ab85d59
+ shade 1 1 esf 10 gray 64: 49729 f299feba6b1bc295
+info 3/3.47/2026 zone 0 at 0 0: 0.000000000 0.000000000 1.483800604 46105.317939682 46090.552939682 4.799364822 0.001891678 0.008657235 0.082452987 4.817001694 4.750177027 13.967881573 1.483800604
+info 3/3.47/2026 zone 0 at 30 -40: 0.523598776 -0.698131701 0.660479408 46108.599050794 46093.834050794 4.799364822 0.001891678 0.008657235 0.082452987 4.817001694 4.750177027 13.967881573 0.660479408
+info 3/3.47/2026 zone 0 at -60 100: -1.047197551 1.745329252 -0.045376676 46097.115161905 46111.880161905 4.799364822 0.001891678 0.008657235 0.082452987 4.817001694 4.750177027 13.967881573 -0.045376676
+info 3/3.47/2026 zone 1 at 0 0: 0.000000000 0.000000000 1.483800604 46105.526273016 46090.761273016 4.799364822 0.001891678 0.008657235 0.082452987 4.817001694 4.750177027 13.967881573 1.483800604
+info 3/3.47/2026 zone 1 at 30 -40: 0.523598776 -0.698131701 0.660479408 46108.807384127 46094.042384127 4.799364822 0.001891678 0.008657235 0.082452987 4.817001694 4.750177027 13.967881573 0.660479408
+info 3/3.47/2026 zone 1 at -60 100: -1.047197551 1.745329252 -0.045376676 46097.323495238 46112.088495238 4.799364822 0.001891678 0.008657235 0.082452987 4.817001694 4.750177027 13.967881573 -0.045376676
+ es 0 y 0: -1 -1 223
+ es 0 y 40: 0 36 38
+ es 0 y 80: 0 13 15
+ es 0 y 120: 0 8 10
+ es 0 y 160: 0 19 21
+ es 0 y 200: 0 56 57
+ es 0 all 23fd67d35977a55d
+ shade 0 0 esf 0 gray 2: 49729 4005faf9ebe441d2
+ shade 0 0 esf 0 gray 31: 49729 f7823a50648ddf99
+ shade 0 0 esf 0 gray 64: 49729 42e1d1490f2e9f1b
+ shade 0 0 esf 3 gray 2: 49729 4005faf9ebe441d2
+ shade 0 0 esf 3 gray 31: 49729 a539bf363a059ebf
+ shade 0 0 esf 3 gray 64: 49729 2659f7ffe0836e5b
+ shade 0 0 esf 10 gray 2: 49729 9f7641e6a4ad2af2
+ shade 0 0 esf 10 gray 31: 49729 f5010bdc7ab85d59
+ shade 0 0 esf 10 gray 64: 49729 f299feba6b1bc295
+ shade 0 1 esf 0 gray 2: 49729 639ff63693660092
+ shade 0 1 esf 0 gray 31: 49729 d7677f7d84b2c88a
+ shade 0 1 esf 0 gray 64: 49729 ce97cc3edf96f351
+ shade 0 1 esf 3 gray 2: 49729 639ff63693660092
+ shade 0 1 esf 3 gray 31: 49729 0afcfdb8c0a58b59
+ shade 0 1 esf 3 gray 64: 49729 aa14999e44a4907a
+ shade 0 1 esf 10 gray 2: 49729 9f7641e6a4ad2af2
+ shade 0 1 esf 10 gray 31: 49729 f5010bdc7ab85d59
+ shade 0 1 esf 10 gray 64: 49729 f299feba6b1bc295
+ es 1 y 0: -1 -1 223
+ es 1 y 40: 0 184 186
+ es 1 y 80: 0 207 209
+ es 1 y 120: 0 212 214
+ es 1 y 160: 0 201 203
+ es 1 y 200: 0 165 166
+ es 1 all 806dfcb3c3e83151
+ shade 1 0 esf 0 gray 2: 49729 6a01c318ea1b26b2
+ shade 1 0 esf 0 gray 31: 49729 884568333c70c6e6
+ shade 1 0 esf 0 gray 64: 49729 de3ce2edd6362494
+ shade 1 0 esf 3 gray 2: 49729 6a01c318ea1b26b2
+ shade 1 0 esf 3 gray 31: 49729 60b41b0cd810f3ce
+ shade 1 0 esf 3 gray 64: 49729 1d55679041f8ce8b
+ shade 1 0 esf 10 gray 2: 49729 9f7641e6a4ad2af2
+ shade 1 0 esf 10 gray 31: 49729 f5010bdc7ab85d59
+ shade 1 0 esf 10 gray 64: 49729 f299feba6b1bc295
+ shade 1 1 esf 0 gray 2: 49729 9610d969c6e63012
+ shade 1 1 esf 0 gray 31: 49729 d8f6c68dd7f33841
+ shade 1 1 esf 0 gray 64: 49729 86bfac472a2ce8dd
+ shade 1 1 esf 3 gray 2: 49729 9610d969c6e63012
+ shade 1 1 esf 3 gray 31: 49729 2e0de130de983728
+ shade 1 1 esf 3 gray 64: 49729 c75f20151df628de
+ shade 1 1 esf 10 gray 2: 49729 9f7641e6a4ad2af2
+ shade 1 1 esf 10 gray 31: 49729 f5010bdc7ab85d59
+ shade 1 1 esf 10 gray 64: 49729 f299feba6b1bc295
+info 1/1/1990 zone 0 at 0 0: 0.000000000 0.000000000 -0.675393751 32875.466449170 32890.231449170 0.675507849 -0.016697884 -0.018045949 -0.087851091 1.773393339 5.138594764 3.861064628 -0.675393751
+info 1/1/1990 zone 0 at 30 -40: 0.523598776 -0.698131701 -1.030347938 32878.747560281 32893.512560281 0.675507849 -0.016697884 -0.018045949 -0.087851091 1.773393339 5.138594764 3.861064628 -1.030347938
+info 1/1/1990 zone 0 at -60 100: -1.047197551 1.745329252 0.470079238 32896.793671392 32882.028671392 0.675507849 -0.016697884 -0.018045949 -0.087851091 1.773393339 5.138594764 3.861064628 0.470079238
+info 1/1/1990 zone 1 at 0 0: 0.000000000 0.000000000 -0.675393751 32875.674782503 32890.439782503 0.675507849 -0.016697884 -0.018045949 -0.087851091 1.773393339 5.138594764 3.861064628 -0.675393751
+info 1/1/1990 zone 1 at 30 -40: 0.523598776 -0.698131701 -1.030347938 32878.955893614 32893.720893614 0.675507849 -0.016697884 -0.018045949 -0.087851091 1.773393339 5.138594764 3.861064628 -1.030347938
+info 1/1/1990 zone 1 at -60 100: -1.047197551 1.745329252 0.470079238 32897.002004725 32882.237004725 0.675507849 -0.016697884 -0.018045949 -0.087851091 1.773393339 5.138594764 3.861064628 0.470079238
+ es 0 y 0: -1 -1 223
+ es 0 y 40: 0 36 164
+ es 0 y 80: 0 13 179
+ es 0 y 120: 0 8 183
+ es 0 y 160: 0 19 175
+ es 0 y 200: 0 56 150
+ es 0 all d93a7dab65eb647c
+ shade 0 0 esf 0 gray 2: 49729 19a5bd30dd02cc13
+ shade 0 0 esf 0 gray 31: 49729 e2b978d9b20b5d41
+ shade 0 0 esf 0 gray 64: 49729 37f14de0b9461dc9
+ shade 0 0 esf 3 gray 2: 49729 19a5bd30dd02cc13
+ shade 0 0 esf 3 gray 31: 49729 ec84534412d658d6
+ shade 0 0 esf 3 gray 64: 49729 cc61e13a0c52876e
+ shade 0 0 esf 10 gray 2: 49729 9f7641e6a4ad2af2
+ shade 0 0 esf 10 gray 31: 49729 f5010bdc7ab85d59
+ shade 0 0 esf 10 gray 64: 49729 f299feba6b1bc295
+ shade 0 1 esf 0 gray 2: 49729 0585bb4b5b084052
+ shade 0 1 esf 0 gray 31: 49729 0c76ddc2850ca5c6
+ shade 0 1 esf 0 gray 64: 49729 962b1af39ca0c9e3
+ shade 0 1 esf 3 gray 2: 49729 0585bb4b5b084052
+ shade 0 1 esf 3 gray 31: 49729 912150b5257f0dc9
+ shade 0 1 esf 3 gray 64: 49729 396d7e4d6edd8e0e
+ shade 0 1 esf 10 gray 2: 49729 9f7641e6a4ad2af2
+ shade 0 1 esf 10 gray 31: 49729 f5010bdc7ab85d59
+ shade 0 1 esf 10 gray 64: 49729 f299feba6b1bc295
+ es 1 y 0: -1 -1 223
+ es 1 y 40: 0 58 186
+ es 1 y 80: 0 43 209
+ es 1 y 120: 0 39 214
+ es 1 y 160: 0 47 203
+ es 1 y 200: 0 72 166
+ es 1 all db98acdb01d17fa2
+ shade 1 0 esf 0 gray 2: 49729 9f0e4243ab00b023
+ shade 1 0 esf 0 gray 31: 49729 c59895e53ff61925
+ shade 1 0 esf 0 gray 64: 49729 f44ad2e9d87f9449
+ shade 1 0 esf 3 gray 2: 49729 9f0e4243ab00b023
+ shade 1 0 esf 3 gray 31: 49729 dc0c70ab4715b543
+ shade 1 0 esf 3 gray 64: 49729 4864e8d10d15d04d
+ shade 1 0 esf 10 gray 2: 49729 9f7641e6a4ad2af2
+ shade 1 0 esf 10 gray 31: 49729 f5010bdc7ab85d59
+ shade 1 0 esf 10 gray 64: 49729 f299feba6b1bc295
+ shade 1 1 esf 0 gray 2: 49729 44dab4b3e34d8532
+ shade 1 1 esf 0 gray 31: 49729 c35bb8507bf1fe3e
+ shade 1 1 esf 0 gray 64: 49729 44013575813b0481
+ shade 1 1 esf 3 gray 2: 49729 44dab4b3e34d8532
+ shade 1 1 esf 3 gray 31: 49729 bc96f9e368d7f6f0
+ shade 1 1 esf 3 gray 64: 49729 6a1d1e13511c124e
+ shade 1 1 esf 10 gray 2: 49729 9f7641e6a4ad2af2
+ shade 1 1 esf 10 gray 31: 49729 f5010bdc7ab85d59
+ shade 1 1 esf 10 gray 64: 49729 f299feba6b1bc295
+readdb: 0
+ db 0 Chang'e 3 [Landing site] 0.770039266 5.942846103 at 92 41 lo 1 IV-127-H2 pl 0
+ db 1 Luna 7 [Landing site] 0.160570291 5.585053606 at 52 97 lo 1 IV-150-H2 pl 0
+ db 2 Luna 8 [Landing site] 0.158824962 5.178391891 at 24 97 lo 1 IV-162-H2 pl 0
+ db 200 Wollaston [Crater] 0.534070751 -0.818559419 at 51 61 lo 2 IV-151-H1 pl 0
+ db 400 Greaves [Crater] 0.230383461 0.919788516 at 198 90 lo 3 IV-054-H2 pl 0
+ db 600 Inghirami [Crater] -0.829031395 -1.200786525 at 50 190 lo 3 IV-172-H2 pl 0
+ db 800 Holden [Crater] -0.333357887 1.090830782 at 202 148 lo 2 IV-046-H2 pl 0
+ db 983 Censorinus [Crater] -0.006981317 0.570722665 at 175 115 lo 3 IV-072-H3 pl 0
+f 3: 984 features 18837232f06436bb
+ closest 0 0 0 0: -
+ closest 0 0 87 0: -
+ closest 0 0 174 0: -
+ closest 0 0 58 29: Markov
+ closest 0 0 145 29: Gartner
+ closest 0 0 29 58: Ulugh Beigh
+ closest 0 0 116 58: Lunicus, Sinus
+ closest 0 0 203 58: -
+ closest 0 0 0 87: -
+ closest 0 0 87 87: Gay-Lussac
+ closest 0 0 174 87: Barlow, Dorsa
+ closest 0 0 58 116: Maestlin, Rimae
+ closest 0 0 145 116: Theon Senior
+ closest 0 0 29 145: Sirsalis, Rimae
+ closest 0 0 116 145: Arzachel, Rimae
+ closest 0 0 203 145: Vendelinus
+ closest 0 0 0 174: -
+ closest 0 0 87 174: Cichus
+ closest 0 0 174 174: Rheita
+ closest 0 0 58 203: -
+ closest 0 0 145 203: Nearch
+ closest 0 1 0 0: -
+ closest 0 1 87 0: -
+ closest 0 1 174 0: -
+ closest 0 1 58 29: Wargentin
+ closest 0 1 145 29: Ideler
+ closest 0 1 29 58: Krasnov
+ closest 0 1 116 58: Regiomontanus
+ closest 0 1 203 58: -
+ closest 0 1 0 87: -
+ closest 0 1 87 87: Moro, Mons
+ closest 0 1 174 87: Daguerre
+ closest 0 1 58 116: Encke
+ closest 0 1 145 116: Whewell
+ closest 0 1 29 145: Seleucus
+ closest 0 1 116 145: Huygens, Mons
+ closest 0 1 203 145: Tetyaev, Dorsa
+ closest 0 1 0 174: -
+ closest 0 1 87 174: Helicon
+ closest 0 1 174 174: Cepheus
+ closest 0 1 58 203: -
+ closest 0 1 145 203: Schwabe
+ closest 1 0 0 0: -
+ closest 1 0 87 0: -
+ closest 1 0 174 0: -
+ closest 1 0 58 29: Endymion
+ closest 1 0 145 29: Bouguer
+ closest 1 0 29 58: Burckhardt
+ closest 1 0 116 58: Spitzbergen, Montes
+ closest 1 0 203 58: -
+ closest 1 0 0 87: -
+ closest 1 0 87 87: Manilius
+ closest 1 0 174 87: Marius A
+ closest 1 0 58 116: Moltke
+ closest 1 0 145 116: Surveyor 3
+ closest 1 0 29 145: Cook
+ closest 1 0 116 145: Taenarium, Promontorium
+ closest 1 0 203 145: Cordillera, Montes
+ closest 1 0 0 174: -
+ closest 1 0 87 174: Gemma Frisius
+ closest 1 0 174 174: Lacroix
+ closest 1 0 58 203: -
+ closest 1 0 145 203: Zucchius
+ closest 1 1 0 0: -
+ closest 1 1 87 0: -
+ closest 1 1 174 0: -
+ closest 1 1 58 29: Watt
+ closest 1 1 145 29: Schiller
+ closest 1 1 29 58: Hase
+ closest 1 1 116 58: Hell
+ closest 1 1 203 58: -
+ closest 1 1 0 87: -
+ closest 1 1 87 87: Ritchey
+ closest 1 1 174 87: Letronne
+ closest 1 1 58 116: Lamont
+ closest 1 1 145 116: Reinhold
+ closest 1 1 29 145: Tisserand
+ closest 1 1 116 145: Wallace
+ closest 1 1 203 145: Struve
+ closest 1 1 0 174: -
+ closest 1 1 87 174: Calippus
+ closest 1 1 174 174: Rumker, Mons
+ closest 1 1 58 203: -
+ closest 1 1 145 203: Desargues
+ db 0 Chang'e 3 [Landing site] 0.770039266 5.942846103 at 46 20 lo 1 IV-127-H2 pl 0
+ db 1 Luna 7 [Landing site] 0.160570291 5.585053606 at 26 49 lo 1 IV-150-H2 pl 0
+ db 2 Luna 8 [Landing site] 0.158824962 5.178391891 at 12 49 lo 1 IV-162-H2 pl 0
+ db 200 Wollaston [Crater] 0.534070751 -0.818559419 at 26 30 lo 2 IV-151-H1 pl 0
+ db 400 Greaves [Crater] 0.230383461 0.919788516 at 99 45 lo 3 IV-054-H2 pl 0
+ db 600 Inghirami [Crater] -0.829031395 -1.200786525 at 25 95 lo 3 IV-172-H2 pl 0
+ db 800 Holden [Crater] -0.333357887 1.090830782 at 101 74 lo 2 IV-046-H2 pl 0
+ db 983 Censorinus [Crater] -0.006981317 0.570722665 at 88 57 lo 3 IV-072-H3 pl 0
+f 6: 984 features 7cad3738cad70ea1
+ closest 0 0 0 0: -
+ closest 0 0 87 0: -
+ closest 0 0 58 29: Lunicus, Sinus
+ closest 0 0 29 58: Maestlin, Rimae
+ closest 0 0 0 87: -
+ closest 0 0 87 87: Rheita
+ closest 0 1 0 0: -
+ closest 0 1 87 0: -
+ closest 0 1 58 29: Regiomontanus
+ closest 0 1 29 58: Encke
+ closest 0 1 0 87: -
+ closest 0 1 87 87: Cepheus
+ closest 1 0 0 0: -
+ closest 1 0 87 0: -
+ closest 1 0 58 29: Imbrium, Mare
+ closest 1 0 29 58: Moltke
+ closest 1 0 0 87: -
+ closest 1 0 87 87: Lacroix
+ closest 1 1 0 0: -
+ closest 1 1 87 0: -
+ closest 1 1 58 29: Lippershey
+ closest 1 1 29 58: Lamont
+ closest 1 1 0 87: -
+ closest 1 1 87 87: Rumker, Mons
+draw f 1 3/14.29/2025 opt 0 umbra: 92 bytes c24c1aa92ed9ef18
+  arc 0 1 -297 66 1622 1622 0 23040
+  hook 1
+  arc 0 1 -955 -592 2938 2938 0 23040
+  hook 2
+draw f 1 3/14.29/2025 opt 0 sub: 84 bytes f6b66df4b4dc2512
+  line 1 1 522 489 530 497
+  line 1 1 522 497 530 489
+  arc 1 1 524 490 4 4 0 23040
+draw f 1 3/14.29/2025 opt 0 libr: 36 bytes 2aa4b1051131bad6
+  fillarc 1 1 787 520 14 14 0 23040
+draw f 1 3/14.29/2025 opt 0 grid: 9231 bytes 3de3ff713a243a36
+draw f 1 3/14.29/2025 opt 0 labels: 9 bytes 13a89c0532c6c45a
+  hook 0
+draw f 1 3/14.29/2025 opt 0 orientation: 101 bytes 262a60350326fb53
+  hook 0
+  string 1 1 481 128 N
+  string 1 1 481 849 S
+  string 1 1 123 489 W
+  string 1 1 840 489 E
+draw f 1 3/14.29/2025 opt 0 want: 984 bytes 6931f983fd301ca3
+draw f 1 3/14.29/2025 opt 1 umbra: 93 bytes e11527503b59d923
+draw f 1 3/14.29/2025 opt 1 sub: 84 bytes a6d257f67a970984
+draw f 1 3/14.29/2025 opt 1 libr: 36 bytes b1473d02052a86cd
+draw f 1 3/14.29/2025 opt 1 grid: 9231 bytes b0e0b886cab36c8f
+draw f 1 3/14.29/2025 opt 1 labels: 9 bytes 13a89c0532c6c45a
+draw f 1 3/14.29/2025 opt 1 orientation: 101 bytes 85e2048c20c9b909
+draw f 1 3/14.29/2025 opt 1 want: 984 bytes 6931f983fd301ca3
+draw f 1 3/14.29/2025 opt 2 umbra: 95 bytes 3e97faa026631240
+draw f 1 3/14.29/2025 opt 2 sub: 84 bytes 0f280d9d228c7b21
+draw f 1 3/14.29/2025 opt 2 libr: 36 bytes da7e2f988dfe7755
+draw f 1 3/14.29/2025 opt 2 grid: 9231 bytes 33a8588c93f50886
+draw f 1 3/14.29/2025 opt 2 labels: 9 bytes 13a89c0532c6c45a
+draw f 1 3/14.29/2025 opt 2 orientation: 101 bytes 5e4ed5e17dbc3fd5
+draw f 1 3/14.29/2025 opt 2 want: 984 bytes 6931f983fd301ca3
+draw f 1 3/14.29/2025 opt 3 umbra: 96 bytes 8418ca529df26b51
+draw f 1 3/14.29/2025 opt 3 sub: 84 bytes a2e246c2550b6cff
+draw f 1 3/14.29/2025 opt 3 libr: 36 bytes 83eae30aa35a0c1e
+draw f 1 3/14.29/2025 opt 3 grid: 9231 bytes 9386636b5bc91c47
+draw f 1 3/14.29/2025 opt 3 labels: 9 bytes 13a89c0532c6c45a
+draw f 1 3/14.29/2025 opt 3 orientation: 101 bytes 05f2064eafb5f104
+draw f 1 3/14.29/2025 opt 3 want: 984 bytes 6931f983fd301ca3
+draw f 1 3/14.29/2025 opt 4 umbra: 92 bytes c24c1aa92ed9ef18
+draw f 1 3/14.29/2025 opt 4 sub: 84 bytes f6b66df4b4dc2512
+draw f 1 3/14.29/2025 opt 4 libr: 36 bytes 2aa4b1051131bad6
+draw f 1 3/14.29/2025 opt 4 grid: 9231 bytes 3de3ff713a243a36
+draw f 1 3/14.29/2025 opt 4 labels: 4385 bytes de4ccc1990e8ab73
+draw f 1 3/14.29/2025 opt 4 orientation: 101 bytes 66e943f17cacec68
+draw f 1 3/14.29/2025 opt 4 want: 984 bytes 2462b185ddaa898e
+draw f 1 3/14.29/2025 opt 5 umbra: 93 bytes e11527503b59d923
+  arc 0 1 -356 66 1622 1622 0 23040
+  hook 1
+  arc 0 1 -1014 -592 2938 2938 0 23040
+  hook 2
+draw f 1 3/14.29/2025 opt 5 sub: 84 bytes a6d257f67a970984
+  line 1 1 439 489 447 497
+  line 1 1 439 497 447 489
+  arc 1 1 441 490 4 4 0 23040
+draw f 1 3/14.29/2025 opt 5 libr: 36 bytes b1473d02052a86cd
+  fillarc 1 1 168 520 14 14 0 23040
+draw f 1 3/14.29/2025 opt 5 grid: 9231 bytes b0e0b886cab36c8f
+draw f 1 3/14.29/2025 opt 5 labels: 4385 bytes 80fc5f21d7e42af3
+  hook 0
+  arc 1 1 539 271 5 5 0 23040
+  string 1 1 541 268 Chang'e 3
+  arc 1 1 210 470 5 5 0 23040
+  string 1 1 212 467 Luna 18
+  arc 1 1 675 503 5 5 0 23040
+  string 1 1 677 500 Surveyor 1
+  string 1 1 475 175 Peary
+  string 1 1 442 181 De Sitter
+  string 1 1 563 188 Pascal
+  string 1 1 530 192 Philolaus
+  string 1 1 483 201 Epigenes
+  string 1 1 345 207 Hayn
+  string 1 1 575 214 J. Herschel
+  string 1 1 345 222 De La Rue
+  string 1 1 633 228 Oenopides
+  string 1 1 559 240 La Condamine
+  string 1 1 674 247 Repsold
+  string 1 1 562 253 Maupertuis
+  string 1 1 589 262 Jura, Montes
+  string 1 1 680 266 Dechen
+  string 1 1 362 270 Burg
+  string 1 1 633 274 Louville
+  string 1 1 287 280 Shuckburgh
+  string 1 1 631 284 Mairan
+  string 1 1 336 289 Grove
+  string 1 1 418 295 Calippus
+  string 1 1 407 303 Calippus, Rima
+  string 1 1 699 310 Naumann
+  string 1 1 309 318 Hall
+  string 1 1 745 322 Aston
+  string 1 1 337 326 Posidonius, Rimae
+  string 1 1 247 330 Burckhardt
+  string 1 1 647 336 Angstrom
+  string 1 1 698 338 Whiston, Dorsa
+  string 1 1 664 341 Van Biesbroeck
+  string 1 1 758 345 Voskresenskiy
+  string 1 1 711 346 Golgi
+  string 1 1 691 347 Herodotus, Mons
+  string 1 1 699 350 Raman
+  string 1 1 370 351 Azara, Dorsum
+  string 1 1 748 352 Russell
+  string 1 1 442 356 Hadley Delta, Mons
+  string 1 1 428 360 Joy
+  string 1 1 499 363 MacMillan
+  string 1 1 399 365 Hornsby
+  string 1 1 687 368 Herodotus
+  string 1 1 334 373 Borel
+  string 1 1 312 377 Littrow
+  string 1 1 741 380 Seleucus
+  string 1 1 482 384 Huxley
+  string 1 1 189 385 Cannon
+  string 1 1 773 389 Balboa
+  string 1 1 719 393 Procellarum, Oceanus
+  string 1 1 571 397 Draper
+  string 1 1 777 400 Dalton
+  string 1 1 761 402 Krafft
+  string 1 1 248 405 Proclus
+  string 1 1 387 411 Hiemalis, Lacus
+  string 1 1 316 413 Jansen, Rima
+  string 1 1 188 416 Hansen
+  string 1 1 440 420 Vaporum, Mare
+  string 1 1 684 423 Marius A
+  string 1 1 365 428 Honoris, Sinus
+  string 1 1 532 435 Stadius
+  string 1 1 565 439 Copernicus
+  string 1 1 378 443 Julius Caesar
+  string 1 1 653 448 Kepler
+  string 1 1 417 451 Hyginus, Rima
+  string 1 1 471 455 Bode
+  string 1 1 392 458 Silberschlag
+  string 1 1 647 466 Encke
+  string 1 1 439 469 Triesnecker
+  string 1 1 277 473 Menzel
+  string 1 1 173 476 Schubert
+  string 1 1 380 479 D'Arrest
+  string 1 1 231 481 Anville
+  string 1 1 336 484 Collins
+  string 1 1 250 486 Secchi, Rimae
+  string 1 1 432 491 Rhaeticus
+  string 1 1 497 790 Newton
+  string 1 1 485 781 Moretus
+  string 1 1 559 775 Kircher
+  string 1 1 521 767 Blancanus
+  string 1 1 541 759 Scheiner
+  string 1 1 573 753 Weigel
+  string 1 1 396 744 Asclepi
+  string 1 1 589 734 Schiller
+  string 1 1 286 727 Lyot
+  string 1 1 615 724 Noggerath
+  string 1 1 360 716 Dove
+  string 1 1 344 714 Lockyer
+  string 1 1 300 711 Mallet
+  string 1 1 265 705 Oken
+  string 1 1 431 700 Faraday
+  string 1 1 441 695 Stofler
+  string 1 1 537 688 Heinsius
+  string 1 1 318 686 Brenner
+  string 1 1 680 681 Lacroix
+  string 1 1 499 673 Ball
+  string 1 1 332 666 Stiborius
+  string 1 1 556 661 Cichus
+  string 1 1 261 658 Stevinus
+  string 1 1 550 654 Weiss
+  string 1 1 639 649 Lee
+  string 1 1 554 646 Hesiodus, Rima
+  string 1 1 373 643 Wilkins
+  string 1 1 645 639 Doppelmayer
+  string 1 1 637 636 Puiseux
+  string 1 1 225 629 Palitzsch, Vallis
+  string 1 1 511 627 Lippershey
+  string 1 1 230 623 Petavius
+  string 1 1 354 619 Altai, Rupes
+  string 1 1 419 615 Playfair
+  string 1 1 365 611 Fermat
+  string 1 1 522 607 Nicollet
+  string 1 1 543 604 Nubium, Mare
+  string 1 1 204 599 Balmer
+  string 1 1 252 593 Monge
+  string 1 1 345 588 Catharina
+  string 1 1 246 585 Cook
+  string 1 1 429 580 Argelander
+  string 1 1 717 577 Fontana
+  string 1 1 253 572 Colombo
+  string 1 1 442 569 Parrot
+  string 1 1 476 565 Alphonsus
+  string 1 1 182 560 Ansgarius
+  string 1 1 296 555 Daguerre
+  string 1 1 519 553 Kundt
+  string 1 1 278 550 Gaudibert
+  string 1 1 384 547 Dollond
+  string 1 1 348 545 Penck, Mons
+  string 1 1 497 542 Palisa
+  string 1 1 196 536 Somerville
+  string 1 1 229 534 Fecunditatis, Mare
+  string 1 1 605 529 Riphaeus, Montes
+  string 1 1 548 524 Parry, Rimae
+  string 1 1 760 521 Grimaldi
+  string 1 1 741 517 Damoiseau
+  string 1 1 468 515 Sporer
+  string 1 1 774 509 Riccioli
+  string 1 1 454 504 Reumur
+  string 1 1 175 502 Van Vleck
+  string 1 1 404 498 Lade
+  string 1 1 333 495 Moltke
+draw f 1 3/14.29/2025 opt 5 orientation: 101 bytes dc3e8a08fb159eb6
+  hook 0
+  string 1 1 480 127 N
+  string 1 1 480 849 S
+  string 1 1 121 489 E
+  string 1 1 840 489 W
+draw f 1 3/14.29/2025 opt 5 want: 984 bytes 2462b185ddaa898e
+draw f 1 3/14.29/2025 opt 6 umbra: 95 bytes 3e97faa026631240
+draw f 1 3/14.29/2025 opt 6 sub: 84 bytes 0f280d9d228c7b21
+draw f 1 3/14.29/2025 opt 6 libr: 36 bytes da7e2f988dfe7755
+draw f 1 3/14.29/2025 opt 6 grid: 9231 bytes 33a8588c93f50886
+draw f 1 3/14.29/2025 opt 6 labels: 4385 bytes 6110fc2b5a4d66c0
+draw f 1 3/14.29/2025 opt 6 orientation: 101 bytes 68c273ffb8ebd3a9
+draw f 1 3/14.29/2025 opt 6 want: 984 bytes 2462b185ddaa898e
+draw f 1 3/14.29/2025 opt 7 umbra: 96 bytes 8418ca529df26b51
+draw f 1 3/14.29/2025 opt 7 sub: 84 bytes a2e246c2550b6cff
+draw f 1 3/14.29/2025 opt 7 libr: 36 bytes 83eae30aa35a0c1e
+draw f 1 3/14.29/2025 opt 7 grid: 9231 bytes 9386636b5bc91c47
+draw f 1 3/14.29/2025 opt 7 labels: 4385 bytes d731edc8f6fcc318
+draw f 1 3/14.29/2025 opt 7 orientation: 101 bytes 96010daffa43f1ab
+draw f 1 3/14.29/2025 opt 7 want: 984 bytes 2462b185ddaa898e
+draw f 1 3/14.29/2025 opt 8 umbra: 92 bytes c24c1aa92ed9ef18
+draw f 1 3/14.29/2025 opt 8 sub: 84 bytes f6b66df4b4dc2512
+draw f 1 3/14.29/2025 opt 8 libr: 36 bytes 2aa4b1051131bad6
+draw f 1 3/14.29/2025 opt 8 grid: 9231 bytes 3de3ff713a243a36
+draw f 1 3/14.29/2025 opt 8 labels: 1637 bytes ff4b575bc4e72983
+draw f 1 3/14.29/2025 opt 8 orientation: 101 bytes 0ea5488189bc2c7f
+draw f 1 3/14.29/2025 opt 8 want: 984 bytes 0f2aeace8a50057e
+draw f 1 3/14.29/2025 opt 9 umbra: 93 bytes e11527503b59d923
+draw f 1 3/14.29/2025 opt 9 sub: 84 bytes a6d257f67a970984
+draw f 1 3/14.29/2025 opt 9 libr: 36 bytes b1473d02052a86cd
+draw f 1 3/14.29/2025 opt 9 grid: 9231 bytes b0e0b886cab36c8f
+draw f 1 3/14.29/2025 opt 9 labels: 1637 bytes 7a013c7962f9eb9e
+draw f 1 3/14.29/2025 opt 9 orientation: 101 bytes 5724676fbb83173a
+draw f 1 3/14.29/2025 opt 9 want: 984 bytes 0f2aeace8a50057e
+draw f 1 3/14.29/2025 opt 10 umbra: 95 bytes 3e97faa026631240
+  arc 0 1 -297 -719 1622 1622 0 23040
+  hook 1
+  arc 0 1 -955 -1377 2938 2938 0 23040
+  hook 2
+draw f 1 3/14.29/2025 opt 10 sub: 84 bytes 0f280d9d228c7b21
+  line 1 1 522 472 530 480
+  line 1 1 522 480 530 472
+  arc 1 1 524 475 4 4 0 23040
+draw f 1 3/14.29/2025 opt 10 libr: 36 bytes da7e2f988dfe7755
+  fillarc 1 1 787 435 14 14 0 23040
+draw f 1 3/14.29/2025 opt 10 grid: 9231 bytes 33a8588c93f50886
+draw f 1 3/14.29/2025 opt 10 labels: 1637 bytes 75a20a33a2a55cf0
+  hook 0
+  arc 1 1 426 694 5 5 0 23040
+  string 1 1 428 691 Chang'e 3
+  arc 1 1 306 525 5 5 0 23040
+  string 1 1 308 522 Luna 7
+  arc 1 1 221 525 5 5 0 23040
+  string 1 1 223 522 Luna 8
+  arc 1 1 217 514 5 5 0 23040
+  string 1 1 219 511 Luna 9
+  arc 1 1 754 567 5 5 0 23040
+  string 1 1 756 564 Luna 15
+  arc 1 1 756 472 5 5 0 23040
+  string 1 1 758 469 Luna 16
+  arc 1 1 351 669 5 5 0 23040
+  string 1 1 353 666 Luna 17
+  arc 1 1 755 495 5 5 0 23040
+  string 1 1 757 492 Luna 18
+  arc 1 1 756 495 5 5 0 23040
+  string 1 1 758 492 Luna 20
+  arc 1 1 646 612 5 5 0 23040
+  string 1 1 648 609 Luna 21
+  arc 1 1 764 544 5 5 0 23040
+  string 1 1 766 541 Luna 24
+  arc 1 1 400 420 5 5 0 23040
+  string 1 1 402 417 Ranger 7
+  arc 1 1 636 490 5 5 0 23040
+  string 1 1 638 487 Ranger 8
+  arc 1 1 496 545 5 5 0 23040
+  string 1 1 498 542 Ranger 9
+  arc 1 1 290 462 5 5 0 23040
+  string 1 1 292 459 Surveyor 1
+  arc 1 1 402 528 5 5 0 23040
+  string 1 1 404 525 Surveyor 2
+  arc 1 1 384 458 5 5 0 23040
+  string 1 1 386 455 Surveyor 3
+  arc 1 1 502 478 5 5 0 23040
+  string 1 1 504 475 Surveyor 4
+  arc 1 1 629 483 5 5 0 23040
+  string 1 1 631 480 Surveyor 5
+  arc 1 1 502 478 5 5 0 23040
+  string 1 1 504 475 Surveyor 6
+  arc 1 1 457 273 5 5 0 23040
+  string 1 1 459 270 Surveyor 7
+  arc 1 1 525 613 5 5 0 23040
+  string 1 1 527 610 Apollo 15
+  arc 1 1 654 583 5 5 0 23040
+  string 1 1 656 580 Apollo 17
+  arc 1 1 630 479 5 5 0 23040
+  string 1 1 632 476 Apollo 11
+  arc 1 1 589 427 5 5 0 23040
+  string 1 1 591 424 Apollo 16
+  arc 1 1 415 456 5 5 0 23040
+  string 1 1 417 453 Apollo 14
+  arc 1 1 384 458 5 5 0 23040
+  string 1 1 386 455 Apollo 12
+draw f 1 3/14.29/2025 opt 10 orientation: 101 bytes f117baf97902892e
+  hook 0
+  string 1 1 481 128 S
+  string 1 1 481 849 N
+  string 1 1 122 489 W
+  string 1 1 840 489 E
+draw f 1 3/14.29/2025 opt 10 want: 984 bytes 0f2aeace8a50057e
+draw f 1 3/14.29/2025 opt 11 umbra: 96 bytes 8418ca529df26b51
+draw f 1 3/14.29/2025 opt 11 sub: 84 bytes a2e246c2550b6cff
+draw f 1 3/14.29/2025 opt 11 libr: 36 bytes 83eae30aa35a0c1e
+draw f 1 3/14.29/2025 opt 11 grid: 9231 bytes 9386636b5bc91c47
+draw f 1 3/14.29/2025 opt 11 labels: 1637 bytes 272587e6a7a00e49
+draw f 1 3/14.29/2025 opt 11 orientation: 101 bytes ae73df0d5771fc38
+draw f 1 3/14.29/2025 opt 11 want: 984 bytes 0f2aeace8a50057e
+draw f 1 3/14.29/2025 opt 12 umbra: 92 bytes c24c1aa92ed9ef18
+draw f 1 3/14.29/2025 opt 12 sub: 84 bytes f6b66df4b4dc2512
+draw f 1 3/14.29/2025 opt 12 libr: 36 bytes 2aa4b1051131bad6
+draw f 1 3/14.29/2025 opt 12 grid: 9231 bytes 3de3ff713a243a36
+draw f 1 3/14.29/2025 opt 12 labels: 5831 bytes 95a3288d296f196c
+draw f 1 3/14.29/2025 opt 12 orientation: 101 bytes 262a60350326fb53
+draw f 1 3/14.29/2025 opt 12 want: 984 bytes 5f1ad7505fbfaa50
+draw f 1 3/14.29/2025 opt 13 umbra: 93 bytes e11527503b59d923
+draw f 1 3/14.29/2025 opt 13 sub: 84 bytes a6d257f67a970984
+draw f 1 3/14.29/2025 opt 13 libr: 36 bytes b1473d02052a86cd
+draw f 1 3/14.29/2025 opt 13 grid: 9231 bytes b0e0b886cab36c8f
+draw f 1 3/14.29/2025 opt 13 labels: 5831 bytes fc4407a1e822df68
+draw f 1 3/14.29/2025 opt 13 orientation: 101 bytes 85e2048c20c9b909
+draw f 1 3/14.29/2025 opt 13 want: 984 bytes 5f1ad7505fbfaa50
+draw f 1 3/14.29/2025 opt 14 umbra: 95 bytes 3e97faa026631240
+draw f 1 3/14.29/2025 opt 14 sub: 84 bytes 0f280d9d228c7b21
+draw f 1 3/14.29/2025 opt 14 libr: 36 bytes da7e2f988dfe7755
+draw f 1 3/14.29/2025 opt 14 grid: 9231 bytes 33a8588c93f50886
+draw f 1 3/14.29/2025 opt 14 labels: 5831 bytes 2efd4d0c09cf8465
+draw f 1 3/14.29/2025 opt 14 orientation: 101 bytes 5e4ed5e17dbc3fd5
+draw f 1 3/14.29/2025 opt 14 want: 984 bytes 5f1ad7505fbfaa50
+draw f 1 3/14.29/2025 opt 15 umbra: 96 bytes 8418ca529df26b51
+  arc 0 1 -356 -719 1622 1622 0 23040
+  hook 1
+  arc 0 1 -1014 -1377 2938 2938 0 23040
+  hook 2
+draw f 1 3/14.29/2025 opt 15 sub: 84 bytes a2e246c2550b6cff
+  line 1 1 439 472 447 480
+  line 1 1 439 480 447 472
+  arc 1 1 441 475 4 4 0 23040
+draw f 1 3/14.29/2025 opt 15 libr: 36 bytes 83eae30aa35a0c1e
+  fillarc 1 1 168 435 14 14 0 23040
+draw f 1 3/14.29/2025 opt 15 grid: 9231 bytes 9386636b5bc91c47
+draw f 1 3/14.29/2025 opt 15 labels: 5831 bytes 3bb1402e3f41a5d9
+  hook 0
+  arc 1 1 539 694 5 5 0 23040
+  string 1 1 541 691 Chang'e 3
+  arc 1 1 659 525 5 5 0 23040
+  string 1 1 661 522 Luna 7
+  arc 1 1 744 525 5 5 0 23040
+  string 1 1 746 522 Luna 8
+  arc 1 1 748 514 5 5 0 23040
+  string 1 1 750 511 Luna 9
+  arc 1 1 211 567 5 5 0 23040
+  string 1 1 213 564 Luna 15
+  arc 1 1 209 472 5 5 0 23040
+  string 1 1 211 469 Luna 16
+  arc 1 1 614 669 5 5 0 23040
+  string 1 1 616 666 Luna 17
+  arc 1 1 210 495 5 5 0 23040
+  string 1 1 212 492 Luna 18
+  arc 1 1 209 495 5 5 0 23040
+  string 1 1 211 492 Luna 20
+  arc 1 1 319 612 5 5 0 23040
+  string 1 1 321 609 Luna 21
+  arc 1 1 201 544 5 5 0 23040
+  string 1 1 203 541 Luna 24
+  arc 1 1 565 420 5 5 0 23040
+  string 1 1 567 417 Ranger 7
+  arc 1 1 329 490 5 5 0 23040
+  string 1 1 331 487 Ranger 8
+  arc 1 1 469 545 5 5 0 23040
+  string 1 1 471 542 Ranger 9
+  arc 1 1 675 462 5 5 0 23040
+  string 1 1 677 459 Surveyor 1
+  arc 1 1 563 528 5 5 0 23040
+  string 1 1 565 525 Surveyor 2
+  arc 1 1 581 458 5 5 0 23040
+  string 1 1 583 455 Surveyor 3
+  arc 1 1 463 478 5 5 0 23040
+  string 1 1 465 475 Surveyor 4
+  arc 1 1 336 483 5 5 0 23040
+  string 1 1 338 480 Surveyor 5
+  arc 1 1 463 478 5 5 0 23040
+  string 1 1 465 475 Surveyor 6
+  arc 1 1 508 273 5 5 0 23040
+  string 1 1 510 270 Surveyor 7
+  string 1 1 475 794 Peary
+  string 1 1 442 788 De Sitter
+  string 1 1 563 781 Pascal
+  string 1 1 530 777 Philolaus
+  string 1 1 483 768 Epigenes
+  string 1 1 345 762 Hayn
+  string 1 1 575 755 J. Herschel
+  string 1 1 345 747 De La Rue
+  string 1 1 633 741 Oenopides
+  string 1 1 559 729 La Condamine
+  string 1 1 674 722 Repsold
+  string 1 1 562 716 Maupertuis
+  string 1 1 589 707 Jura, Montes
+  string 1 1 680 703 Dechen
+  string 1 1 362 699 Burg
+  string 1 1 633 695 Louville
+  string 1 1 287 689 Shuckburgh
+  string 1 1 631 685 Mairan
+  string 1 1 336 680 Grove
+  string 1 1 418 674 Calippus
+  string 1 1 407 666 Calippus, Rima
+  string 1 1 699 659 Naumann
+  string 1 1 309 651 Hall
+  string 1 1 745 647 Aston
+  string 1 1 337 643 Posidonius, Rimae
+  string 1 1 247 639 Burckhardt
+  string 1 1 647 633 Angstrom
+  string 1 1 698 631 Whiston, Dorsa
+  string 1 1 664 628 Van Biesbroeck
+  string 1 1 758 624 Voskresenskiy
+  string 1 1 711 623 Golgi
+  string 1 1 691 622 Herodotus, Mons
+  string 1 1 699 619 Raman
+  string 1 1 370 618 Azara, Dorsum
+  string 1 1 748 617 Russell
+  arc 1 1 440 613 5 5 0 23040
+  string 1 1 442 610 Apollo 15
+  string 1 1 442 613 Hadley Delta, Mons
+  string 1 1 428 609 Joy
+  string 1 1 499 606 MacMillan
+  string 1 1 399 604 Hornsby
+  string 1 1 687 601 Herodotus
+  string 1 1 334 596 Borel
+  string 1 1 312 592 Littrow
+  string 1 1 741 589 Seleucus
+  string 1 1 482 585 Huxley
+  arc 1 1 311 583 5 5 0 23040
+  string 1 1 313 580 Apollo 17
+  string 1 1 189 584 Cannon
+  string 1 1 773 580 Balboa
+  string 1 1 719 576 Procellarum, Oceanus
+  string 1 1 571 572 Draper
+  string 1 1 777 569 Dalton
+  string 1 1 761 567 Krafft
+  string 1 1 248 564 Proclus
+  string 1 1 387 558 Hiemalis, Lacus
+  string 1 1 316 556 Jansen, Rima
+  string 1 1 188 553 Hansen
+  string 1 1 440 549 Vaporum, Mare
+  string 1 1 684 546 Marius A
+  string 1 1 365 541 Honoris, Sinus
+  string 1 1 532 534 Stadius
+  string 1 1 565 530 Copernicus
+  string 1 1 378 526 Julius Caesar
+  string 1 1 653 521 Kepler
+  string 1 1 417 518 Hyginus, Rima
+  string 1 1 471 514 Bode
+  string 1 1 392 511 Silberschlag
+  string 1 1 647 503 Encke
+  string 1 1 439 500 Triesnecker
+  string 1 1 277 496 Menzel
+  string 1 1 173 493 Schubert
+  string 1 1 380 490 D'Arrest
+  string 1 1 231 488 Anville
+  string 1 1 336 485 Collins
+  string 1 1 250 483 Secchi, Rimae
+  arc 1 1 335 479 5 5 0 23040
+  string 1 1 337 476 Apollo 11
+  string 1 1 432 478 Rhaeticus
+  string 1 1 497 179 Newton
+  string 1 1 485 188 Moretus
+  string 1 1 559 194 Kircher
+  string 1 1 521 202 Blancanus
+  string 1 1 541 210 Scheiner
+  string 1 1 573 216 Weigel
+  string 1 1 396 225 Asclepi
+  string 1 1 589 235 Schiller
+  string 1 1 286 242 Lyot
+  string 1 1 615 245 Noggerath
+  string 1 1 360 253 Dove
+  string 1 1 344 255 Lockyer
+  string 1 1 300 258 Mallet
+  string 1 1 265 264 Oken
+  string 1 1 431 269 Faraday
+  string 1 1 441 274 Stofler
+  string 1 1 537 281 Heinsius
+  string 1 1 318 283 Brenner
+  string 1 1 680 288 Lacroix
+  string 1 1 499 296 Ball
+  string 1 1 332 303 Stiborius
+  string 1 1 556 308 Cichus
+  string 1 1 261 311 Stevinus
+  string 1 1 550 315 Weiss
+  string 1 1 639 320 Lee
+  string 1 1 554 323 Hesiodus, Rima
+  string 1 1 373 326 Wilkins
+  string 1 1 645 330 Doppelmayer
+  string 1 1 637 333 Puiseux
+  string 1 1 225 340 Palitzsch, Vallis
+  string 1 1 511 342 Lippershey
+  string 1 1 230 346 Petavius
+  string 1 1 354 350 Altai, Rupes
+  string 1 1 419 354 Playfair
+  string 1 1 365 358 Fermat
+  string 1 1 522 362 Nicollet
+  string 1 1 543 365 Nubium, Mare
+  string 1 1 204 370 Balmer
+  string 1 1 252 376 Monge
+  string 1 1 345 381 Catharina
+  string 1 1 246 384 Cook
+  string 1 1 429 389 Argelander
+  string 1 1 717 392 Fontana
+  string 1 1 253 397 Colombo
+  string 1 1 442 400 Parrot
+  string 1 1 476 404 Alphonsus
+  string 1 1 182 409 Ansgarius
+  string 1 1 296 414 Daguerre
+  string 1 1 519 416 Kundt
+  string 1 1 278 419 Gaudibert
+  string 1 1 384 422 Dollond
+  string 1 1 348 424 Penck, Mons
+  string 1 1 497 427 Palisa
+  arc 1 1 376 427 5 5 0 23040
+  string 1 1 378 424 Apollo 16
+  string 1 1 196 433 Somerville
+  string 1 1 229 435 Fecunditatis, Mare
+  string 1 1 605 440 Riphaeus, Montes
+  string 1 1 548 445 Parry, Rimae
+  string 1 1 760 448 Grimaldi
+  string 1 1 741 452 Damoiseau
+  string 1 1 468 454 Sporer
+  arc 1 1 550 456 5 5 0 23040
+  string 1 1 552 453 Apollo 14
+  string 1 1 774 460 Riccioli
+  arc 1 1 581 458 5 5 0 23040
+  string 1 1 583 455 Apollo 12
+  string 1 1 454 465 Reumur
+  string 1 1 175 467 Van Vleck
+  string 1 1 404 471 Lade
+  string 1 1 333 474 Moltke
+draw f 1 3/14.29/2025 opt 15 orientation: 101 bytes 05f2064eafb5f104
+  hook 0
+  string 1 1 481 127 S
+  string 1 1 481 849 N
+  string 1 1 123 489 E
+  string 1 1 840 489 W
+draw f 1 3/14.29/2025 opt 15 want: 984 bytes 5f1ad7505fbfaa50
+draw f 1 12/19.9/2026 opt 0 umbra: 0 bytes 14650fb0739d0383
+draw f 1 12/19.9/2026 opt 0 sub: 84 bytes 75656b48c1a3a55f
+  line 1 1 467 521 475 529
+  line 1 1 467 529 475 521
+  arc 1 1 738 496 4 4 0 23040
+draw f 1 12/19.9/2026 opt 0 libr: 36 bytes 09c1fd0a94e35583
+  fillarc 1 1 239 677 14 14 0 23040
+draw f 1 12/19.9/2026 opt 0 grid: 9231 bytes 3de3ff713a243a36
+draw f 1 12/19.9/2026 opt 0 labels: 9 bytes 13a89c0532c6c45a
+  hook 0
+draw f 1 12/19.9/2026 opt 0 orientation: 101 bytes 262a60350326fb53
+  hook 0
+  string 1 1 481 128 N
+  string 1 1 481 849 S
+  string 1 1 123 489 W
+  string 1 1 840 489 E
+draw f 1 12/19.9/2026 opt 0 want: 984 bytes 6931f983fd301ca3
+draw f 1 12/19.9/2026 opt 1 umbra: 0 bytes 14650fb0739d0383
+draw f 1 12/19.9/2026 opt 1 sub: 84 bytes b3aa1c8c31e76150
+draw f 1 12/19.9/2026 opt 1 libr: 36 bytes fe354347cfaea4ef
+draw f 1 12/19.9/2026 opt 1 grid: 9231 bytes b0e0b886cab36c8f
+draw f 1 12/19.9/2026 opt 1 labels: 9 bytes 13a89c0532c6c45a
+draw f 1 12/19.9/2026 opt 1 orientation: 101 bytes 85e2048c20c9b909
+draw f 1 12/19.9/2026 opt 1 want: 984 bytes 6931f983fd301ca3
+draw f 1 12/19.9/2026 opt 2 umbra: 0 bytes 14650fb0739d0383
+draw f 1 12/19.9/2026 opt 2 sub: 84 bytes 014a7c4ebb8b82f1
+draw f 1 12/19.9/2026 opt 2 libr: 36 bytes 2165615b6b5f90c0
+draw f 1 12/19.9/2026 opt 2 grid: 9231 bytes 33a8588c93f50886
+draw f 1 12/19.9/2026 opt 2 labels: 9 bytes 13a89c0532c6c45a
+draw f 1 12/19.9/2026 opt 2 orientation: 101 bytes 5e4ed5e17dbc3fd5
+draw f 1 12/19.9/2026 opt 2 want: 984 bytes 6931f983fd301ca3
+draw f 1 12/19.9/2026 opt 3 umbra: 0 bytes 14650fb0739d0383
+draw f 1 12/19.9/2026 opt 3 sub: 84 bytes 560d6eca3f4233c2
+draw f 1 12/19.9/2026 opt 3 libr: 36 bytes 9485106ffb86fb4c
+draw f 1 12/19.9/2026 opt 3 grid: 9231 bytes 9386636b5bc91c47
+draw f 1 12/19.9/2026 opt 3 labels: 9 bytes 13a89c0532c6c45a
+draw f 1 12/19.9/2026 opt 3 orientation: 101 bytes 05f2064eafb5f104
+draw f 1 12/19.9/2026 opt 3 want: 984 bytes 6931f983fd301ca3
+draw f 1 12/19.9/2026 opt 4 umbra: 0 bytes 14650fb0739d0383
+draw f 1 12/19.9/2026 opt 4 sub: 84 bytes 75656b48c1a3a55f
+draw f 1 12/19.9/2026 opt 4 libr: 36 bytes 09c1fd0a94e35583
+draw f 1 12/19.9/2026 opt 4 grid: 9231 bytes 3de3ff713a243a36
+draw f 1 12/19.9/2026 opt 4 labels: 4385 bytes de4ccc1990e8ab73
+draw f 1 12/19.9/2026 opt 4 orientation: 101 bytes 66e943f17cacec68
+draw f 1 12/19.9/2026 opt 4 want: 984 bytes 2462b185ddaa898e
+draw f 1 12/19.9/2026 opt 5 umbra: 0 bytes 14650fb0739d0383
+draw f 1 12/19.9/2026 opt 5 sub: 84 bytes b3aa1c8c31e76150
+  line 1 1 494 521 502 529
+  line 1 1 494 529 502 521
+  arc 1 1 227 496 4 4 0 23040
+draw f 1 12/19.9/2026 opt 5 libr: 36 bytes fe354347cfaea4ef
+  fillarc 1 1 716 677 14 14 0 23040
+draw f 1 12/19.9/2026 opt 5 grid: 9231 bytes b0e0b886cab36c8f
+draw f 1 12/19.9/2026 opt 5 labels: 4385 bytes 80fc5f21d7e42af3
+  hook 0
+  arc 1 1 539 271 5 5 0 23040
+  string 1 1 541 268 Chang'e 3
+  arc 1 1 210 470 5 5 0 23040
+  string 1 1 212 467 Luna 18
+  arc 1 1 675 503 5 5 0 23040
+  string 1 1 677 500 Surveyor 1
+  string 1 1 475 175 Peary
+  string 1 1 442 181 De Sitter
+  string 1 1 563 188 Pascal
+  string 1 1 530 192 Philolaus
+  string 1 1 483 201 Epigenes
+  string 1 1 345 207 Hayn
+  string 1 1 575 214 J. Herschel
+  string 1 1 345 222 De La Rue
+  string 1 1 633 228 Oenopides
+  string 1 1 559 240 La Condamine
+  string 1 1 674 247 Repsold
+  string 1 1 562 253 Maupertuis
+  string 1 1 589 262 Jura, Montes
+  string 1 1 680 266 Dechen
+  string 1 1 362 270 Burg
+  string 1 1 633 274 Louville
+  string 1 1 287 280 Shuckburgh
+  string 1 1 631 284 Mairan
+  string 1 1 336 289 Grove
+  string 1 1 418 295 Calippus
+  string 1 1 407 303 Calippus, Rima
+  string 1 1 699 310 Naumann
+  string 1 1 309 318 Hall
+  string 1 1 745 322 Aston
+  string 1 1 337 326 Posidonius, Rimae
+  string 1 1 247 330 Burckhardt
+  string 1 1 647 336 Angstrom
+  string 1 1 698 338 Whiston, Dorsa
+  string 1 1 664 341 Van Biesbroeck
+  string 1 1 758 345 Voskresenskiy
+  string 1 1 711 346 Golgi
+  string 1 1 691 347 Herodotus, Mons
+  string 1 1 699 350 Raman
+  string 1 1 370 351 Azara, Dorsum
+  string 1 1 748 352 Russell
+  string 1 1 442 356 Hadley Delta, Mons
+  string 1 1 428 360 Joy
+  string 1 1 499 363 MacMillan
+  string 1 1 399 365 Hornsby
+  string 1 1 687 368 Herodotus
+  string 1 1 334 373 Borel
+  string 1 1 312 377 Littrow
+  string 1 1 741 380 Seleucus
+  string 1 1 482 384 Huxley
+  string 1 1 189 385 Cannon
+  string 1 1 773 389 Balboa
+  string 1 1 719 393 Procellarum, Oceanus
+  string 1 1 571 397 Draper
+  string 1 1 777 400 Dalton
+  string 1 1 761 402 Krafft
+  string 1 1 248 405 Proclus
+  string 1 1 387 411 Hiemalis, Lacus
+  string 1 1 316 413 Jansen, Rima
+  string 1 1 188 416 Hansen
+  string 1 1 440 420 Vaporum, Mare
+  string 1 1 684 423 Marius A
+  string 1 1 365 428 Honoris, Sinus
+  string 1 1 532 435 Stadius
+  string 1 1 565 439 Copernicus
+  string 1 1 378 443 Julius Caesar
+  string 1 1 653 448 Kepler
+  string 1 1 417 451 Hyginus, Rima
+  string 1 1 471 455 Bode
+  string 1 1 392 458 Silberschlag
+  string 1 1 647 466 Encke
+  string 1 1 439 469 Triesnecker
+  string 1 1 277 473 Menzel
+  string 1 1 173 476 Schubert
+  string 1 1 380 479 D'Arrest
+  string 1 1 231 481 Anville
+  string 1 1 336 484 Collins
+  string 1 1 250 486 Secchi, Rimae
+  string 1 1 432 491 Rhaeticus
+  string 1 1 497 790 Newton
+  string 1 1 485 781 Moretus
+  string 1 1 559 775 Kircher
+  string 1 1 521 767 Blancanus
+  string 1 1 541 759 Scheiner
+  string 1 1 573 753 Weigel
+  string 1 1 396 744 Asclepi
+  string 1 1 589 734 Schiller
+  string 1 1 286 727 Lyot
+  string 1 1 615 724 Noggerath
+  string 1 1 360 716 Dove
+  string 1 1 344 714 Lockyer
+  string 1 1 300 711 Mallet
+  string 1 1 265 705 Oken
+  string 1 1 431 700 Faraday
+  string 1 1 441 695 Stofler
+  string 1 1 537 688 Heinsius
+  string 1 1 318 686 Brenner
+  string 1 1 680 681 Lacroix
+  string 1 1 499 673 Ball
+  string 1 1 332 666 Stiborius
+  string 1 1 556 661 Cichus
+  string 1 1 261 658 Stevinus
+  string 1 1 550 654 Weiss
+  string 1 1 639 649 Lee
+  string 1 1 554 646 Hesiodus, Rima
+  string 1 1 373 643 Wilkins
+  string 1 1 645 639 Doppelmayer
+  string 1 1 637 636 Puiseux
+  string 1 1 225 629 Palitzsch, Vallis
+  string 1 1 511 627 Lippershey
+  string 1 1 230 623 Petavius
+  string 1 1 354 619 Altai, Rupes
+  string 1 1 419 615 Playfair
+  string 1 1 365 611 Fermat
+  string 1 1 522 607 Nicollet
+  string 1 1 543 604 Nubium, Mare
+  string 1 1 204 599 Balmer
+  string 1 1 252 593 Monge
+  string 1 1 345 588 Catharina
+  string 1 1 246 585 Cook
+  string 1 1 429 580 Argelander
+  string 1 1 717 577 Fontana
+  string 1 1 253 572 Colombo
+  string 1 1 442 569 Parrot
+  string 1 1 476 565 Alphonsus
+  string 1 1 182 560 Ansgarius
+  string 1 1 296 555 Daguerre
+  string 1 1 519 553 Kundt
+  string 1 1 278 550 Gaudibert
+  string 1 1 384 547 Dollond
+  string 1 1 348 545 Penck, Mons
+  string 1 1 497 542 Palisa
+  string 1 1 196 536 Somerville
+  string 1 1 229 534 Fecunditatis, Mare
+  string 1 1 605 529 Riphaeus, Montes
+  string 1 1 548 524 Parry, Rimae
+  string 1 1 760 521 Grimaldi
+  string 1 1 741 517 Damoiseau
+  string 1 1 468 515 Sporer
+  string 1 1 774 509 Riccioli
+  string 1 1 454 504 Reumur
+  string 1 1 175 502 Van Vleck
+  string 1 1 404 498 Lade
+  string 1 1 333 495 Moltke
+draw f 1 12/19.9/2026 opt 5 orientation: 101 bytes dc3e8a08fb159eb6
+  hook 0
+  string 1 1 480 127 N
+  string 1 1 480 849 S
+  string 1 1 121 489 E
+  string 1 1 840 489 W
+draw f 1 12/19.9/2026 opt 5 want: 984 bytes 2462b185ddaa898e
+draw f 1 12/19.9/2026 opt 6 umbra: 0 bytes 14650fb0739d0383
+draw f 1 12/19.9/2026 opt 6 sub: 84 bytes 014a7c4ebb8b82f1
+draw f 1 12/19.9/2026 opt 6 libr: 36 bytes 2165615b6b5f90c0
+draw f 1 12/19.9/2026 opt 6 grid: 9231 bytes 33a8588c93f50886
+draw f 1 12/19.9/2026 opt 6 labels: 4385 bytes 6110fc2b5a4d66c0
+draw f 1 12/19.9/2026 opt 6 orientation: 101 bytes 68c273ffb8ebd3a9
+draw f 1 12/19.9/2026 opt 6 want: 984 bytes 2462b185ddaa898e
+draw f 1 12/19.9/2026 opt 7 umbra: 0 bytes 14650fb0739d0383
+draw f 1 12/19.9/2026 opt 7 sub: 84 bytes 560d6eca3f4233c2
+draw f 1 12/19.9/2026 opt 7 libr: 36 bytes 9485106ffb86fb4c
+draw f 1 12/19.9/2026 opt 7 grid: 9231 bytes 9386636b5bc91c47
+draw f 1 12/19.9/2026 opt 7 labels: 4385 bytes d731edc8f6fcc318
+draw f 1 12/19.9/2026 opt 7 orientation: 101 bytes 96010daffa43f1ab
+draw f 1 12/19.9/2026 opt 7 want: 984 bytes 2462b185ddaa898e
+draw f 1 12/19.9/2026 opt 8 umbra: 0 bytes 14650fb0739d0383
+draw f 1 12/19.9/2026 opt 8 sub: 84 bytes 75656b48c1a3a55f
+draw f 1 12/19.9/2026 opt 8 libr: 36 bytes 09c1fd0a94e35583
+draw f 1 12/19.9/2026 opt 8 grid: 9231 bytes 3de3ff713a243a36
+draw f 1 12/19.9/2026 opt 8 labels: 1637 bytes ff4b575bc4e72983
+draw f 1 12/19.9/2026 opt 8 orientation: 101 bytes 0ea5488189bc2c7f
+draw f 1 12/19.9/2026 opt 8 want: 984 bytes 0f2aeace8a50057e
+draw f 1 12/19.9/2026 opt 9 umbra: 0 bytes 14650fb0739d0383
+draw f 1 12/19.9/2026 opt 9 sub: 84 bytes b3aa1c8c31e76150
+draw f 1 12/19.9/2026 opt 9 libr: 36 bytes fe354347cfaea4ef
+draw f 1 12/19.9/2026 opt 9 grid: 9231 bytes b0e0b886cab36c8f
+draw f 1 12/19.9/2026 opt 9 labels: 1637 bytes 7a013c7962f9eb9e
+draw f 1 12/19.9/2026 opt 9 orientation: 101 bytes 5724676fbb83173a
+draw f 1 12/19.9/2026 opt 9 want: 984 bytes 0f2aeace8a50057e
+draw f 1 12/19.9/2026 opt 10 umbra: 0 bytes 14650fb0739d0383
+draw f 1 12/19.9/2026 opt 10 sub: 84 bytes 014a7c4ebb8b82f1
+  line 1 1 467 440 475 448
+  line 1 1 467 448 475 440
+  arc 1 1 738 469 4 4 0 23040
+draw f 1 12/19.9/2026 opt 10 libr: 36 bytes 2165615b6b5f90c0
+  fillarc 1 1 239 278 14 14 0 23040
+draw f 1 12/19.9/2026 opt 10 grid: 9231 bytes 33a8588c93f50886
+draw f 1 12/19.9/2026 opt 10 labels: 1637 bytes 75a20a33a2a55cf0
+  hook 0
+  arc 1 1 426 694 5 5 0 23040
+  string 1 1 428 691 Chang'e 3
+  arc 1 1 306 525 5 5 0 23040
+  string 1 1 308 522 Luna 7
+  arc 1 1 221 525 5 5 0 23040
+  string 1 1 223 522 Luna 8
+  arc 1 1 217 514 5 5 0 23040
+  string 1 1 219 511 Luna 9
+  arc 1 1 754 567 5 5 0 23040
+  string 1 1 756 564 Luna 15
+  arc 1 1 756 472 5 5 0 23040
+  string 1 1 758 469 Luna 16
+  arc 1 1 351 669 5 5 0 23040
+  string 1 1 353 666 Luna 17
+  arc 1 1 755 495 5 5 0 23040
+  string 1 1 757 492 Luna 18
+  arc 1 1 756 495 5 5 0 23040
+  string 1 1 758 492 Luna 20
+  arc 1 1 646 612 5 5 0 23040
+  string 1 1 648 609 Luna 21
+  arc 1 1 764 544 5 5 0 23040
+  string 1 1 766 541 Luna 24
+  arc 1 1 400 420 5 5 0 23040
+  string 1 1 402 417 Ranger 7
+  arc 1 1 636 490 5 5 0 23040
+  string 1 1 638 487 Ranger 8
+  arc 1 1 496 545 5 5 0 23040
+  string 1 1 498 542 Ranger 9
+  arc 1 1 290 462 5 5 0 23040
+  string 1 1 292 459 Surveyor 1
+  arc 1 1 402 528 5 5 0 23040
+  string 1 1 404 525 Surveyor 2
+  arc 1 1 384 458 5 5 0 23040
+  string 1 1 386 455 Surveyor 3
+  arc 1 1 502 478 5 5 0 23040
+  string 1 1 504 475 Surveyor 4
+  arc 1 1 629 483 5 5 0 23040
+  string 1 1 631 480 Surveyor 5
+  arc 1 1 502 478 5 5 0 23040
+  string 1 1 504 475 Surveyor 6
+  arc 1 1 457 273 5 5 0 23040
+  string 1 1 459 270 Surveyor 7
+  arc 1 1 525 613 5 5 0 23040
+  string 1 1 527 610 Apollo 15
+  arc 1 1 654 583 5 5 0 23040
+  string 1 1 656 580 Apollo 17
+  arc 1 1 630 479 5 5 0 23040
+  string 1 1 632 476 Apollo 11
+  arc 1 1 589 427 5 5 0 23040
+  string 1 1 591 424 Apollo 16
+  arc 1 1 415 456 5 5 0 23040
+  string 1 1 417 453 Apollo 14
+  arc 1 1 384 458 5 5 0 23040
+  string 1 1 386 455 Apollo 12
+draw f 1 12/19.9/2026 opt 10 orientation: 101 bytes f117baf97902892e
+  hook 0
+  string 1 1 481 128 S
+  string 1 1 481 849 N
+  string 1 1 122 489 W
+  string 1 1 840 489 E
+draw f 1 12/19.9/2026 opt 10 want: 984 bytes 0f2aeace8a50057e
+draw f 1 12/19.9/2026 opt 11 umbra: 0 bytes 14650fb0739d0383
+draw f 1 12/19.9/2026 opt 11 sub: 84 bytes 560d6eca3f4233c2
+draw f 1 12/19.9/2026 opt 11 libr: 36 bytes 9485106ffb86fb4c
+draw f 1 12/19.9/2026 opt 11 grid: 9231 bytes 9386636b5bc91c47
+draw f 1 12/19.9/2026 opt 11 labels: 1637 bytes 272587e6a7a00e49
+draw f 1 12/19.9/2026 opt 11 orientation: 101 bytes ae73df0d5771fc38
+draw f 1 12/19.9/2026 opt 11 want: 984 bytes 0f2aeace8a50057e
+draw f 1 12/19.9/2026 opt 12 umbra: 0 bytes 14650fb0739d0383
+draw f 1 12/19.9/2026 opt 12 sub: 84 bytes 75656b48c1a3a55f
+draw f 1 12/19.9/2026 opt 12 libr: 36 bytes 09c1fd0a94e35583
+draw f 1 12/19.9/2026 opt 12 grid: 9231 bytes 3de3ff713a243a36
+draw f 1 12/19.9/2026 opt 12 labels: 5831 bytes 95a3288d296f196c
+draw f 1 12/19.9/2026 opt 12 orientation: 101 bytes 262a60350326fb53
+draw f 1 12/19.9/2026 opt 12 want: 984 bytes 5f1ad7505fbfaa50
+draw f 1 12/19.9/2026 opt 13 umbra: 0 bytes 14650fb0739d0383
+draw f 1 12/19.9/2026 opt 13 sub: 84 bytes b3aa1c8c31e76150
+draw f 1 12/19.9/2026 opt 13 libr: 36 bytes fe354347cfaea4ef
+draw f 1 12/19.9/2026 opt 13 grid: 9231 bytes b0e0b886cab36c8f
+draw f 1 12/19.9/2026 opt 13 labels: 5831 bytes fc4407a1e822df68
+draw f 1 12/19.9/2026 opt 13 orientation: 101 bytes 85e2048c20c9b909
+draw f 1 12/19.9/2026 opt 13 want: 984 bytes 5f1ad7505fbfaa50
+draw f 1 12/19.9/2026 opt 14 umbra: 0 bytes 14650fb0739d0383
+draw f 1 12/19.9/2026 opt 14 sub: 84 bytes 014a7c4ebb8b82f1
+draw f 1 12/19.9/2026 opt 14 libr: 36 bytes 2165615b6b5f90c0
+draw f 1 12/19.9/2026 opt 14 grid: 9231 bytes 33a8588c93f50886
+draw f 1 12/19.9/2026 opt 14 labels: 5831 bytes 2efd4d0c09cf8465
+draw f 1 12/19.9/2026 opt 14 orientation: 101 bytes 5e4ed5e17dbc3fd5
+draw f 1 12/19.9/2026 opt 14 want: 984 bytes 5f1ad7505fbfaa50
+draw f 1 12/19.9/2026 opt 15 umbra: 0 bytes 14650fb0739d0383
+draw f 1 12/19.9/2026 opt 15 sub: 84 bytes 560d6eca3f4233c2
+  line 1 1 494 440 502 448
+  line 1 1 494 448 502 440
+  arc 1 1 227 469 4 4 0 23040
+draw f 1 12/19.9/2026 opt 15 libr: 36 bytes 9485106ffb86fb4c
+  fillarc 1 1 716 278 14 14 0 23040
+draw f 1 12/19.9/2026 opt 15 grid: 9231 bytes 9386636b5bc91c47
+draw f 1 12/19.9/2026 opt 15 labels: 5831 bytes 3bb1402e3f41a5d9
+  hook 0
+  arc 1 1 539 694 5 5 0 23040
+  string 1 1 541 691 Chang'e 3
+  arc 1 1 659 525 5 5 0 23040
+  string 1 1 661 522 Luna 7
+  arc 1 1 744 525 5 5 0 23040
+  string 1 1 746 522 Luna 8
+  arc 1 1 748 514 5 5 0 23040
+  string 1 1 750 511 Luna 9
+  arc 1 1 211 567 5 5 0 23040
+  string 1 1 213 564 Luna 15
+  arc 1 1 209 472 5 5 0 23040
+  string 1 1 211 469 Luna 16
+  arc 1 1 614 669 5 5 0 23040
+  string 1 1 616 666 Luna 17
+  arc 1 1 210 495 5 5 0 23040
+  string 1 1 212 492 Luna 18
+  arc 1 1 209 495 5 5 0 23040
+  string 1 1 211 492 Luna 20
+  arc 1 1 319 612 5 5 0 23040
+  string 1 1 321 609 Luna 21
+  arc 1 1 201 544 5 5 0 23040
+  string 1 1 203 541 Luna 24
+  arc 1 1 565 420 5 5 0 23040
+  string 1 1 567 417 Ranger 7
+  arc 1 1 329 490 5 5 0 23040
+  string 1 1 331 487 Ranger 8
+  arc 1 1 469 545 5 5 0 23040
+  string 1 1 471 542 Ranger 9
+  arc 1 1 675 462 5 5 0 23040
+  string 1 1 677 459 Surveyor 1
+  arc 1 1 563 528 5 5 0 23040
+  string 1 1 565 525 Surveyor 2
+  arc 1 1 581 458 5 5 0 23040
+  string 1 1 583 455 Surveyor 3
+  arc 1 1 463 478 5 5 0 23040
+  string 1 1 465 475 Surveyor 4
+  arc 1 1 336 483 5 5 0 23040
+  string 1 1 338 480 Surveyor 5
+  arc 1 1 463 478 5 5 0 23040
+  string 1 1 465 475 Surveyor 6
+  arc 1 1 508 273 5 5 0 23040
+  string 1 1 510 270 Surveyor 7
+  string 1 1 475 794 Peary
+  string 1 1 442 788 De Sitter
+  string 1 1 563 781 Pascal
+  string 1 1 530 777 Philolaus
+  string 1 1 483 768 Epigenes
+  string 1 1 345 762 Hayn
+  string 1 1 575 755 J. Herschel
+  string 1 1 345 747 De La Rue
+  string 1 1 633 741 Oenopides
+  string 1 1 559 729 La Condamine
+  string 1 1 674 722 Repsold
+  string 1 1 562 716 Maupertuis
+  string 1 1 589 707 Jura, Montes
+  string 1 1 680 703 Dechen
+  string 1 1 362 699 Burg
+  string 1 1 633 695 Louville
+  string 1 1 287 689 Shuckburgh
+  string 1 1 631 685 Mairan
+  string 1 1 336 680 Grove
+  string 1 1 418 674 Calippus
+  string 1 1 407 666 Calippus, Rima
+  string 1 1 699 659 Naumann
+  string 1 1 309 651 Hall
+  string 1 1 745 647 Aston
+  string 1 1 337 643 Posidonius, Rimae
+  string 1 1 247 639 Burckhardt
+  string 1 1 647 633 Angstrom
+  string 1 1 698 631 Whiston, Dorsa
+  string 1 1 664 628 Van Biesbroeck
+  string 1 1 758 624 Voskresenskiy
+  string 1 1 711 623 Golgi
+  string 1 1 691 622 Herodotus, Mons
+  string 1 1 699 619 Raman
+  string 1 1 370 618 Azara, Dorsum
+  string 1 1 748 617 Russell
+  arc 1 1 440 613 5 5 0 23040
+  string 1 1 442 610 Apollo 15
+  string 1 1 442 613 Hadley Delta, Mons
+  string 1 1 428 609 Joy
+  string 1 1 499 606 MacMillan
+  string 1 1 399 604 Hornsby
+  string 1 1 687 601 Herodotus
+  string 1 1 334 596 Borel
+  string 1 1 312 592 Littrow
+  string 1 1 741 589 Seleucus
+  string 1 1 482 585 Huxley
+  arc 1 1 311 583 5 5 0 23040
+  string 1 1 313 580 Apollo 17
+  string 1 1 189 584 Cannon
+  string 1 1 773 580 Balboa
+  string 1 1 719 576 Procellarum, Oceanus
+  string 1 1 571 572 Draper
+  string 1 1 777 569 Dalton
+  string 1 1 761 567 Krafft
+  string 1 1 248 564 Proclus
+  string 1 1 387 558 Hiemalis, Lacus
+  string 1 1 316 556 Jansen, Rima
+  string 1 1 188 553 Hansen
+  string 1 1 440 549 Vaporum, Mare
+  string 1 1 684 546 Marius A
+  string 1 1 365 541 Honoris, Sinus
+  string 1 1 532 534 Stadius
+  string 1 1 565 530 Copernicus
+  string 1 1 378 526 Julius Caesar
+  string 1 1 653 521 Kepler
+  string 1 1 417 518 Hyginus, Rima
+  string 1 1 471 514 Bode
+  string 1 1 392 511 Silberschlag
+  string 1 1 647 503 Encke
+  string 1 1 439 500 Triesnecker
+  string 1 1 277 496 Menzel
+  string 1 1 173 493 Schubert
+  string 1 1 380 490 D'Arrest
+  string 1 1 231 488 Anville
+  string 1 1 336 485 Collins
+  string 1 1 250 483 Secchi, Rimae
+  arc 1 1 335 479 5 5 0 23040
+  string 1 1 337 476 Apollo 11
+  string 1 1 432 478 Rhaeticus
+  string 1 1 497 179 Newton
+  string 1 1 485 188 Moretus
+  string 1 1 559 194 Kircher
+  string 1 1 521 202 Blancanus
+  string 1 1 541 210 Scheiner
+  string 1 1 573 216 Weigel
+  string 1 1 396 225 Asclepi
+  string 1 1 589 235 Schiller
+  string 1 1 286 242 Lyot
+  string 1 1 615 245 Noggerath
+  string 1 1 360 253 Dove
+  string 1 1 344 255 Lockyer
+  string 1 1 300 258 Mallet
+  string 1 1 265 264 Oken
+  string 1 1 431 269 Faraday
+  string 1 1 441 274 Stofler
+  string 1 1 537 281 Heinsius
+  string 1 1 318 283 Brenner
+  string 1 1 680 288 Lacroix
+  string 1 1 499 296 Ball
+  string 1 1 332 303 Stiborius
+  string 1 1 556 308 Cichus
+  string 1 1 261 311 Stevinus
+  string 1 1 550 315 Weiss
+  string 1 1 639 320 Lee
+  string 1 1 554 323 Hesiodus, Rima
+  string 1 1 373 326 Wilkins
+  string 1 1 645 330 Doppelmayer
+  string 1 1 637 333 Puiseux
+  string 1 1 225 340 Palitzsch, Vallis
+  string 1 1 511 342 Lippershey
+  string 1 1 230 346 Petavius
+  string 1 1 354 350 Altai, Rupes
+  string 1 1 419 354 Playfair
+  string 1 1 365 358 Fermat
+  string 1 1 522 362 Nicollet
+  string 1 1 543 365 Nubium, Mare
+  string 1 1 204 370 Balmer
+  string 1 1 252 376 Monge
+  string 1 1 345 381 Catharina
+  string 1 1 246 384 Cook
+  string 1 1 429 389 Argelander
+  string 1 1 717 392 Fontana
+  string 1 1 253 397 Colombo
+  string 1 1 442 400 Parrot
+  string 1 1 476 404 Alphonsus
+  string 1 1 182 409 Ansgarius
+  string 1 1 296 414 Daguerre
+  string 1 1 519 416 Kundt
+  string 1 1 278 419 Gaudibert
+  string 1 1 384 422 Dollond
+  string 1 1 348 424 Penck, Mons
+  string 1 1 497 427 Palisa
+  arc 1 1 376 427 5 5 0 23040
+  string 1 1 378 424 Apollo 16
+  string 1 1 196 433 Somerville
+  string 1 1 229 435 Fecunditatis, Mare
+  string 1 1 605 440 Riphaeus, Montes
+  string 1 1 548 445 Parry, Rimae
+  string 1 1 760 448 Grimaldi
+  string 1 1 741 452 Damoiseau
+  string 1 1 468 454 Sporer
+  arc 1 1 550 456 5 5 0 23040
+  string 1 1 552 453 Apollo 14
+  string 1 1 774 460 Riccioli
+  arc 1 1 581 458 5 5 0 23040
+  string 1 1 583 455 Apollo 12
+  string 1 1 454 465 Reumur
+  string 1 1 175 467 Van Vleck
+  string 1 1 404 471 Lade
+  string 1 1 333 474 Moltke
+draw f 1 12/19.9/2026 opt 15 orientation: 101 bytes 05f2064eafb5f104
+  hook 0
+  string 1 1 481 127 S
+  string 1 1 481 849 N
+  string 1 1 123 489 E
+  string 1 1 840 489 W
+draw f 1 12/19.9/2026 opt 15 want: 984 bytes 5f1ad7505fbfaa50
+draw f 1 9/7.76/2025 opt 0 umbra: 95 bytes 5d4bf00c4c680475
+  arc 0 1 -289 -663 1668 1668 0 23040
+  hook 1
+  arc 0 1 -901 -1275 2892 2892 0 23040
+  hook 2
+draw f 1 9/7.76/2025 opt 0 sub: 84 bytes adf092d18e687f14
+  line 1 1 485 485 493 493
+  line 1 1 485 493 493 485
+  arc 1 1 487 489 4 4 0 23040
+draw f 1 9/7.76/2025 opt 0 libr: 36 bytes a3aef14ceff7f857
+  fillarc 1 1 169 448 14 14 0 23040
+draw f 1 9/7.76/2025 opt 0 grid: 9231 bytes 3de3ff713a243a36
+draw f 1 9/7.76/2025 opt 0 labels: 9 bytes 13a89c0532c6c45a
+  hook 0
+draw f 1 9/7.76/2025 opt 0 orientation: 101 bytes 262a60350326fb53
+  hook 0
+  string 1 1 481 128 N
+  string 1 1 481 849 S
+  string 1 1 123 489 W
+  string 1 1 840 489 E
+draw f 1 9/7.76/2025 opt 0 want: 984 bytes 6931f983fd301ca3
+draw f 1 9/7.76/2025 opt 1 umbra: 96 bytes fe4ea06775d5f142
+draw f 1 9/7.76/2025 opt 1 sub: 84 bytes 84e23efb14ddea9a
+draw f 1 9/7.76/2025 opt 1 libr: 36 bytes 013f3e25096a9d98
+draw f 1 9/7.76/2025 opt 1 grid: 9231 bytes b0e0b886cab36c8f
+draw f 1 9/7.76/2025 opt 1 labels: 9 bytes 13a89c0532c6c45a
+draw f 1 9/7.76/2025 opt 1 orientation: 101 bytes 85e2048c20c9b909
+draw f 1 9/7.76/2025 opt 1 want: 984 bytes 6931f983fd301ca3
+draw f 1 9/7.76/2025 opt 2 umbra: 93 bytes 42fa67dceeb86ffa
+draw f 1 9/7.76/2025 opt 2 sub: 84 bytes 5dd776f385878652
+draw f 1 9/7.76/2025 opt 2 libr: 36 bytes 091aea6427a5c42d
+draw f 1 9/7.76/2025 opt 2 grid: 9231 bytes 33a8588c93f50886
+draw f 1 9/7.76/2025 opt 2 labels: 9 bytes 13a89c0532c6c45a
+draw f 1 9/7.76/2025 opt 2 orientation: 101 bytes 5e4ed5e17dbc3fd5
+draw f 1 9/7.76/2025 opt 2 want: 984 bytes 6931f983fd301ca3
+draw f 1 9/7.76/2025 opt 3 umbra: 94 bytes 415a7709a9a34867
+draw f 1 9/7.76/2025 opt 3 sub: 84 bytes c8ed7dbff1bacd5c
+draw f 1 9/7.76/2025 opt 3 libr: 36 bytes 7dd3d763b0121a52
+draw f 1 9/7.76/2025 opt 3 grid: 9231 bytes 9386636b5bc91c47
+draw f 1 9/7.76/2025 opt 3 labels: 9 bytes 13a89c0532c6c45a
+draw f 1 9/7.76/2025 opt 3 orientation: 101 bytes 05f2064eafb5f104
+draw f 1 9/7.76/2025 opt 3 want: 984 bytes 6931f983fd301ca3
+draw f 1 9/7.76/2025 opt 4 umbra: 95 bytes 5d4bf00c4c680475
+draw f 1 9/7.76/2025 opt 4 sub: 84 bytes adf092d18e687f14
+draw f 1 9/7.76/2025 opt 4 libr: 36 bytes a3aef14ceff7f857
+draw f 1 9/7.76/2025 opt 4 grid: 9231 bytes 3de3ff713a243a36
+draw f 1 9/7.76/2025 opt 4 labels: 4385 bytes de4ccc1990e8ab73
+draw f 1 9/7.76/2025 opt 4 orientation: 101 bytes 66e943f17cacec68
+draw f 1 9/7.76/2025 opt 4 want: 984 bytes 2462b185ddaa898e
+draw f 1 9/7.76/2025 opt 5 umbra: 96 bytes fe4ea06775d5f142
+  arc 0 1 -410 -663 1668 1668 0 23040
+  hook 1
+  arc 0 1 -1022 -1275 2892 2892 0 23040
+  hook 2
+draw f 1 9/7.76/2025 opt 5 sub: 84 bytes 84e23efb14ddea9a
+  line 1 1 476 485 484 493
+  line 1 1 476 493 484 485
+  arc 1 1 478 489 4 4 0 23040
+draw f 1 9/7.76/2025 opt 5 libr: 36 bytes 013f3e25096a9d98
+  fillarc 1 1 786 448 14 14 0 23040
+draw f 1 9/7.76/2025 opt 5 grid: 9231 bytes b0e0b886cab36c8f
+draw f 1 9/7.76/2025 opt 5 labels: 4385 bytes 80fc5f21d7e42af3
+  hook 0
+  arc 1 1 539 271 5 5 0 23040
+  string 1 1 541 268 Chang'e 3
+  arc 1 1 210 470 5 5 0 23040
+  string 1 1 212 467 Luna 18
+  arc 1 1 675 503 5 5 0 23040
+  string 1 1 677 500 Surveyor 1
+  string 1 1 475 175 Peary
+  string 1 1 442 181 De Sitter
+  string 1 1 563 188 Pascal
+  string 1 1 530 192 Philolaus
+  string 1 1 483 201 Epigenes
+  string 1 1 345 207 Hayn
+  string 1 1 575 214 J. Herschel
+  string 1 1 345 222 De La Rue
+  string 1 1 633 228 Oenopides
+  string 1 1 559 240 La Condamine
+  string 1 1 674 247 Repsold
+  string 1 1 562 253 Maupertuis
+  string 1 1 589 262 Jura, Montes
+  string 1 1 680 266 Dechen
+  string 1 1 362 270 Burg
+  string 1 1 633 274 Louville
+  string 1 1 287 280 Shuckburgh
+  string 1 1 631 284 Mairan
+  string 1 1 336 289 Grove
+  string 1 1 418 295 Calippus
+  string 1 1 407 303 Calippus, Rima
+  string 1 1 699 310 Naumann
+  string 1 1 309 318 Hall
+  string 1 1 745 322 Aston
+  string 1 1 337 326 Posidonius, Rimae
+  string 1 1 247 330 Burckhardt
+  string 1 1 647 336 Angstrom
+  string 1 1 698 338 Whiston, Dorsa
+  string 1 1 664 341 Van Biesbroeck
+  string 1 1 758 345 Voskresenskiy
+  string 1 1 711 346 Golgi
+  string 1 1 691 347 Herodotus, Mons
+  string 1 1 699 350 Raman
+  string 1 1 370 351 Azara, Dorsum
+  string 1 1 748 352 Russell
+  string 1 1 442 356 Hadley Delta, Mons
+  string 1 1 428 360 Joy
+  string 1 1 499 363 MacMillan
+  string 1 1 399 365 Hornsby
+  string 1 1 687 368 Herodotus
+  string 1 1 334 373 Borel
+  string 1 1 312 377 Littrow
+  string 1 1 741 380 Seleucus
+  string 1 1 482 384 Huxley
+  string 1 1 189 385 Cannon
+  string 1 1 773 389 Balboa
+  string 1 1 719 393 Procellarum, Oceanus
+  string 1 1 571 397 Draper
+  string 1 1 777 400 Dalton
+  string 1 1 761 402 Krafft
+  string 1 1 248 405 Proclus
+  string 1 1 387 411 Hiemalis, Lacus
+  string 1 1 316 413 Jansen, Rima
+  string 1 1 188 416 Hansen
+  string 1 1 440 420 Vaporum, Mare
+  string 1 1 684 423 Marius A
+  string 1 1 365 428 Honoris, Sinus
+  string 1 1 532 435 Stadius
+  string 1 1 565 439 Copernicus
+  string 1 1 378 443 Julius Caesar
+  string 1 1 653 448 Kepler
+  string 1 1 417 451 Hyginus, Rima
+  string 1 1 471 455 Bode
+  string 1 1 392 458 Silberschlag
+  string 1 1 647 466 Encke
+  string 1 1 439 469 Triesnecker
+  string 1 1 277 473 Menzel
+  string 1 1 173 476 Schubert
+  string 1 1 380 479 D'Arrest
+  string 1 1 231 481 Anville
+  string 1 1 336 484 Collins
+  string 1 1 250 486 Secchi, Rimae
+  string 1 1 432 491 Rhaeticus
+  string 1 1 497 790 Newton
+  string 1 1 485 781 Moretus
+  string 1 1 559 775 Kircher
+  string 1 1 521 767 Blancanus
+  string 1 1 541 759 Scheiner
+  string 1 1 573 753 Weigel
+  string 1 1 396 744 Asclepi
+  string 1 1 589 734 Schiller
+  string 1 1 286 727 Lyot
+  string 1 1 615 724 Noggerath
+  string 1 1 360 716 Dove
+  string 1 1 344 714 Lockyer
+  string 1 1 300 711 Mallet
+  string 1 1 265 705 Oken
+  string 1 1 431 700 Faraday
+  string 1 1 441 695 Stofler
+  string 1 1 537 688 Heinsius
+  string 1 1 318 686 Brenner
+  string 1 1 680 681 Lacroix
+  string 1 1 499 673 Ball
+  string 1 1 332 666 Stiborius
+  string 1 1 556 661 Cichus
+  string 1 1 261 658 Stevinus
+  string 1 1 550 654 Weiss
+  string 1 1 639 649 Lee
+  string 1 1 554 646 Hesiodus, Rima
+  string 1 1 373 643 Wilkins
+  string 1 1 645 639 Doppelmayer
+  string 1 1 637 636 Puiseux
+  string 1 1 225 629 Palitzsch, Vallis
+  string 1 1 511 627 Lippershey
+  string 1 1 230 623 Petavius
+  string 1 1 354 619 Altai, Rupes
+  string 1 1 419 615 Playfair
+  string 1 1 365 611 Fermat
+  string 1 1 522 607 Nicollet
+  string 1 1 543 604 Nubium, Mare
+  string 1 1 204 599 Balmer
+  string 1 1 252 593 Monge
+  string 1 1 345 588 Catharina
+  string 1 1 246 585 Cook
+  string 1 1 429 580 Argelander
+  string 1 1 717 577 Fontana
+  string 1 1 253 572 Colombo
+  string 1 1 442 569 Parrot
+  string 1 1 476 565 Alphonsus
+  string 1 1 182 560 Ansgarius
+  string 1 1 296 555 Daguerre
+  string 1 1 519 553 Kundt
+  string 1 1 278 550 Gaudibert
+  string 1 1 384 547 Dollond
+  string 1 1 348 545 Penck, Mons
+  string 1 1 497 542 Palisa
+  string 1 1 196 536 Somerville
+  string 1 1 229 534 Fecunditatis, Mare
+  string 1 1 605 529 Riphaeus, Montes
+  string 1 1 548 524 Parry, Rimae
+  string 1 1 760 521 Grimaldi
+  string 1 1 741 517 Damoiseau
+  string 1 1 468 515 Sporer
+  string 1 1 774 509 Riccioli
+  string 1 1 454 504 Reumur
+  string 1 1 175 502 Van Vleck
+  string 1 1 404 498 Lade
+  string 1 1 333 495 Moltke
+draw f 1 9/7.76/2025 opt 5 orientation: 101 bytes dc3e8a08fb159eb6
+  hook 0
+  string 1 1 480 127 N
+  string 1 1 480 849 S
+  string 1 1 121 489 E
+  string 1 1 840 489 W
+draw f 1 9/7.76/2025 opt 5 want: 984 bytes 2462b185ddaa898e
+draw f 1 9/7.76/2025 opt 6 umbra: 93 bytes 42fa67dceeb86ffa
+draw f 1 9/7.76/2025 opt 6 sub: 84 bytes 5dd776f385878652
+draw f 1 9/7.76/2025 opt 6 libr: 36 bytes 091aea6427a5c42d
+draw f 1 9/7.76/2025 opt 6 grid: 9231 bytes 33a8588c93f50886
+draw f 1 9/7.76/2025 opt 6 labels: 4385 bytes 6110fc2b5a4d66c0
+draw f 1 9/7.76/2025 opt 6 orientation: 101 bytes 68c273ffb8ebd3a9
+draw f 1 9/7.76/2025 opt 6 want: 984 bytes 2462b185ddaa898e
+draw f 1 9/7.76/2025 opt 7 umbra: 94 bytes 415a7709a9a34867
+draw f 1 9/7.76/2025 opt 7 sub: 84 bytes c8ed7dbff1bacd5c
+draw f 1 9/7.76/2025 opt 7 libr: 36 bytes 7dd3d763b0121a52
+draw f 1 9/7.76/2025 opt 7 grid: 9231 bytes 9386636b5bc91c47
+draw f 1 9/7.76/2025 opt 7 labels: 4385 bytes d731edc8f6fcc318
+draw f 1 9/7.76/2025 opt 7 orientation: 101 bytes 96010daffa43f1ab
+draw f 1 9/7.76/2025 opt 7 want: 984 bytes 2462b185ddaa898e
+draw f 1 9/7.76/2025 opt 8 umbra: 95 bytes 5d4bf00c4c680475
+draw f 1 9/7.76/2025 opt 8 sub: 84 bytes adf092d18e687f14
+draw f 1 9/7.76/2025 opt 8 libr: 36 bytes a3aef14ceff7f857
+draw f 1 9/7.76/2025 opt 8 grid: 9231 bytes 3de3ff713a243a36
+draw f 1 9/7.76/2025 opt 8 labels: 1637 bytes ff4b575bc4e72983
+draw f 1 9/7.76/2025 opt 8 orientation: 101 bytes 0ea5488189bc2c7f
+draw f 1 9/7.76/2025 opt 8 want: 984 bytes 0f2aeace8a50057e
+draw f 1 9/7.76/2025 opt 9 umbra: 96 bytes fe4ea06775d5f142
+draw f 1 9/7.76/2025 opt 9 sub: 84 bytes 84e23efb14ddea9a
+draw f 1 9/7.76/2025 opt 9 libr: 36 bytes 013f3e25096a9d98
+draw f 1 9/7.76/2025 opt 9 grid: 9231 bytes b0e0b886cab36c8f
+draw f 1 9/7.76/2025 opt 9 labels: 1637 bytes 7a013c7962f9eb9e
+draw f 1 9/7.76/2025 opt 9 orientation: 101 bytes 5724676fbb83173a
+draw f 1 9/7.76/2025 opt 9 want: 984 bytes 0f2aeace8a50057e
+draw f 1 9/7.76/2025 opt 10 umbra: 93 bytes 42fa67dceeb86ffa
+  arc 0 1 -289 -36 1668 1668 0 23040
+  hook 1
+  arc 0 1 -901 -648 2892 2892 0 23040
+  hook 2
+draw f 1 9/7.76/2025 opt 10 sub: 84 bytes 5dd776f385878652
+  line 1 1 485 476 493 484
+  line 1 1 485 484 493 476
+  arc 1 1 487 476 4 4 0 23040
+draw f 1 9/7.76/2025 opt 10 libr: 36 bytes 091aea6427a5c42d
+  fillarc 1 1 169 507 14 14 0 23040
+draw f 1 9/7.76/2025 opt 10 grid: 9231 bytes 33a8588c93f50886
+draw f 1 9/7.76/2025 opt 10 labels: 1637 bytes 75a20a33a2a55cf0
+  hook 0
+  arc 1 1 426 694 5 5 0 23040
+  string 1 1 428 691 Chang'e 3
+  arc 1 1 306 525 5 5 0 23040
+  string 1 1 308 522 Luna 7
+  arc 1 1 221 525 5 5 0 23040
+  string 1 1 223 522 Luna 8
+  arc 1 1 217 514 5 5 0 23040
+  string 1 1 219 511 Luna 9
+  arc 1 1 754 567 5 5 0 23040
+  string 1 1 756 564 Luna 15
+  arc 1 1 756 472 5 5 0 23040
+  string 1 1 758 469 Luna 16
+  arc 1 1 351 669 5 5 0 23040
+  string 1 1 353 666 Luna 17
+  arc 1 1 755 495 5 5 0 23040
+  string 1 1 757 492 Luna 18
+  arc 1 1 756 495 5 5 0 23040
+  string 1 1 758 492 Luna 20
+  arc 1 1 646 612 5 5 0 23040
+  string 1 1 648 609 Luna 21
+  arc 1 1 764 544 5 5 0 23040
+  string 1 1 766 541 Luna 24
+  arc 1 1 400 420 5 5 0 23040
+  string 1 1 402 417 Ranger 7
+  arc 1 1 636 490 5 5 0 23040
+  string 1 1 638 487 Ranger 8
+  arc 1 1 496 545 5 5 0 23040
+  string 1 1 498 542 Ranger 9
+  arc 1 1 290 462 5 5 0 23040
+  string 1 1 292 459 Surveyor 1
+  arc 1 1 402 528 5 5 0 23040
+  string 1 1 404 525 Surveyor 2
+  arc 1 1 384 458 5 5 0 23040
+  string 1 1 386 455 Surveyor 3
+  arc 1 1 502 478 5 5 0 23040
+  string 1 1 504 475 Surveyor 4
+  arc 1 1 629 483 5 5 0 23040
+  string 1 1 631 480 Surveyor 5
+  arc 1 1 502 478 5 5 0 23040
+  string 1 1 504 475 Surveyor 6
+  arc 1 1 457 273 5 5 0 23040
+  string 1 1 459 270 Surveyor 7
+  arc 1 1 525 613 5 5 0 23040
+  string 1 1 527 610 Apollo 15
+  arc 1 1 654 583 5 5 0 23040
+  string 1 1 656 580 Apollo 17
+  arc 1 1 630 479 5 5 0 23040
+  string 1 1 632 476 Apollo 11
+  arc 1 1 589 427 5 5 0 23040
+  string 1 1 591 424 Apollo 16
+  arc 1 1 415 456 5 5 0 23040
+  string 1 1 417 453 Apollo 14
+  arc 1 1 384 458 5 5 0 23040
+  string 1 1 386 455 Apollo 12
+draw f 1 9/7.76/2025 opt 10 orientation: 101 bytes f117baf97902892e
+  hook 0
+  string 1 1 481 128 S
+  string 1 1 481 849 N
+  string 1 1 122 489 W
+  string 1 1 840 489 E
+draw f 1 9/7.76/2025 opt 10 want: 984 bytes 0f2aeace8a50057e
+draw f 1 9/7.76/2025 opt 11 umbra: 94 bytes 415a7709a9a34867
+draw f 1 9/7.76/2025 opt 11 sub: 84 bytes c8ed7dbff1bacd5c
+draw f 1 9/7.76/2025 opt 11 libr: 36 bytes 7dd3d763b0121a52
+draw f 1 9/7.76/2025 opt 11 grid: 9231 bytes 9386636b5bc91c47
+draw f 1 9/7.76/2025 opt 11 labels: 1637 bytes 272587e6a7a00e49
+draw f 1 9/7.76/2025 opt 11 orientation: 101 bytes ae73df0d5771fc38
+draw f 1 9/7.76/2025 opt 11 want: 984 bytes 0f2aeace8a50057e
+draw f 1 9/7.76/2025 opt 12 umbra: 95 bytes 5d4bf00c4c680475
+draw f 1 9/7.76/2025 opt 12 sub: 84 bytes adf092d18e687f14
+draw f 1 9/7.76/2025 opt 12 libr: 36 bytes a3aef14ceff7f857
+draw f 1 9/7.76/2025 opt 12 grid: 9231 bytes 3de3ff713a243a36
+draw f 1 9/7.76/2025 opt 12 labels: 5831 bytes 95a3288d296f196c
+draw f 1 9/7.76/2025 opt 12 orientation: 101 bytes 262a60350326fb53
+draw f 1 9/7.76/2025 opt 12 want: 984 bytes 5f1ad7505fbfaa50
+draw f 1 9/7.76/2025 opt 13 umbra: 96 bytes fe4ea06775d5f142
+draw f 1 9/7.76/2025 opt 13 sub: 84 bytes 84e23efb14ddea9a
+draw f 1 9/7.76/2025 opt 13 libr: 36 bytes 013f3e25096a9d98
+draw f 1 9/7.76/2025 opt 13 grid: 9231 bytes b0e0b886cab36c8f
+draw f 1 9/7.76/2025 opt 13 labels: 5831 bytes fc4407a1e822df68
+draw f 1 9/7.76/2025 opt 13 orientation: 101 bytes 85e2048c20c9b909
+draw f 1 9/7.76/2025 opt 13 want: 984 bytes 5f1ad7505fbfaa50
+draw f 1 9/7.76/2025 opt 14 umbra: 93 bytes 42fa67dceeb86ffa
+draw f 1 9/7.76/2025 opt 14 sub: 84 bytes 5dd776f385878652
+draw f 1 9/7.76/2025 opt 14 libr: 36 bytes 091aea6427a5c42d
+draw f 1 9/7.76/2025 opt 14 grid: 9231 bytes 33a8588c93f50886
+draw f 1 9/7.76/2025 opt 14 labels: 5831 bytes 2efd4d0c09cf8465
+draw f 1 9/7.76/2025 opt 14 orientation: 101 bytes 5e4ed5e17dbc3fd5
+draw f 1 9/7.76/2025 opt 14 want: 984 bytes 5f1ad7505fbfaa50
+draw f 1 9/7.76/2025 opt 15 umbra: 94 bytes 415a7709a9a34867
+  arc 0 1 -410 -36 1668 1668 0 23040
+  hook 1
+  arc 0 1 -1022 -648 2892 2892 0 23040
+  hook 2
+draw f 1 9/7.76/2025 opt 15 sub: 84 bytes c8ed7dbff1bacd5c
+  line 1 1 476 476 484 484
+  line 1 1 476 484 484 476
+  arc 1 1 478 476 4 4 0 23040
+draw f 1 9/7.76/2025 opt 15 libr: 36 bytes 7dd3d763b0121a52
+  fillarc 1 1 786 507 14 14 0 23040
+draw f 1 9/7.76/2025 opt 15 grid: 9231 bytes 9386636b5bc91c47
+draw f 1 9/7.76/2025 opt 15 labels: 5831 bytes 3bb1402e3f41a5d9
+  hook 0
+  arc 1 1 539 694 5 5 0 23040
+  string 1 1 541 691 Chang'e 3
+  arc 1 1 659 525 5 5 0 23040
+  string 1 1 661 522 Luna 7
+  arc 1 1 744 525 5 5 0 23040
+  string 1 1 746 522 Luna 8
+  arc 1 1 748 514 5 5 0 23040
+  string 1 1 750 511 Luna 9
+  arc 1 1 211 567 5 5 0 23040
+  string 1 1 213 564 Luna 15
+  arc 1 1 209 472 5 5 0 23040
+  string 1 1 211 469 Luna 16
+  arc 1 1 614 669 5 5 0 23040
+  string 1 1 616 666 Luna 17
+  arc 1 1 210 495 5 5 0 23040
+  string 1 1 212 492 Luna 18
+  arc 1 1 209 495 5 5 0 23040
+  string 1 1 211 492 Luna 20
+  arc 1 1 319 612 5 5 0 23040
+  string 1 1 321 609 Luna 21
+  arc 1 1 201 544 5 5 0 23040
+  string 1 1 203 541 Luna 24
+  arc 1 1 565 420 5 5 0 23040
+  string 1 1 567 417 Ranger 7
+  arc 1 1 329 490 5 5 0 23040
+  string 1 1 331 487 Ranger 8
+  arc 1 1 469 545 5 5 0 23040
+  string 1 1 471 542 Ranger 9
+  arc 1 1 675 462 5 5 0 23040
+  string 1 1 677 459 Surveyor 1
+  arc 1 1 563 528 5 5 0 23040
+  string 1 1 565 525 Surveyor 2
+  arc 1 1 581 458 5 5 0 23040
+  string 1 1 583 455 Surveyor 3
+  arc 1 1 463 478 5 5 0 23040
+  string 1 1 465 475 Surveyor 4
+  arc 1 1 336 483 5 5 0 23040
+  string 1 1 338 480 Surveyor 5
+  arc 1 1 463 478 5 5 0 23040
+  string 1 1 465 475 Surveyor 6
+  arc 1 1 508 273 5 5 0 23040
+  string 1 1 510 270 Surveyor 7
+  string 1 1 475 794 Peary
+  string 1 1 442 788 De Sitter
+  string 1 1 563 781 Pascal
+  string 1 1 530 777 Philolaus
+  string 1 1 483 768 Epigenes
+  string 1 1 345 762 Hayn
+  string 1 1 575 755 J. Herschel
+  string 1 1 345 747 De La Rue
+  string 1 1 633 741 Oenopides
+  string 1 1 559 729 La Condamine
+  string 1 1 674 722 Repsold
+  string 1 1 562 716 Maupertuis
+  string 1 1 589 707 Jura, Montes
+  string 1 1 680 703 Dechen
+  string 1 1 362 699 Burg
+  string 1 1 633 695 Louville
+  string 1 1 287 689 Shuckburgh
+  string 1 1 631 685 Mairan
+  string 1 1 336 680 Grove
+  string 1 1 418 674 Calippus
+  string 1 1 407 666 Calippus, Rima
+  string 1 1 699 659 Naumann
+  string 1 1 309 651 Hall
+  string 1 1 745 647 Aston
+  string 1 1 337 643 Posidonius, Rimae
+  string 1 1 247 639 Burckhardt
+  string 1 1 647 633 Angstrom
+  string 1 1 698 631 Whiston, Dorsa
+  string 1 1 664 628 Van Biesbroeck
+  string 1 1 758 624 Voskresenskiy
+  string 1 1 711 623 Golgi
+  string 1 1 691 622 Herodotus, Mons
+  string 1 1 699 619 Raman
+  string 1 1 370 618 Azara, Dorsum
+  string 1 1 748 617 Russell
+  arc 1 1 440 613 5 5 0 23040
+  string 1 1 442 610 Apollo 15
+  string 1 1 442 613 Hadley Delta, Mons
+  string 1 1 428 609 Joy
+  string 1 1 499 606 MacMillan
+  string 1 1 399 604 Hornsby
+  string 1 1 687 601 Herodotus
+  string 1 1 334 596 Borel
+  string 1 1 312 592 Littrow
+  string 1 1 741 589 Seleucus
+  string 1 1 482 585 Huxley
+  arc 1 1 311 583 5 5 0 23040
+  string 1 1 313 580 Apollo 17
+  string 1 1 189 584 Cannon
+  string 1 1 773 580 Balboa
+  string 1 1 719 576 Procellarum, Oceanus
+  string 1 1 571 572 Draper
+  string 1 1 777 569 Dalton
+  string 1 1 761 567 Krafft
+  string 1 1 248 564 Proclus
+  string 1 1 387 558 Hiemalis, Lacus
+  string 1 1 316 556 Jansen, Rima
+  string 1 1 188 553 Hansen
+  string 1 1 440 549 Vaporum, Mare
+  string 1 1 684 546 Marius A
+  string 1 1 365 541 Honoris, Sinus
+  string 1 1 532 534 Stadius
+  string 1 1 565 530 Copernicus
+  string 1 1 378 526 Julius Caesar
+  string 1 1 653 521 Kepler
+  string 1 1 417 518 Hyginus, Rima
+  string 1 1 471 514 Bode
+  string 1 1 392 511 Silberschlag
+  string 1 1 647 503 Encke
+  string 1 1 439 500 Triesnecker
+  string 1 1 277 496 Menzel
+  string 1 1 173 493 Schubert
+  string 1 1 380 490 D'Arrest
+  string 1 1 231 488 Anville
+  string 1 1 336 485 Collins
+  string 1 1 250 483 Secchi, Rimae
+  arc 1 1 335 479 5 5 0 23040
+  string 1 1 337 476 Apollo 11
+  string 1 1 432 478 Rhaeticus
+  string 1 1 497 179 Newton
+  string 1 1 485 188 Moretus
+  string 1 1 559 194 Kircher
+  string 1 1 521 202 Blancanus
+  string 1 1 541 210 Scheiner
+  string 1 1 573 216 Weigel
+  string 1 1 396 225 Asclepi
+  string 1 1 589 235 Schiller
+  string 1 1 286 242 Lyot
+  string 1 1 615 245 Noggerath
+  string 1 1 360 253 Dove
+  string 1 1 344 255 Lockyer
+  string 1 1 300 258 Mallet
+  string 1 1 265 264 Oken
+  string 1 1 431 269 Faraday
+  string 1 1 441 274 Stofler
+  string 1 1 537 281 Heinsius
+  string 1 1 318 283 Brenner
+  string 1 1 680 288 Lacroix
+  string 1 1 499 296 Ball
+  string 1 1 332 303 Stiborius
+  string 1 1 556 308 Cichus
+  string 1 1 261 311 Stevinus
+  string 1 1 550 315 Weiss
+  string 1 1 639 320 Lee
+  string 1 1 554 323 Hesiodus, Rima
+  string 1 1 373 326 Wilkins
+  string 1 1 645 330 Doppelmayer
+  string 1 1 637 333 Puiseux
+  string 1 1 225 340 Palitzsch, Vallis
+  string 1 1 511 342 Lippershey
+  string 1 1 230 346 Petavius
+  string 1 1 354 350 Altai, Rupes
+  string 1 1 419 354 Playfair
+  string 1 1 365 358 Fermat
+  string 1 1 522 362 Nicollet
+  string 1 1 543 365 Nubium, Mare
+  string 1 1 204 370 Balmer
+  string 1 1 252 376 Monge
+  string 1 1 345 381 Catharina
+  string 1 1 246 384 Cook
+  string 1 1 429 389 Argelander
+  string 1 1 717 392 Fontana
+  string 1 1 253 397 Colombo
+  string 1 1 442 400 Parrot
+  string 1 1 476 404 Alphonsus
+  string 1 1 182 409 Ansgarius
+  string 1 1 296 414 Daguerre
+  string 1 1 519 416 Kundt
+  string 1 1 278 419 Gaudibert
+  string 1 1 384 422 Dollond
+  string 1 1 348 424 Penck, Mons
+  string 1 1 497 427 Palisa
+  arc 1 1 376 427 5 5 0 23040
+  string 1 1 378 424 Apollo 16
+  string 1 1 196 433 Somerville
+  string 1 1 229 435 Fecunditatis, Mare
+  string 1 1 605 440 Riphaeus, Montes
+  string 1 1 548 445 Parry, Rimae
+  string 1 1 760 448 Grimaldi
+  string 1 1 741 452 Damoiseau
+  string 1 1 468 454 Sporer
+  arc 1 1 550 456 5 5 0 23040
+  string 1 1 552 453 Apollo 14
+  string 1 1 774 460 Riccioli
+  arc 1 1 581 458 5 5 0 23040
+  string 1 1 583 455 Apollo 12
+  string 1 1 454 465 Reumur
+  string 1 1 175 467 Van Vleck
+  string 1 1 404 471 Lade
+  string 1 1 333 474 Moltke
+draw f 1 9/7.76/2025 opt 15 orientation: 101 bytes 05f2064eafb5f104
+  hook 0
+  string 1 1 481 127 S
+  string 1 1 481 849 N
+  string 1 1 123 489 E
+  string 1 1 840 489 W
+draw f 1 9/7.76/2025 opt 15 want: 984 bytes 5f1ad7505fbfaa50
+draw f 1 1/1/1990 opt 0 umbra: 0 bytes 14650fb0739d0383
+draw f 1 1/1/1990 opt 0 sub: 88 bytes 018636c6fcdd116a
+  line 1 1 480 493 488 501
+  line 1 1 480 501 488 493
+  fillarc 1 1 258 484 4 4 0 23040
+draw f 1 1/1/1990 opt 0 libr: 36 bytes bc888bd56b2975cd
+  fillarc 1 1 174 541 14 14 0 23040
+draw f 1 1/1/1990 opt 0 grid: 9231 bytes 3de3ff713a243a36
+draw f 1 1/1/1990 opt 0 labels: 9 bytes 13a89c0532c6c45a
+  hook 0
+draw f 1 1/1/1990 opt 0 orientation: 101 bytes 262a60350326fb53
+  hook 0
+  string 1 1 481 128 N
+  string 1 1 481 849 S
+  string 1 1 123 489 W
+  string 1 1 840 489 E
+draw f 1 1/1/1990 opt 0 want: 984 bytes 6931f983fd301ca3
+draw f 1 1/1/1990 opt 1 umbra: 0 bytes 14650fb0739d0383
+draw f 1 1/1/1990 opt 1 sub: 88 bytes 36b404b8d5134d2f
+draw f 1 1/1/1990 opt 1 libr: 36 bytes e035414bc3abfdd7
+draw f 1 1/1/1990 opt 1 grid: 9231 bytes b0e0b886cab36c8f
+draw f 1 1/1/1990 opt 1 labels: 9 bytes 13a89c0532c6c45a
+draw f 1 1/1/1990 opt 1 orientation: 101 bytes 85e2048c20c9b909
+draw f 1 1/1/1990 opt 1 want: 984 bytes 6931f983fd301ca3
+draw f 1 1/1/1990 opt 2 umbra: 0 bytes 14650fb0739d0383
+draw f 1 1/1/1990 opt 2 sub: 88 bytes db2e6e0716f7d6f5
+draw f 1 1/1/1990 opt 2 libr: 36 bytes 868afa07b6558e22
+draw f 1 1/1/1990 opt 2 grid: 9231 bytes 33a8588c93f50886
+draw f 1 1/1/1990 opt 2 labels: 9 bytes 13a89c0532c6c45a
+draw f 1 1/1/1990 opt 2 orientation: 101 bytes 5e4ed5e17dbc3fd5
+draw f 1 1/1/1990 opt 2 want: 984 bytes 6931f983fd301ca3
+draw f 1 1/1/1990 opt 3 umbra: 0 bytes 14650fb0739d0383
+draw f 1 1/1/1990 opt 3 sub: 88 bytes a6b90d8a0bb63db4
+draw f 1 1/1/1990 opt 3 libr: 36 bytes 9ba0a5792696f514
+draw f 1 1/1/1990 opt 3 grid: 9231 bytes 9386636b5bc91c47
+draw f 1 1/1/1990 opt 3 labels: 9 bytes 13a89c0532c6c45a
+draw f 1 1/1/1990 opt 3 orientation: 101 bytes 05f2064eafb5f104
+draw f 1 1/1/1990 opt 3 want: 984 bytes 6931f983fd301ca3
+draw f 1 1/1/1990 opt 4 umbra: 0 bytes 14650fb0739d0383
+draw f 1 1/1/1990 opt 4 sub: 88 bytes 018636c6fcdd116a
+draw f 1 1/1/1990 opt 4 libr: 36 bytes bc888bd56b2975cd
+draw f 1 1/1/1990 opt 4 grid: 9231 bytes 3de3ff713a243a36
+draw f 1 1/1/1990 opt 4 labels: 4385 bytes de4ccc1990e8ab73
+draw f 1 1/1/1990 opt 4 orientation: 101 bytes 66e943f17cacec68
+draw f 1 1/1/1990 opt 4 want: 984 bytes 2462b185ddaa898e
+draw f 1 1/1/1990 opt 5 umbra: 0 bytes 14650fb0739d0383
+draw f 1 1/1/1990 opt 5 sub: 88 bytes 36b404b8d5134d2f
+  line 1 1 481 493 489 501
+  line 1 1 481 501 489 493
+  fillarc 1 1 707 484 4 4 0 23040
+draw f 1 1/1/1990 opt 5 libr: 36 bytes e035414bc3abfdd7
+  fillarc 1 1 781 541 14 14 0 23040
+draw f 1 1/1/1990 opt 5 grid: 9231 bytes b0e0b886cab36c8f
+draw f 1 1/1/1990 opt 5 labels: 4385 bytes 80fc5f21d7e42af3
+  hook 0
+  arc 1 1 539 271 5 5 0 23040
+  string 1 1 541 268 Chang'e 3
+  arc 1 1 210 470 5 5 0 23040
+  string 1 1 212 467 Luna 18
+  arc 1 1 675 503 5 5 0 23040
+  string 1 1 677 500 Surveyor 1
+  string 1 1 475 175 Peary
+  string 1 1 442 181 De Sitter
+  string 1 1 563 188 Pascal
+  string 1 1 530 192 Philolaus
+  string 1 1 483 201 Epigenes
+  string 1 1 345 207 Hayn
+  string 1 1 575 214 J. Herschel
+  string 1 1 345 222 De La Rue
+  string 1 1 633 228 Oenopides
+  string 1 1 559 240 La Condamine
+  string 1 1 674 247 Repsold
+  string 1 1 562 253 Maupertuis
+  string 1 1 589 262 Jura, Montes
+  string 1 1 680 266 Dechen
+  string 1 1 362 270 Burg
+  string 1 1 633 274 Louville
+  string 1 1 287 280 Shuckburgh
+  string 1 1 631 284 Mairan
+  string 1 1 336 289 Grove
+  string 1 1 418 295 Calippus
+  string 1 1 407 303 Calippus, Rima
+  string 1 1 699 310 Naumann
+  string 1 1 309 318 Hall
+  string 1 1 745 322 Aston
+  string 1 1 337 326 Posidonius, Rimae
+  string 1 1 247 330 Burckhardt
+  string 1 1 647 336 Angstrom
+  string 1 1 698 338 Whiston, Dorsa
+  string 1 1 664 341 Van Biesbroeck
+  string 1 1 758 345 Voskresenskiy
+  string 1 1 711 346 Golgi
+  string 1 1 691 347 Herodotus, Mons
+  string 1 1 699 350 Raman
+  string 1 1 370 351 Azara, Dorsum
+  string 1 1 748 352 Russell
+  string 1 1 442 356 Hadley Delta, Mons
+  string 1 1 428 360 Joy
+  string 1 1 499 363 MacMillan
+  string 1 1 399 365 Hornsby
+  string 1 1 687 368 Herodotus
+  string 1 1 334 373 Borel
+  string 1 1 312 377 Littrow
+  string 1 1 741 380 Seleucus
+  string 1 1 482 384 Huxley
+  string 1 1 189 385 Cannon
+  string 1 1 773 389 Balboa
+  string 1 1 719 393 Procellarum, Oceanus
+  string 1 1 571 397 Draper
+  string 1 1 777 400 Dalton
+  string 1 1 761 402 Krafft
+  string 1 1 248 405 Proclus
+  string 1 1 387 411 Hiemalis, Lacus
+  string 1 1 316 413 Jansen, Rima
+  string 1 1 188 416 Hansen
+  string 1 1 440 420 Vaporum, Mare
+  string 1 1 684 423 Marius A
+  string 1 1 365 428 Honoris, Sinus
+  string 1 1 532 435 Stadius
+  string 1 1 565 439 Copernicus
+  string 1 1 378 443 Julius Caesar
+  string 1 1 653 448 Kepler
+  string 1 1 417 451 Hyginus, Rima
+  string 1 1 471 455 Bode
+  string 1 1 392 458 Silberschlag
+  string 1 1 647 466 Encke
+  string 1 1 439 469 Triesnecker
+  string 1 1 277 473 Menzel
+  string 1 1 173 476 Schubert
+  string 1 1 380 479 D'Arrest
+  string 1 1 231 481 Anville
+  string 1 1 336 484 Collins
+  string 1 1 250 486 Secchi, Rimae
+  string 1 1 432 491 Rhaeticus
+  string 1 1 497 790 Newton
+  string 1 1 485 781 Moretus
+  string 1 1 559 775 Kircher
+  string 1 1 521 767 Blancanus
+  string 1 1 541 759 Scheiner
+  string 1 1 573 753 Weigel
+  string 1 1 396 744 Asclepi
+  string 1 1 589 734 Schiller
+  string 1 1 286 727 Lyot
+  string 1 1 615 724 Noggerath
+  string 1 1 360 716 Dove
+  string 1 1 344 714 Lockyer
+  string 1 1 300 711 Mallet
+  string 1 1 265 705 Oken
+  string 1 1 431 700 Faraday
+  string 1 1 441 695 Stofler
+  string 1 1 537 688 Heinsius
+  string 1 1 318 686 Brenner
+  string 1 1 680 681 Lacroix
+  string 1 1 499 673 Ball
+  string 1 1 332 666 Stiborius
+  string 1 1 556 661 Cichus
+  string 1 1 261 658 Stevinus
+  string 1 1 550 654 Weiss
+  string 1 1 639 649 Lee
+  string 1 1 554 646 Hesiodus, Rima
+  string 1 1 373 643 Wilkins
+  string 1 1 645 639 Doppelmayer
+  string 1 1 637 636 Puiseux
+  string 1 1 225 629 Palitzsch, Vallis
+  string 1 1 511 627 Lippershey
+  string 1 1 230 623 Petavius
+  string 1 1 354 619 Altai, Rupes
+  string 1 1 419 615 Playfair
+  string 1 1 365 611 Fermat
+  string 1 1 522 607 Nicollet
+  string 1 1 543 604 Nubium, Mare
+  string 1 1 204 599 Balmer
+  string 1 1 252 593 Monge
+  string 1 1 345 588 Catharina
+  string 1 1 246 585 Cook
+  string 1 1 429 580 Argelander
+  string 1 1 717 577 Fontana
+  string 1 1 253 572 Colombo
+  string 1 1 442 569 Parrot
+  string 1 1 476 565 Alphonsus
+  string 1 1 182 560 Ansgarius
+  string 1 1 296 555 Daguerre
+  string 1 1 519 553 Kundt
+  string 1 1 278 550 Gaudibert
+  string 1 1 384 547 Dollond
+  string 1 1 348 545 Penck, Mons
+  string 1 1 497 542 Palisa
+  string 1 1 196 536 Somerville
+  string 1 1 229 534 Fecunditatis, Mare
+  string 1 1 605 529 Riphaeus, Montes
+  string 1 1 548 524 Parry, Rimae
+  string 1 1 760 521 Grimaldi
+  string 1 1 741 517 Damoiseau
+  string 1 1 468 515 Sporer
+  string 1 1 774 509 Riccioli
+  string 1 1 454 504 Reumur
+  string 1 1 175 502 Van Vleck
+  string 1 1 404 498 Lade
+  string 1 1 333 495 Moltke
+draw f 1 1/1/1990 opt 5 orientation: 101 bytes dc3e8a08fb159eb6
+  hook 0
+  string 1 1 480 127 N
+  string 1 1 480 849 S
+  string 1 1 121 489 E
+  string 1 1 840 489 W
+draw f 1 1/1/1990 opt 5 want: 984 bytes 2462b185ddaa898e
+draw f 1 1/1/1990 opt 6 umbra: 0 bytes 14650fb0739d0383
+draw f 1 1/1/1990 opt 6 sub: 88 bytes db2e6e0716f7d6f5
+draw f 1 1/1/1990 opt 6 libr: 36 bytes 868afa07b6558e22
+draw f 1 1/1/1990 opt 6 grid: 9231 bytes 33a8588c93f50886
+draw f 1 1/1/1990 opt 6 labels: 4385 bytes 6110fc2b5a4d66c0
+draw f 1 1/1/1990 opt 6 orientation: 101 bytes 68c273ffb8ebd3a9
+draw f 1 1/1/1990 opt 6 want: 984 bytes 2462b185ddaa898e
+draw f 1 1/1/1990 opt 7 umbra: 0 bytes 14650fb0739d0383
+draw f 1 1/1/1990 opt 7 sub: 88 bytes a6b90d8a0bb63db4
+draw f 1 1/1/1990 opt 7 libr: 36 bytes 9ba0a5792696f514
+draw f 1 1/1/1990 opt 7 grid: 9231 bytes 9386636b5bc91c47
+draw f 1 1/1/1990 opt 7 labels: 4385 bytes d731edc8f6fcc318
+draw f 1 1/1/1990 opt 7 orientation: 101 bytes 96010daffa43f1ab
+draw f 1 1/1/1990 opt 7 want: 984 bytes 2462b185ddaa898e
+draw f 1 1/1/1990 opt 8 umbra: 0 bytes 14650fb0739d0383
+draw f 1 1/1/1990 opt 8 sub: 88 bytes 018636c6fcdd116a
+draw f 1 1/1/1990 opt 8 libr: 36 bytes bc888bd56b2975cd
+draw f 1 1/1/1990 opt 8 grid: 9231 bytes 3de3ff713a243a36
+draw f 1 1/1/1990 opt 8 labels: 1637 bytes ff4b575bc4e72983
+draw f 1 1/1/1990 opt 8 orientation: 101 bytes 0ea5488189bc2c7f
+draw f 1 1/1/1990 opt 8 want: 984 bytes 0f2aeace8a50057e
+draw f 1 1/1/1990 opt 9 umbra: 0 bytes 14650fb0739d0383
+draw f 1 1/1/1990 opt 9 sub: 88 bytes 36b404b8d5134d2f
+draw f 1 1/1/1990 opt 9 libr: 36 bytes e035414bc3abfdd7
+draw f 1 1/1/1990 opt 9 grid: 9231 bytes b0e0b886cab36c8f
+draw f 1 1/1/1990 opt 9 labels: 1637 bytes 7a013c7962f9eb9e
+draw f 1 1/1/1990 opt 9 orientation: 101 bytes 5724676fbb83173a
+draw f 1 1/1/1990 opt 9 want: 984 bytes 0f2aeace8a50057e
+draw f 1 1/1/1990 opt 10 umbra: 0 bytes 14650fb0739d0383
+draw f 1 1/1/1990 opt 10 sub: 88 bytes db2e6e0716f7d6f5
+  line 1 1 480 468 488 476
+  line 1 1 480 476 488 468
+  fillarc 1 1 258 481 4 4 0 23040
+draw f 1 1/1/1990 opt 10 libr: 36 bytes 868afa07b6558e22
+  fillarc 1 1 174 414 14 14 0 23040
+draw f 1 1/1/1990 opt 10 grid: 9231 bytes 33a8588c93f50886
+draw f 1 1/1/1990 opt 10 labels: 1637 bytes 75a20a33a2a55cf0
+  hook 0
+  arc 1 1 426 694 5 5 0 23040
+  string 1 1 428 691 Chang'e 3
+  arc 1 1 306 525 5 5 0 23040
+  string 1 1 308 522 Luna 7
+  arc 1 1 221 525 5 5 0 23040
+  string 1 1 223 522 Luna 8
+  arc 1 1 217 514 5 5 0 23040
+  string 1 1 219 511 Luna 9
+  arc 1 1 754 567 5 5 0 23040
+  string 1 1 756 564 Luna 15
+  arc 1 1 756 472 5 5 0 23040
+  string 1 1 758 469 Luna 16
+  arc 1 1 351 669 5 5 0 23040
+  string 1 1 353 666 Luna 17
+  arc 1 1 755 495 5 5 0 23040
+  string 1 1 757 492 Luna 18
+  arc 1 1 756 495 5 5 0 23040
+  string 1 1 758 492 Luna 20
+  arc 1 1 646 612 5 5 0 23040
+  string 1 1 648 609 Luna 21
+  arc 1 1 764 544 5 5 0 23040
+  string 1 1 766 541 Luna 24
+  arc 1 1 400 420 5 5 0 23040
+  string 1 1 402 417 Ranger 7
+  arc 1 1 636 490 5 5 0 23040
+  string 1 1 638 487 Ranger 8
+  arc 1 1 496 545 5 5 0 23040
+  string 1 1 498 542 Ranger 9
+  arc 1 1 290 462 5 5 0 23040
+  string 1 1 292 459 Surveyor 1
+  arc 1 1 402 528 5 5 0 23040
+  string 1 1 404 525 Surveyor 2
+  arc 1 1 384 458 5 5 0 23040
+  string 1 1 386 455 Surveyor 3
+  arc 1 1 502 478 5 5 0 23040
+  string 1 1 504 475 Surveyor 4
+  arc 1 1 629 483 5 5 0 23040
+  string 1 1 631 480 Surveyor 5
+  arc 1 1 502 478 5 5 0 23040
+  string 1 1 504 475 Surveyor 6
+  arc 1 1 457 273 5 5 0 23040
+  string 1 1 459 270 Surveyor 7
+  arc 1 1 525 613 5 5 0 23040
+  string 1 1 527 610 Apollo 15
+  arc 1 1 654 583 5 5 0 23040
+  string 1 1 656 580 Apollo 17
+  arc 1 1 630 479 5 5 0 23040
+  string 1 1 632 476 Apollo 11
+  arc 1 1 589 427 5 5 0 23040
+  string 1 1 591 424 Apollo 16
+  arc 1 1 415 456 5 5 0 23040
+  string 1 1 417 453 Apollo 14
+  arc 1 1 384 458 5 5 0 23040
+  string 1 1 386 455 Apollo 12
+draw f 1 1/1/1990 opt 10 orientation: 101 bytes f117baf97902892e
+  hook 0
+  string 1 1 481 128 S
+  string 1 1 481 849 N
+  string 1 1 122 489 W
+  string 1 1 840 489 E
+draw f 1 1/1/1990 opt 10 want: 984 bytes 0f2aeace8a50057e
+draw f 1 1/1/1990 opt 11 umbra: 0 bytes 14650fb0739d0383
+draw f 1 1/1/1990 opt 11 sub: 88 bytes a6b90d8a0bb63db4
+draw f 1 1/1/1990 opt 11 libr: 36 bytes 9ba0a5792696f514
+draw f 1 1/1/1990 opt 11 grid: 9231 bytes 9386636b5bc91c47
+draw f 1 1/1/1990 opt 11 labels: 1637 bytes 272587e6a7a00e49
+draw f 1 1/1/1990 opt 11 orientation: 101 bytes ae73df0d5771fc38
+draw f 1 1/1/1990 opt 11 want: 984 bytes 0f2aeace8a50057e
+draw f 1 1/1/1990 opt 12 umbra: 0 bytes 14650fb0739d0383
+draw f 1 1/1/1990 opt 12 sub: 88 bytes 018636c6fcdd116a
+draw f 1 1/1/1990 opt 12 libr: 36 bytes bc888bd56b2975cd
+draw f 1 1/1/1990 opt 12 grid: 9231 bytes 3de3ff713a243a36
+draw f 1 1/1/1990 opt 12 labels: 5831 bytes 95a3288d296f196c
+draw f 1 1/1/1990 opt 12 orientation: 101 bytes 262a60350326fb53
+draw f 1 1/1/1990 opt 12 want: 984 bytes 5f1ad7505fbfaa50
+draw f 1 1/1/1990 opt 13 umbra: 0 bytes 14650fb0739d0383
+draw f 1 1/1/1990 opt 13 sub: 88 bytes 36b404b8d5134d2f
+draw f 1 1/1/1990 opt 13 libr: 36 bytes e035414bc3abfdd7
+draw f 1 1/1/1990 opt 13 grid: 9231 bytes b0e0b886cab36c8f
+draw f 1 1/1/1990 opt 13 labels: 5831 bytes fc4407a1e822df68
+draw f 1 1/1/1990 opt 13 orientation: 101 bytes 85e2048c20c9b909
+draw f 1 1/1/1990 opt 13 want: 984 bytes 5f1ad7505fbfaa50
+draw f 1 1/1/1990 opt 14 umbra: 0 bytes 14650fb0739d0383
+draw f 1 1/1/1990 opt 14 sub: 88 bytes db2e6e0716f7d6f5
+draw f 1 1/1/1990 opt 14 libr: 36 bytes 868afa07b6558e22
+draw f 1 1/1/1990 opt 14 grid: 9231 bytes 33a8588c93f50886
+draw f 1 1/1/1990 opt 14 labels: 5831 bytes 2efd4d0c09cf8465
+draw f 1 1/1/1990 opt 14 orientation: 101 bytes 5e4ed5e17dbc3fd5
+draw f 1 1/1/1990 opt 14 want: 984 bytes 5f1ad7505fbfaa50
+draw f 1 1/1/1990 opt 15 umbra: 0 bytes 14650fb0739d0383
+draw f 1 1/1/1990 opt 15 sub: 88 bytes a6b90d8a0bb63db4
+  line 1 1 481 468 489 476
+  line 1 1 481 476 489 468
+  fillarc 1 1 707 481 4 4 0 23040
+draw f 1 1/1/1990 opt 15 libr: 36 bytes 9ba0a5792696f514
+  fillarc 1 1 781 414 14 14 0 23040
+draw f 1 1/1/1990 opt 15 grid: 9231 bytes 9386636b5bc91c47
+draw f 1 1/1/1990 opt 15 labels: 5831 bytes 3bb1402e3f41a5d9
+  hook 0
+  arc 1 1 539 694 5 5 0 23040
+  string 1 1 541 691 Chang'e 3
+  arc 1 1 659 525 5 5 0 23040
+  string 1 1 661 522 Luna 7
+  arc 1 1 744 525 5 5 0 23040
+  string 1 1 746 522 Luna 8
+  arc 1 1 748 514 5 5 0 23040
+  string 1 1 750 511 Luna 9
+  arc 1 1 211 567 5 5 0 23040
+  string 1 1 213 564 Luna 15
+  arc 1 1 209 472 5 5 0 23040
+  string 1 1 211 469 Luna 16
+  arc 1 1 614 669 5 5 0 23040
+  string 1 1 616 666 Luna 17
+  arc 1 1 210 495 5 5 0 23040
+  string 1 1 212 492 Luna 18
+  arc 1 1 209 495 5 5 0 23040
+  string 1 1 211 492 Luna 20
+  arc 1 1 319 612 5 5 0 23040
+  string 1 1 321 609 Luna 21
+  arc 1 1 201 544 5 5 0 23040
+  string 1 1 203 541 Luna 24
+  arc 1 1 565 420 5 5 0 23040
+  string 1 1 567 417 Ranger 7
+  arc 1 1 329 490 5 5 0 23040
+  string 1 1 331 487 Ranger 8
+  arc 1 1 469 545 5 5 0 23040
+  string 1 1 471 542 Ranger 9
+  arc 1 1 675 462 5 5 0 23040
+  string 1 1 677 459 Surveyor 1
+  arc 1 1 563 528 5 5 0 23040
+  string 1 1 565 525 Surveyor 2
+  arc 1 1 581 458 5 5 0 23040
+  string 1 1 583 455 Surveyor 3
+  arc 1 1 463 478 5 5 0 23040
+  string 1 1 465 475 Surveyor 4
+  arc 1 1 336 483 5 5 0 23040
+  string 1 1 338 480 Surveyor 5
+  arc 1 1 463 478 5 5 0 23040
+  string 1 1 465 475 Surveyor 6
+  arc 1 1 508 273 5 5 0 23040
+  string 1 1 510 270 Surveyor 7
+  string 1 1 475 794 Peary
+  string 1 1 442 788 De Sitter
+  string 1 1 563 781 Pascal
+  string 1 1 530 777 Philolaus
+  string 1 1 483 768 Epigenes
+  string 1 1 345 762 Hayn
+  string 1 1 575 755 J. Herschel
+  string 1 1 345 747 De La Rue
+  string 1 1 633 741 Oenopides
+  string 1 1 559 729 La Condamine
+  string 1 1 674 722 Repsold
+  string 1 1 562 716 Maupertuis
+  string 1 1 589 707 Jura, Montes
+  string 1 1 680 703 Dechen
+  string 1 1 362 699 Burg
+  string 1 1 633 695 Louville
+  string 1 1 287 689 Shuckburgh
+  string 1 1 631 685 Mairan
+  string 1 1 336 680 Grove
+  string 1 1 418 674 Calippus
+  string 1 1 407 666 Calippus, Rima
+  string 1 1 699 659 Naumann
+  string 1 1 309 651 Hall
+  string 1 1 745 647 Aston
+  string 1 1 337 643 Posidonius, Rimae
+  string 1 1 247 639 Burckhardt
+  string 1 1 647 633 Angstrom
+  string 1 1 698 631 Whiston, Dorsa
+  string 1 1 664 628 Van Biesbroeck
+  string 1 1 758 624 Voskresenskiy
+  string 1 1 711 623 Golgi
+  string 1 1 691 622 Herodotus, Mons
+  string 1 1 699 619 Raman
+  string 1 1 370 618 Azara, Dorsum
+  string 1 1 748 617 Russell
+  arc 1 1 440 613 5 5 0 23040
+  string 1 1 442 610 Apollo 15
+  string 1 1 442 613 Hadley Delta, Mons
+  string 1 1 428 609 Joy
+  string 1 1 499 606 MacMillan
+  string 1 1 399 604 Hornsby
+  string 1 1 687 601 Herodotus
+  string 1 1 334 596 Borel
+  string 1 1 312 592 Littrow
+  string 1 1 741 589 Seleucus
+  string 1 1 482 585 Huxley
+  arc 1 1 311 583 5 5 0 23040
+  string 1 1 313 580 Apollo 17
+  string 1 1 189 584 Cannon
+  string 1 1 773 580 Balboa
+  string 1 1 719 576 Procellarum, Oceanus
+  string 1 1 571 572 Draper
+  string 1 1 777 569 Dalton
+  string 1 1 761 567 Krafft
+  string 1 1 248 564 Proclus
+  string 1 1 387 558 Hiemalis, Lacus
+  string 1 1 316 556 Jansen, Rima
+  string 1 1 188 553 Hansen
+  string 1 1 440 549 Vaporum, Mare
+  string 1 1 684 546 Marius A
+  string 1 1 365 541 Honoris, Sinus
+  string 1 1 532 534 Stadius
+  string 1 1 565 530 Copernicus
+  string 1 1 378 526 Julius Caesar
+  string 1 1 653 521 Kepler
+  string 1 1 417 518 Hyginus, Rima
+  string 1 1 471 514 Bode
+  string 1 1 392 511 Silberschlag
+  string 1 1 647 503 Encke
+  string 1 1 439 500 Triesnecker
+  string 1 1 277 496 Menzel
+  string 1 1 173 493 Schubert
+  string 1 1 380 490 D'Arrest
+  string 1 1 231 488 Anville
+  string 1 1 336 485 Collins
+  string 1 1 250 483 Secchi, Rimae
+  arc 1 1 335 479 5 5 0 23040
+  string 1 1 337 476 Apollo 11
+  string 1 1 432 478 Rhaeticus
+  string 1 1 497 179 Newton
+  string 1 1 485 188 Moretus
+  string 1 1 559 194 Kircher
+  string 1 1 521 202 Blancanus
+  string 1 1 541 210 Scheiner
+  string 1 1 573 216 Weigel
+  string 1 1 396 225 Asclepi
+  string 1 1 589 235 Schiller
+  string 1 1 286 242 Lyot
+  string 1 1 615 245 Noggerath
+  string 1 1 360 253 Dove
+  string 1 1 344 255 Lockyer
+  string 1 1 300 258 Mallet
+  string 1 1 265 264 Oken
+  string 1 1 431 269 Faraday
+  string 1 1 441 274 Stofler
+  string 1 1 537 281 Heinsius
+  string 1 1 318 283 Brenner
+  string 1 1 680 288 Lacroix
+  string 1 1 499 296 Ball
+  string 1 1 332 303 Stiborius
+  string 1 1 556 308 Cichus
+  string 1 1 261 311 Stevinus
+  string 1 1 550 315 Weiss
+  string 1 1 639 320 Lee
+  string 1 1 554 323 Hesiodus, Rima
+  string 1 1 373 326 Wilkins
+  string 1 1 645 330 Doppelmayer
+  string 1 1 637 333 Puiseux
+  string 1 1 225 340 Palitzsch, Vallis
+  string 1 1 511 342 Lippershey
+  string 1 1 230 346 Petavius
+  string 1 1 354 350 Altai, Rupes
+  string 1 1 419 354 Playfair
+  string 1 1 365 358 Fermat
+  string 1 1 522 362 Nicollet
+  string 1 1 543 365 Nubium, Mare
+  string 1 1 204 370 Balmer
+  string 1 1 252 376 Monge
+  string 1 1 345 381 Catharina
+  string 1 1 246 384 Cook
+  string 1 1 429 389 Argelander
+  string 1 1 717 392 Fontana
+  string 1 1 253 397 Colombo
+  string 1 1 442 400 Parrot
+  string 1 1 476 404 Alphonsus
+  string 1 1 182 409 Ansgarius
+  string 1 1 296 414 Daguerre
+  string 1 1 519 416 Kundt
+  string 1 1 278 419 Gaudibert
+  string 1 1 384 422 Dollond
+  string 1 1 348 424 Penck, Mons
+  string 1 1 497 427 Palisa
+  arc 1 1 376 427 5 5 0 23040
+  string 1 1 378 424 Apollo 16
+  string 1 1 196 433 Somerville
+  string 1 1 229 435 Fecunditatis, Mare
+  string 1 1 605 440 Riphaeus, Montes
+  string 1 1 548 445 Parry, Rimae
+  string 1 1 760 448 Grimaldi
+  string 1 1 741 452 Damoiseau
+  string 1 1 468 454 Sporer
+  arc 1 1 550 456 5 5 0 23040
+  string 1 1 552 453 Apollo 14
+  string 1 1 774 460 Riccioli
+  arc 1 1 581 458 5 5 0 23040
+  string 1 1 583 455 Apollo 12
+  string 1 1 454 465 Reumur
+  string 1 1 175 467 Van Vleck
+  string 1 1 404 471 Lade
+  string 1 1 333 474 Moltke
+draw f 1 1/1/1990 opt 15 orientation: 101 bytes 05f2064eafb5f104
+  hook 0
+  string 1 1 481 127 S
+  string 1 1 481 849 N
+  string 1 1 123 489 E
+  string 1 1 840 489 W
+draw f 1 1/1/1990 opt 15 want: 984 bytes 5f1ad7505fbfaa50
+draw f 2 3/14.29/2025 opt 0 umbra: 90 bytes bd669d53ef448c4d
+  arc 0 1 -76 107 814 814 0 23040
+  hook 1
+  arc 0 1 -406 -223 1474 1474 0 23040
+  hook 2
+draw f 2 3/14.29/2025 opt 0 sub: 84 bytes 6c989c9796239272
+  line 1 1 335 319 343 327
+  line 1 1 335 327 343 319
+  arc 1 1 337 320 4 4 0 23040
+draw f 2 3/14.29/2025 opt 0 libr: 34 bytes b09797811c3ab712
+  fillarc 1 1 470 336 6 6 0 23040
+draw f 2 3/14.29/2025 opt 0 grid: 9231 bytes ae2c4168bd9d0088
+draw f 2 3/14.29/2025 opt 0 labels: 9 bytes 13a89c0532c6c45a
+  hook 0
+draw f 2 3/14.29/2025 opt 0 orientation: 101 bytes 6d07a7ec955617e6
+  hook 0
+  string 1 1 314 128 N
+  string 1 1 314 514 S
+  string 1 1 123 322 W
+  string 1 1 505 322 E
+draw f 2 3/14.29/2025 opt 0 want: 984 bytes 6931f983fd301ca3
+draw f 2 3/14.29/2025 opt 1 umbra: 91 bytes 8f18b3f20c570f0e
+draw f 2 3/14.29/2025 opt 1 sub: 84 bytes 0a337f8f27d687d7
+draw f 2 3/14.29/2025 opt 1 libr: 34 bytes 18514737a3d91e85
+draw f 2 3/14.29/2025 opt 1 grid: 9231 bytes e003cc09745ea1e8
+draw f 2 3/14.29/2025 opt 1 labels: 9 bytes 13a89c0532c6c45a
+draw f 2 3/14.29/2025 opt 1 orientation: 101 bytes bc1fe044cc05779e
+draw f 2 3/14.29/2025 opt 1 want: 984 bytes 6931f983fd301ca3
+draw f 2 3/14.29/2025 opt 2 umbra: 91 bytes 2e391acf2a05d966
+draw f 2 3/14.29/2025 opt 2 sub: 84 bytes de2cade8e23e8f43
+draw f 2 3/14.29/2025 opt 2 libr: 34 bytes 0c5abc6ba57bddf1
+draw f 2 3/14.29/2025 opt 2 grid: 9231 bytes 5908ae675575f078
+draw f 2 3/14.29/2025 opt 2 labels: 9 bytes 13a89c0532c6c45a
+draw f 2 3/14.29/2025 opt 2 orientation: 101 bytes 994814a27cc2f824
+draw f 2 3/14.29/2025 opt 2 want: 984 bytes 6931f983fd301ca3
+draw f 2 3/14.29/2025 opt 3 umbra: 92 bytes f08b9a5ccc4b90e5
+draw f 2 3/14.29/2025 opt 3 sub: 84 bytes c25d81cc2a66e256
+draw f 2 3/14.29/2025 opt 3 libr: 34 bytes 9a6d273d6ff8b742
+draw f 2 3/14.29/2025 opt 3 grid: 9231 bytes 459bb73a51247854
+draw f 2 3/14.29/2025 opt 3 labels: 9 bytes 13a89c0532c6c45a
+draw f 2 3/14.29/2025 opt 3 orientation: 101 bytes 2f9f1beae3c8fced
+draw f 2 3/14.29/2025 opt 3 want: 984 bytes 6931f983fd301ca3
+draw f 2 3/14.29/2025 opt 4 umbra: 90 bytes bd669d53ef448c4d
+draw f 2 3/14.29/2025 opt 4 sub: 84 bytes 6c989c9796239272
+draw f 2 3/14.29/2025 opt 4 libr: 34 bytes b09797811c3ab712
+draw f 2 3/14.29/2025 opt 4 grid: 9231 bytes ae2c4168bd9d0088
+draw f 2 3/14.29/2025 opt 4 labels: 4385 bytes 4589c68fce29bef7
+draw f 2 3/14.29/2025 opt 4 orientation: 101 bytes 120355ff3ffdcd0b
+draw f 2 3/14.29/2025 opt 4 want: 984 bytes 2462b185ddaa898e
+draw f 2 3/14.29/2025 opt 5 umbra: 91 bytes 8f18b3f20c570f0e
+  arc 0 1 -104 107 814 814 0 23040
+  hook 1
+  arc 0 1 -434 -223 1474 1474 0 23040
+  hook 2
+draw f 2 3/14.29/2025 opt 5 sub: 84 bytes 0a337f8f27d687d7
+  line 1 1 291 319 299 327
+  line 1 1 291 327 299 319
+  arc 1 1 293 320 4 4 0 23040
+draw f 2 3/14.29/2025 opt 5 libr: 34 bytes 18514737a3d91e85
+  fillarc 1 1 158 336 6 6 0 23040
+draw f 2 3/14.29/2025 opt 5 grid: 9231 bytes e003cc09745ea1e8
+draw f 2 3/14.29/2025 opt 5 labels: 4385 bytes e94a9398fba52034
+  hook 0
+  arc 1 1 342 210 5 5 0 23040
+  string 1 1 344 207 Chang'e 3
+  arc 1 1 177 310 5 5 0 23040
+  string 1 1 179 307 Luna 18
+  arc 1 1 410 326 5 5 0 23040
+  string 1 1 412 323 Surveyor 1
+  string 1 1 311 163 Peary
+  string 1 1 294 166 De Sitter
+  string 1 1 355 169 Pascal
+  string 1 1 339 171 Philolaus
+  string 1 1 315 176 Epigenes
+  string 1 1 246 179 Hayn
+  string 1 1 361 183 J. Herschel
+  string 1 1 246 187 De La Rue
+  string 1 1 390 190 Oenopides
+  string 1 1 353 195 La Condamine
+  string 1 1 411 199 Repsold
+  string 1 1 355 202 Maupertuis
+  string 1 1 368 207 Jura, Montes
+  string 1 1 414 208 Dechen
+  string 1 1 254 211 Burg
+  string 1 1 390 213 Louville
+  string 1 1 217 215 Shuckburgh
+  string 1 1 389 217 Mairan
+  string 1 1 242 220 Grove
+  string 1 1 283 223 Calippus
+  string 1 1 277 227 Calippus, Rima
+  string 1 1 423 231 Naumann
+  string 1 1 228 235 Hall
+  string 1 1 446 237 Aston
+  string 1 1 242 239 Posidonius, Rimae
+  string 1 1 197 241 Burckhardt
+  string 1 1 397 244 Angstrom
+  string 1 1 423 245 Whiston, Dorsa
+  string 1 1 406 246 Van Biesbroeck
+  string 1 1 453 248 Voskresenskiy
+  string 1 1 430 249 Golgi
+  string 1 1 419 249 Herodotus, Mons
+  string 1 1 423 251 Raman
+  string 1 1 258 251 Azara, Dorsum
+  string 1 1 448 252 Russell
+  string 1 1 294 254 Hadley Delta, Mons
+  string 1 1 287 256 Joy
+  string 1 1 323 258 MacMillan
+  string 1 1 273 259 Hornsby
+  string 1 1 417 260 Herodotus
+  string 1 1 240 262 Borel
+  string 1 1 229 264 Littrow
+  string 1 1 444 266 Seleucus
+  string 1 1 315 268 Huxley
+  string 1 1 168 268 Cannon
+  string 1 1 460 271 Balboa
+  string 1 1 434 272 Procellarum, Oceanus
+  string 1 1 359 274 Draper
+  string 1 1 462 276 Dalton
+  string 1 1 454 277 Krafft
+  string 1 1 197 278 Proclus
+  string 1 1 267 281 Hiemalis, Lacus
+  string 1 1 231 283 Jansen, Rima
+  string 1 1 167 284 Hansen
+  string 1 1 293 286 Vaporum, Mare
+  string 1 1 416 288 Marius A
+  string 1 1 256 290 Honoris, Sinus
+  string 1 1 339 293 Stadius
+  string 1 1 356 295 Copernicus
+  string 1 1 262 297 Julius Caesar
+  string 1 1 400 300 Kepler
+  string 1 1 282 302 Hyginus, Rima
+  string 1 1 309 304 Bode
+  string 1 1 269 305 Silberschlag
+  string 1 1 398 309 Encke
+  string 1 1 293 310 Triesnecker
+  string 1 1 212 312 Menzel
+  string 1 1 160 314 Schubert
+  string 1 1 263 315 D'Arrest
+  string 1 1 189 317 Anville
+  string 1 1 241 318 Collins
+  string 1 1 198 319 Secchi, Rimae
+  string 1 1 289 322 Rhaeticus
+  string 1 1 322 471 Newton
+  string 1 1 316 467 Moretus
+  string 1 1 353 464 Kircher
+  string 1 1 334 460 Blancanus
+  string 1 1 344 456 Scheiner
+  string 1 1 360 453 Weigel
+  string 1 1 271 448 Asclepi
+  string 1 1 368 443 Schiller
+  string 1 1 216 440 Lyot
+  string 1 1 381 438 Noggerath
+  string 1 1 253 434 Dove
+  string 1 1 245 433 Lockyer
+  string 1 1 223 432 Mallet
+  string 1 1 206 429 Oken
+  string 1 1 289 426 Faraday
+  string 1 1 294 424 Stofler
+  string 1 1 342 420 Heinsius
+  string 1 1 232 419 Brenner
+  string 1 1 414 417 Lacroix
+  string 1 1 323 413 Ball
+  string 1 1 239 409 Stiborius
+  string 1 1 352 407 Cichus
+  string 1 1 204 405 Stevinus
+  string 1 1 349 404 Weiss
+  string 1 1 393 401 Lee
+  string 1 1 351 399 Hesiodus, Rima
+  string 1 1 260 398 Wilkins
+  string 1 1 396 396 Doppelmayer
+  string 1 1 392 394 Puiseux
+  string 1 1 186 391 Palitzsch, Vallis
+  string 1 1 329 390 Lippershey
+  string 1 1 188 388 Petavius
+  string 1 1 251 386 Altai, Rupes
+  string 1 1 283 384 Playfair
+  string 1 1 256 381 Fermat
+  string 1 1 335 380 Nicollet
+  string 1 1 345 378 Nubium, Mare
+  string 1 1 175 376 Balmer
+  string 1 1 199 373 Monge
+  string 1 1 246 370 Catharina
+  string 1 1 196 368 Cook
+  string 1 1 288 366 Argelander
+  string 1 1 432 365 Fontana
+  string 1 1 200 362 Colombo
+  string 1 1 294 361 Parrot
+  string 1 1 311 359 Alphonsus
+  string 1 1 164 356 Ansgarius
+  string 1 1 221 354 Daguerre
+  string 1 1 333 353 Kundt
+  string 1 1 212 351 Gaudibert
+  string 1 1 265 350 Dollond
+  string 1 1 247 349 Penck, Mons
+  string 1 1 322 347 Palisa
+  string 1 1 171 344 Somerville
+  string 1 1 187 343 Fecunditatis, Mare
+  string 1 1 376 341 Riphaeus, Montes
+  string 1 1 348 338 Parry, Rimae
+  string 1 1 454 337 Grimaldi
+  string 1 1 444 335 Damoiseau
+  string 1 1 307 333 Sporer
+  string 1 1 461 331 Riccioli
+  string 1 1 301 328 Reumur
+  string 1 1 160 327 Van Vleck
+  string 1 1 275 325 Lade
+  string 1 1 240 323 Moltke
+draw f 2 3/14.29/2025 opt 5 orientation: 101 bytes 34f852db47285aa3
+  hook 0
+  string 1 1 313 127 N
+  string 1 1 313 514 S
+  string 1 1 121 322 E
+  string 1 1 505 322 W
+draw f 2 3/14.29/2025 opt 5 want: 984 bytes 2462b185ddaa898e
+draw f 2 3/14.29/2025 opt 6 umbra: 91 bytes 2e391acf2a05d966
+draw f 2 3/14.29/2025 opt 6 sub: 84 bytes de2cade8e23e8f43
+draw f 2 3/14.29/2025 opt 6 libr: 34 bytes 0c5abc6ba57bddf1
+draw f 2 3/14.29/2025 opt 6 grid: 9231 bytes 5908ae675575f078
+draw f 2 3/14.29/2025 opt 6 labels: 4385 bytes 1651c51e401d287a
+draw f 2 3/14.29/2025 opt 6 orientation: 101 bytes 04c27c55e85a9704
+draw f 2 3/14.29/2025 opt 6 want: 984 bytes 2462b185ddaa898e
+draw f 2 3/14.29/2025 opt 7 umbra: 92 bytes f08b9a5ccc4b90e5
+draw f 2 3/14.29/2025 opt 7 sub: 84 bytes c25d81cc2a66e256
+draw f 2 3/14.29/2025 opt 7 libr: 34 bytes 9a6d273d6ff8b742
+draw f 2 3/14.29/2025 opt 7 grid: 9231 bytes 459bb73a51247854
+draw f 2 3/14.29/2025 opt 7 labels: 4385 bytes a75365e618552ccd
+draw f 2 3/14.29/2025 opt 7 orientation: 101 bytes 5a129ce1fe472b50
+draw f 2 3/14.29/2025 opt 7 want: 984 bytes 2462b185ddaa898e
+draw f 2 3/14.29/2025 opt 8 umbra: 90 bytes bd669d53ef448c4d
+draw f 2 3/14.29/2025 opt 8 sub: 84 bytes 6c989c9796239272
+draw f 2 3/14.29/2025 opt 8 libr: 34 bytes b09797811c3ab712
+draw f 2 3/14.29/2025 opt 8 grid: 9231 bytes ae2c4168bd9d0088
+draw f 2 3/14.29/2025 opt 8 labels: 375 bytes bff87d407204431d
+draw f 2 3/14.29/2025 opt 8 orientation: 101 bytes c32daa6523d43612
+draw f 2 3/14.29/2025 opt 8 want: 984 bytes d4e62cab7e8324eb
+draw f 2 3/14.29/2025 opt 9 umbra: 91 bytes 8f18b3f20c570f0e
+draw f 2 3/14.29/2025 opt 9 sub: 84 bytes 0a337f8f27d687d7
+draw f 2 3/14.29/2025 opt 9 libr: 34 bytes 18514737a3d91e85
+draw f 2 3/14.29/2025 opt 9 grid: 9231 bytes e003cc09745ea1e8
+draw f 2 3/14.29/2025 opt 9 labels: 375 bytes a0b82b134d6be329
+draw f 2 3/14.29/2025 opt 9 orientation: 101 bytes 5b72916915837803
+draw f 2 3/14.29/2025 opt 9 want: 984 bytes d4e62cab7e8324eb
+draw f 2 3/14.29/2025 opt 10 umbra: 91 bytes 2e391acf2a05d966
+  arc 0 1 -76 -287 814 814 0 23040
+  hook 1
+  arc 0 1 -406 -617 1474 1474 0 23040
+  hook 2
+draw f 2 3/14.29/2025 opt 10 sub: 84 bytes de2cade8e23e8f43
+  line 1 1 335 307 343 315
+  line 1 1 335 315 343 307
+  arc 1 1 337 310 4 4 0 23040
+draw f 2 3/14.29/2025 opt 10 libr: 34 bytes 0c5abc6ba57bddf1
+  fillarc 1 1 470 292 6 6 0 23040
+draw f 2 3/14.29/2025 opt 10 grid: 9231 bytes 5908ae675575f078
+draw f 2 3/14.29/2025 opt 10 labels: 375 bytes 58d308bc49785762
+  hook 0
+  arc 1 1 337 379 5 5 0 23040
+  string 1 1 339 376 Apollo 15
+  arc 1 1 402 364 5 5 0 23040
+  string 1 1 404 361 Apollo 17
+  arc 1 1 390 312 5 5 0 23040
+  string 1 1 392 309 Apollo 11
+  arc 1 1 370 286 5 5 0 23040
+  string 1 1 372 283 Apollo 16
+  arc 1 1 282 300 5 5 0 23040
+  string 1 1 284 297 Apollo 14
+  arc 1 1 267 302 5 5 0 23040
+  string 1 1 269 299 Apollo 12
+draw f 2 3/14.29/2025 opt 10 orientation: 101 bytes 9cbb86d4d4897ee9
+  hook 0
+  string 1 1 313 128 S
+  string 1 1 313 514 N
+  string 1 1 122 322 W
+  string 1 1 505 322 E
+draw f 2 3/14.29/2025 opt 10 want: 984 bytes d4e62cab7e8324eb
+draw f 2 3/14.29/2025 opt 11 umbra: 92 bytes f08b9a5ccc4b90e5
+draw f 2 3/14.29/2025 opt 11 sub: 84 bytes c25d81cc2a66e256
+draw f 2 3/14.29/2025 opt 11 libr: 34 bytes 9a6d273d6ff8b742
+draw f 2 3/14.29/2025 opt 11 grid: 9231 bytes 459bb73a51247854
+draw f 2 3/14.29/2025 opt 11 labels: 375 bytes e2b37f0ab3144f9e
+draw f 2 3/14.29/2025 opt 11 orientation: 101 bytes 72d78c479ef9ab79
+draw f 2 3/14.29/2025 opt 11 want: 984 bytes d4e62cab7e8324eb
+draw f 2 3/14.29/2025 opt 12 umbra: 90 bytes bd669d53ef448c4d
+draw f 2 3/14.29/2025 opt 12 sub: 84 bytes 6c989c9796239272
+draw f 2 3/14.29/2025 opt 12 libr: 34 bytes b09797811c3ab712
+draw f 2 3/14.29/2025 opt 12 grid: 9231 bytes ae2c4168bd9d0088
+draw f 2 3/14.29/2025 opt 12 labels: 4751 bytes 78815d3e9e084a0a
+draw f 2 3/14.29/2025 opt 12 orientation: 101 bytes 6d07a7ec955617e6
+draw f 2 3/14.29/2025 opt 12 want: 984 bytes 1700a6fda50324b6
+draw f 2 3/14.29/2025 opt 13 umbra: 91 bytes 8f18b3f20c570f0e
+draw f 2 3/14.29/2025 opt 13 sub: 84 bytes 0a337f8f27d687d7
+draw f 2 3/14.29/2025 opt 13 libr: 34 bytes 18514737a3d91e85
+draw f 2 3/14.29/2025 opt 13 grid: 9231 bytes e003cc09745ea1e8
+draw f 2 3/14.29/2025 opt 13 labels: 4751 bytes 6fca9e4da00fd113
+draw f 2 3/14.29/2025 opt 13 orientation: 101 bytes bc1fe044cc05779e
+draw f 2 3/14.29/2025 opt 13 want: 984 bytes 1700a6fda50324b6
+draw f 2 3/14.29/2025 opt 14 umbra: 91 bytes 2e391acf2a05d966
+draw f 2 3/14.29/2025 opt 14 sub: 84 bytes de2cade8e23e8f43
+draw f 2 3/14.29/2025 opt 14 libr: 34 bytes 0c5abc6ba57bddf1
+draw f 2 3/14.29/2025 opt 14 grid: 9231 bytes 5908ae675575f078
+draw f 2 3/14.29/2025 opt 14 labels: 4751 bytes cfa932882f89a302
+draw f 2 3/14.29/2025 opt 14 orientation: 101 bytes 994814a27cc2f824
+draw f 2 3/14.29/2025 opt 14 want: 984 bytes 1700a6fda50324b6
+draw f 2 3/14.29/2025 opt 15 umbra: 92 bytes f08b9a5ccc4b90e5
+  arc 0 1 -104 -287 814 814 0 23040
+  hook 1
+  arc 0 1 -434 -617 1474 1474 0 23040
+  hook 2
+draw f 2 3/14.29/2025 opt 15 sub: 84 bytes c25d81cc2a66e256
+  line 1 1 291 307 299 315
+  line 1 1 291 315 299 307
+  arc 1 1 293 310 4 4 0 23040
+draw f 2 3/14.29/2025 opt 15 libr: 34 bytes 9a6d273d6ff8b742
+  fillarc 1 1 158 292 6 6 0 23040
+draw f 2 3/14.29/2025 opt 15 grid: 9231 bytes 459bb73a51247854
+draw f 2 3/14.29/2025 opt 15 labels: 4751 bytes 1216b57910b7281b
+  hook 0
+  arc 1 1 342 420 5 5 0 23040
+  string 1 1 344 417 Chang'e 3
+  arc 1 1 177 320 5 5 0 23040
+  string 1 1 179 317 Luna 18
+  arc 1 1 410 304 5 5 0 23040
+  string 1 1 412 301 Surveyor 1
+  string 1 1 311 471 Peary
+  string 1 1 294 468 De Sitter
+  string 1 1 355 465 Pascal
+  string 1 1 339 463 Philolaus
+  string 1 1 315 458 Epigenes
+  string 1 1 246 455 Hayn
+  string 1 1 361 451 J. Herschel
+  string 1 1 246 447 De La Rue
+  string 1 1 390 444 Oenopides
+  string 1 1 353 439 La Condamine
+  string 1 1 411 435 Repsold
+  string 1 1 355 432 Maupertuis
+  string 1 1 368 427 Jura, Montes
+  string 1 1 414 426 Dechen
+  string 1 1 254 423 Burg
+  string 1 1 390 421 Louville
+  string 1 1 217 419 Shuckburgh
+  string 1 1 389 417 Mairan
+  string 1 1 242 414 Grove
+  string 1 1 283 411 Calippus
+  string 1 1 277 407 Calippus, Rima
+  string 1 1 423 403 Naumann
+  string 1 1 228 399 Hall
+  string 1 1 446 397 Aston
+  string 1 1 242 395 Posidonius, Rimae
+  string 1 1 197 393 Burckhardt
+  string 1 1 397 390 Angstrom
+  string 1 1 423 389 Whiston, Dorsa
+  string 1 1 406 388 Van Biesbroeck
+  string 1 1 453 386 Voskresenskiy
+  string 1 1 430 385 Golgi
+  string 1 1 419 385 Herodotus, Mons
+  string 1 1 423 383 Raman
+  string 1 1 258 383 Azara, Dorsum
+  string 1 1 448 382 Russell
+  arc 1 1 293 379 5 5 0 23040
+  string 1 1 295 376 Apollo 15
+  string 1 1 294 380 Hadley Delta, Mons
+  string 1 1 287 378 Joy
+  string 1 1 323 376 MacMillan
+  string 1 1 273 375 Hornsby
+  string 1 1 417 374 Herodotus
+  string 1 1 240 372 Borel
+  string 1 1 229 370 Littrow
+  string 1 1 444 368 Seleucus
+  string 1 1 315 366 Huxley
+  arc 1 1 228 364 5 5 0 23040
+  string 1 1 230 361 Apollo 17
+  string 1 1 168 366 Cannon
+  string 1 1 460 363 Balboa
+  string 1 1 434 362 Procellarum, Oceanus
+  string 1 1 359 360 Draper
+  string 1 1 462 358 Dalton
+  string 1 1 454 357 Krafft
+  string 1 1 197 356 Proclus
+  string 1 1 267 353 Hiemalis, Lacus
+  string 1 1 231 351 Jansen, Rima
+  string 1 1 167 350 Hansen
+  string 1 1 293 348 Vaporum, Mare
+  string 1 1 416 346 Marius A
+  string 1 1 256 344 Honoris, Sinus
+  string 1 1 339 341 Stadius
+  string 1 1 356 339 Copernicus
+  string 1 1 262 337 Julius Caesar
+  string 1 1 400 334 Kepler
+  string 1 1 282 332 Hyginus, Rima
+  string 1 1 309 330 Bode
+  string 1 1 269 329 Silberschlag
+  string 1 1 398 325 Encke
+  string 1 1 293 324 Triesnecker
+  string 1 1 212 322 Menzel
+  string 1 1 160 320 Schubert
+  string 1 1 263 319 D'Arrest
+  string 1 1 189 317 Anville
+  string 1 1 241 316 Collins
+  string 1 1 198 315 Secchi, Rimae
+  arc 1 1 240 312 5 5 0 23040
+  string 1 1 242 309 Apollo 11
+  string 1 1 289 312 Rhaeticus
+  string 1 1 322 163 Newton
+  string 1 1 316 167 Moretus
+  string 1 1 353 170 Kircher
+  string 1 1 334 174 Blancanus
+  string 1 1 344 178 Scheiner
+  string 1 1 360 181 Weigel
+  string 1 1 271 186 Asclepi
+  string 1 1 368 191 Schiller
+  string 1 1 216 194 Lyot
+  string 1 1 381 196 Noggerath
+  string 1 1 253 200 Dove
+  string 1 1 245 201 Lockyer
+  string 1 1 223 202 Mallet
+  string 1 1 206 205 Oken
+  string 1 1 289 208 Faraday
+  string 1 1 294 210 Stofler
+  string 1 1 342 214 Heinsius
+  string 1 1 232 215 Brenner
+  string 1 1 414 217 Lacroix
+  string 1 1 323 221 Ball
+  string 1 1 239 225 Stiborius
+  string 1 1 352 227 Cichus
+  string 1 1 204 229 Stevinus
+  string 1 1 349 230 Weiss
+  string 1 1 393 233 Lee
+  string 1 1 351 235 Hesiodus, Rima
+  string 1 1 260 236 Wilkins
+  string 1 1 396 238 Doppelmayer
+  string 1 1 392 240 Puiseux
+  string 1 1 186 243 Palitzsch, Vallis
+  string 1 1 329 244 Lippershey
+  string 1 1 188 246 Petavius
+  string 1 1 251 248 Altai, Rupes
+  string 1 1 283 250 Playfair
+  string 1 1 256 253 Fermat
+  string 1 1 335 254 Nicollet
+  string 1 1 345 256 Nubium, Mare
+  string 1 1 175 258 Balmer
+  string 1 1 199 261 Monge
+  string 1 1 246 264 Catharina
+  string 1 1 196 266 Cook
+  string 1 1 288 268 Argelander
+  string 1 1 432 269 Fontana
+  string 1 1 200 272 Colombo
+  string 1 1 294 273 Parrot
+  string 1 1 311 275 Alphonsus
+  string 1 1 164 278 Ansgarius
+  string 1 1 221 280 Daguerre
+  string 1 1 333 281 Kundt
+  string 1 1 212 283 Gaudibert
+  string 1 1 265 284 Dollond
+  string 1 1 247 285 Penck, Mons
+  string 1 1 322 287 Palisa
+  arc 1 1 260 286 5 5 0 23040
+  string 1 1 262 283 Apollo 16
+  string 1 1 171 290 Somerville
+  string 1 1 187 291 Fecunditatis, Mare
+  string 1 1 376 293 Riphaeus, Montes
+  string 1 1 348 296 Parry, Rimae
+  string 1 1 454 297 Grimaldi
+  string 1 1 444 299 Damoiseau
+  string 1 1 307 301 Sporer
+  arc 1 1 348 300 5 5 0 23040
+  string 1 1 350 297 Apollo 14
+  string 1 1 461 303 Riccioli
+  arc 1 1 363 302 5 5 0 23040
+  string 1 1 365 299 Apollo 12
+  string 1 1 301 306 Reumur
+  string 1 1 160 307 Van Vleck
+  string 1 1 275 309 Lade
+  string 1 1 240 311 Moltke
+draw f 2 3/14.29/2025 opt 15 orientation: 101 bytes 2f9f1beae3c8fced
+  hook 0
+  string 1 1 314 127 S
+  string 1 1 314 514 N
+  string 1 1 123 322 E
+  string 1 1 505 322 W
+draw f 2 3/14.29/2025 opt 15 want: 984 bytes 1700a6fda50324b6
+draw f 2 12/19.9/2026 opt 0 umbra: 0 bytes 14650fb0739d0383
+draw f 2 12/19.9/2026 opt 0 sub: 84 bytes f820e8807cb5c654
+  line 1 1 308 334 316 342
+  line 1 1 308 342 316 334
+  arc 1 1 444 323 4 4 0 23040
+draw f 2 12/19.9/2026 opt 0 libr: 34 bytes 7de8035ffaa1e3b1
+  fillarc 1 1 196 415 6 6 0 23040
+draw f 2 12/19.9/2026 opt 0 grid: 9231 bytes ae2c4168bd9d0088
+draw f 2 12/19.9/2026 opt 0 labels: 9 bytes 13a89c0532c6c45a
+  hook 0
+draw f 2 12/19.9/2026 opt 0 orientation: 101 bytes 6d07a7ec955617e6
+  hook 0
+  string 1 1 314 128 N
+  string 1 1 314 514 S
+  string 1 1 123 322 W
+  string 1 1 505 322 E
+draw f 2 12/19.9/2026 opt 0 want: 984 bytes 6931f983fd301ca3
+draw f 2 12/19.9/2026 opt 1 umbra: 0 bytes 14650fb0739d0383
+draw f 2 12/19.9/2026 opt 1 sub: 84 bytes a9c14bb6b77e4357
+draw f 2 12/19.9/2026 opt 1 libr: 34 bytes 269eb0ebbc829c86
+draw f 2 12/19.9/2026 opt 1 grid: 9231 bytes e003cc09745ea1e8
+draw f 2 12/19.9/2026 opt 1 labels: 9 bytes 13a89c0532c6c45a
+draw f 2 12/19.9/2026 opt 1 orientation: 101 bytes bc1fe044cc05779e
+draw f 2 12/19.9/2026 opt 1 want: 984 bytes 6931f983fd301ca3
+draw f 2 12/19.9/2026 opt 2 umbra: 0 bytes 14650fb0739d0383
+draw f 2 12/19.9/2026 opt 2 sub: 84 bytes 70edee896794b6ac
+draw f 2 12/19.9/2026 opt 2 libr: 34 bytes ea661e4eef97f13d
+draw f 2 12/19.9/2026 opt 2 grid: 9231 bytes 5908ae675575f078
+draw f 2 12/19.9/2026 opt 2 labels: 9 bytes 13a89c0532c6c45a
+draw f 2 12/19.9/2026 opt 2 orientation: 101 bytes 994814a27cc2f824
+draw f 2 12/19.9/2026 opt 2 want: 984 bytes 6931f983fd301ca3
+draw f 2 12/19.9/2026 opt 3 umbra: 0 bytes 14650fb0739d0383
+draw f 2 12/19.9/2026 opt 3 sub: 84 bytes 67b2043620ff7913
+draw f 2 12/19.9/2026 opt 3 libr: 34 bytes 29cfed56e588165a
+draw f 2 12/19.9/2026 opt 3 grid: 9231 bytes 459bb73a51247854
+draw f 2 12/19.9/2026 opt 3 labels: 9 bytes 13a89c0532c6c45a
+draw f 2 12/19.9/2026 opt 3 orientation: 101 bytes 2f9f1beae3c8fced
+draw f 2 12/19.9/2026 opt 3 want: 984 bytes 6931f983fd301ca3
+draw f 2 12/19.9/2026 opt 4 umbra: 0 bytes 14650fb0739d0383
+draw f 2 12/19.9/2026 opt 4 sub: 84 bytes f820e8807cb5c654
+draw f 2 12/19.9/2026 opt 4 libr: 34 bytes 7de8035ffaa1e3b1
+draw f 2 12/19.9/2026 opt 4 grid: 9231 bytes ae2c4168bd9d0088
+draw f 2 12/19.9/2026 opt 4 labels: 4385 bytes 4589c68fce29bef7
+draw f 2 12/19.9/2026 opt 4 orientation: 101 bytes 120355ff3ffdcd0b
+draw f 2 12/19.9/2026 opt 4 want: 984 bytes 2462b185ddaa898e
+draw f 2 12/19.9/2026 opt 5 umbra: 0 bytes 14650fb0739d0383
+draw f 2 12/19.9/2026 opt 5 sub: 84 bytes a9c14bb6b77e4357
+  line 1 1 318 334 326 342
+  line 1 1 318 342 326 334
+  arc 1 1 186 323 4 4 0 23040
+draw f 2 12/19.9/2026 opt 5 libr: 34 bytes 269eb0ebbc829c86
+  fillarc 1 1 432 415 6 6 0 23040
+draw f 2 12/19.9/2026 opt 5 grid: 9231 bytes e003cc09745ea1e8
+draw f 2 12/19.9/2026 opt 5 labels: 4385 bytes e94a9398fba52034
+  hook 0
+  arc 1 1 342 210 5 5 0 23040
+  string 1 1 344 207 Chang'e 3
+  arc 1 1 177 310 5 5 0 23040
+  string 1 1 179 307 Luna 18
+  arc 1 1 410 326 5 5 0 23040
+  string 1 1 412 323 Surveyor 1
+  string 1 1 311 163 Peary
+  string 1 1 294 166 De Sitter
+  string 1 1 355 169 Pascal
+  string 1 1 339 171 Philolaus
+  string 1 1 315 176 Epigenes
+  string 1 1 246 179 Hayn
+  string 1 1 361 183 J. Herschel
+  string 1 1 246 187 De La Rue
+  string 1 1 390 190 Oenopides
+  string 1 1 353 195 La Condamine
+  string 1 1 411 199 Repsold
+  string 1 1 355 202 Maupertuis
+  string 1 1 368 207 Jura, Montes
+  string 1 1 414 208 Dechen
+  string 1 1 254 211 Burg
+  string 1 1 390 213 Louville
+  string 1 1 217 215 Shuckburgh
+  string 1 1 389 217 Mairan
+  string 1 1 242 220 Grove
+  string 1 1 283 223 Calippus
+  string 1 1 277 227 Calippus, Rima
+  string 1 1 423 231 Naumann
+  string 1 1 228 235 Hall
+  string 1 1 446 237 Aston
+  string 1 1 242 239 Posidonius, Rimae
+  string 1 1 197 241 Burckhardt
+  string 1 1 397 244 Angstrom
+  string 1 1 423 245 Whiston, Dorsa
+  string 1 1 406 246 Van Biesbroeck
+  string 1 1 453 248 Voskresenskiy
+  string 1 1 430 249 Golgi
+  string 1 1 419 249 Herodotus, Mons
+  string 1 1 423 251 Raman
+  string 1 1 258 251 Azara, Dorsum
+  string 1 1 448 252 Russell
+  string 1 1 294 254 Hadley Delta, Mons
+  string 1 1 287 256 Joy
+  string 1 1 323 258 MacMillan
+  string 1 1 273 259 Hornsby
+  string 1 1 417 260 Herodotus
+  string 1 1 240 262 Borel
+  string 1 1 229 264 Littrow
+  string 1 1 444 266 Seleucus
+  string 1 1 315 268 Huxley
+  string 1 1 168 268 Cannon
+  string 1 1 460 271 Balboa
+  string 1 1 434 272 Procellarum, Oceanus
+  string 1 1 359 274 Draper
+  string 1 1 462 276 Dalton
+  string 1 1 454 277 Krafft
+  string 1 1 197 278 Proclus
+  string 1 1 267 281 Hiemalis, Lacus
+  string 1 1 231 283 Jansen, Rima
+  string 1 1 167 284 Hansen
+  string 1 1 293 286 Vaporum, Mare
+  string 1 1 416 288 Marius A
+  string 1 1 256 290 Honoris, Sinus
+  string 1 1 339 293 Stadius
+  string 1 1 356 295 Copernicus
+  string 1 1 262 297 Julius Caesar
+  string 1 1 400 300 Kepler
+  string 1 1 282 302 Hyginus, Rima
+  string 1 1 309 304 Bode
+  string 1 1 269 305 Silberschlag
+  string 1 1 398 309 Encke
+  string 1 1 293 310 Triesnecker
+  string 1 1 212 312 Menzel
+  string 1 1 160 314 Schubert
+  string 1 1 263 315 D'Arrest
+  string 1 1 189 317 Anville
+  string 1 1 241 318 Collins
+  string 1 1 198 319 Secchi, Rimae
+  string 1 1 289 322 Rhaeticus
+  string 1 1 322 471 Newton
+  string 1 1 316 467 Moretus
+  string 1 1 353 464 Kircher
+  string 1 1 334 460 Blancanus
+  string 1 1 344 456 Scheiner
+  string 1 1 360 453 Weigel
+  string 1 1 271 448 Asclepi
+  string 1 1 368 443 Schiller
+  string 1 1 216 440 Lyot
+  string 1 1 381 438 Noggerath
+  string 1 1 253 434 Dove
+  string 1 1 245 433 Lockyer
+  string 1 1 223 432 Mallet
+  string 1 1 206 429 Oken
+  string 1 1 289 426 Faraday
+  string 1 1 294 424 Stofler
+  string 1 1 342 420 Heinsius
+  string 1 1 232 419 Brenner
+  string 1 1 414 417 Lacroix
+  string 1 1 323 413 Ball
+  string 1 1 239 409 Stiborius
+  string 1 1 352 407 Cichus
+  string 1 1 204 405 Stevinus
+  string 1 1 349 404 Weiss
+  string 1 1 393 401 Lee
+  string 1 1 351 399 Hesiodus, Rima
+  string 1 1 260 398 Wilkins
+  string 1 1 396 396 Doppelmayer
+  string 1 1 392 394 Puiseux
+  string 1 1 186 391 Palitzsch, Vallis
+  string 1 1 329 390 Lippershey
+  string 1 1 188 388 Petavius
+  string 1 1 251 386 Altai, Rupes
+  string 1 1 283 384 Playfair
+  string 1 1 256 381 Fermat
+  string 1 1 335 380 Nicollet
+  string 1 1 345 378 Nubium, Mare
+  string 1 1 175 376 Balmer
+  string 1 1 199 373 Monge
+  string 1 1 246 370 Catharina
+  string 1 1 196 368 Cook
+  string 1 1 288 366 Argelander
+  string 1 1 432 365 Fontana
+  string 1 1 200 362 Colombo
+  string 1 1 294 361 Parrot
+  string 1 1 311 359 Alphonsus
+  string 1 1 164 356 Ansgarius
+  string 1 1 221 354 Daguerre
+  string 1 1 333 353 Kundt
+  string 1 1 212 351 Gaudibert
+  string 1 1 265 350 Dollond
+  string 1 1 247 349 Penck, Mons
+  string 1 1 322 347 Palisa
+  string 1 1 171 344 Somerville
+  string 1 1 187 343 Fecunditatis, Mare
+  string 1 1 376 341 Riphaeus, Montes
+  string 1 1 348 338 Parry, Rimae
+  string 1 1 454 337 Grimaldi
+  string 1 1 444 335 Damoiseau
+  string 1 1 307 333 Sporer
+  string 1 1 461 331 Riccioli
+  string 1 1 301 328 Reumur
+  string 1 1 160 327 Van Vleck
+  string 1 1 275 325 Lade
+  string 1 1 240 323 Moltke
+draw f 2 12/19.9/2026 opt 5 orientation: 101 bytes 34f852db47285aa3
+  hook 0
+  string 1 1 313 127 N
+  string 1 1 313 514 S
+  string 1 1 121 322 E
+  string 1 1 505 322 W
+draw f 2 12/19.9/2026 opt 5 want: 984 bytes 2462b185ddaa898e
+draw f 2 12/19.9/2026 opt 6 umbra: 0 bytes 14650fb0739d0383
+draw f 2 12/19.9/2026 opt 6 sub: 84 bytes 70edee896794b6ac
+draw f 2 12/19.9/2026 opt 6 libr: 34 bytes ea661e4eef97f13d
+draw f 2 12/19.9/2026 opt 6 grid: 9231 bytes 5908ae675575f078
+draw f 2 12/19.9/2026 opt 6 labels: 4385 bytes 1651c51e401d287a
+draw f 2 12/19.9/2026 opt 6 orientation: 101 bytes 04c27c55e85a9704
+draw f 2 12/19.9/2026 opt 6 want: 984 bytes 2462b185ddaa898e
+draw f 2 12/19.9/2026 opt 7 umbra: 0 bytes 14650fb0739d0383
+draw f 2 12/19.9/2026 opt 7 sub: 84 bytes 67b2043620ff7913
+draw f 2 12/19.9/2026 opt 7 libr: 34 bytes 29cfed56e588165a
+draw f 2 12/19.9/2026 opt 7 grid: 9231 bytes 459bb73a51247854
+draw f 2 12/19.9/2026 opt 7 labels: 4385 bytes a75365e618552ccd
+draw f 2 12/19.9/2026 opt 7 orientation: 101 bytes 5a129ce1fe472b50
+draw f 2 12/19.9/2026 opt 7 want: 984 bytes 2462b185ddaa898e
+draw f 2 12/19.9/2026 opt 8 umbra: 0 bytes 14650fb0739d0383
+draw f 2 12/19.9/2026 opt 8 sub: 84 bytes f820e8807cb5c654
+draw f 2 12/19.9/2026 opt 8 libr: 34 bytes 7de8035ffaa1e3b1
+draw f 2 12/19.9/2026 opt 8 grid: 9231 bytes ae2c4168bd9d0088
+draw f 2 12/19.9/2026 opt 8 labels: 375 bytes bff87d407204431d
+draw f 2 12/19.9/2026 opt 8 orientation: 101 bytes c32daa6523d43612
+draw f 2 12/19.9/2026 opt 8 want: 984 bytes d4e62cab7e8324eb
+draw f 2 12/19.9/2026 opt 9 umbra: 0 bytes 14650fb0739d0383
+draw f 2 12/19.9/2026 opt 9 sub: 84 bytes a9c14bb6b77e4357
+draw f 2 12/19.9/2026 opt 9 libr: 34 bytes 269eb0ebbc829c86
+draw f 2 12/19.9/2026 opt 9 grid: 9231 bytes e003cc09745ea1e8
+draw f 2 12/19.9/2026 opt 9 labels: 375 bytes a0b82b134d6be329
+draw f 2 12/19.9/2026 opt 9 orientation: 101 bytes 5b72916915837803
+draw f 2 12/19.9/2026 opt 9 want: 984 bytes d4e62cab7e8324eb
+draw f 2 12/19.9/2026 opt 10 umbra: 0 bytes 14650fb0739d0383
+draw f 2 12/19.9/2026 opt 10 sub: 84 bytes 70edee896794b6ac
+  line 1 1 308 292 316 300
+  line 1 1 308 300 316 292
+  arc 1 1 444 307 4 4 0 23040
+draw f 2 12/19.9/2026 opt 10 libr: 34 bytes ea661e4eef97f13d
+  fillarc 1 1 196 213 6 6 0 23040
+draw f 2 12/19.9/2026 opt 10 grid: 9231 bytes 5908ae675575f078
+draw f 2 12/19.9/2026 opt 10 labels: 375 bytes 58d308bc49785762
+  hook 0
+  arc 1 1 337 379 5 5 0 23040
+  string 1 1 339 376 Apollo 15
+  arc 1 1 402 364 5 5 0 23040
+  string 1 1 404 361 Apollo 17
+  arc 1 1 390 312 5 5 0 23040
+  string 1 1 392 309 Apollo 11
+  arc 1 1 370 286 5 5 0 23040
+  string 1 1 372 283 Apollo 16
+  arc 1 1 282 300 5 5 0 23040
+  string 1 1 284 297 Apollo 14
+  arc 1 1 267 302 5 5 0 23040
+  string 1 1 269 299 Apollo 12
+draw f 2 12/19.9/2026 opt 10 orientation: 101 bytes 9cbb86d4d4897ee9
+  hook 0
+  string 1 1 313 128 S
+  string 1 1 313 514 N
+  string 1 1 122 322 W
+  string 1 1 505 322 E
+draw f 2 12/19.9/2026 opt 10 want: 984 bytes d4e62cab7e8324eb
+draw f 2 12/19.9/2026 opt 11 umbra: 0 bytes 14650fb0739d0383
+draw f 2 12/19.9/2026 opt 11 sub: 84 bytes 67b2043620ff7913
+draw f 2 12/19.9/2026 opt 11 libr: 34 bytes 29cfed56e588165a
+draw f 2 12/19.9/2026 opt 11 grid: 9231 bytes 459bb73a51247854
+draw f 2 12/19.9/2026 opt 11 labels: 375 bytes e2b37f0ab3144f9e
+draw f 2 12/19.9/2026 opt 11 orientation: 101 bytes 72d78c479ef9ab79
+draw f 2 12/19.9/2026 opt 11 want: 984 bytes d4e62cab7e8324eb
+draw f 2 12/19.9/2026 opt 12 umbra: 0 bytes 14650fb0739d0383
+draw f 2 12/19.9/2026 opt 12 sub: 84 bytes f820e8807cb5c654
+draw f 2 12/19.9/2026 opt 12 libr: 34 bytes 7de8035ffaa1e3b1
+draw f 2 12/19.9/2026 opt 12 grid: 9231 bytes ae2c4168bd9d0088
+draw f 2 12/19.9/2026 opt 12 labels: 4751 bytes 78815d3e9e084a0a
+draw f 2 12/19.9/2026 opt 12 orientation: 101 bytes 6d07a7ec955617e6
+draw f 2 12/19.9/2026 opt 12 want: 984 bytes 1700a6fda50324b6
+draw f 2 12/19.9/2026 opt 13 umbra: 0 bytes 14650fb0739d0383
+draw f 2 12/19.9/2026 opt 13 sub: 84 bytes a9c14bb6b77e4357
+draw f 2 12/19.9/2026 opt 13 libr: 34 bytes 269eb0ebbc829c86
+draw f 2 12/19.9/2026 opt 13 grid: 9231 bytes e003cc09745ea1e8
+draw f 2 12/19.9/2026 opt 13 labels: 4751 bytes 6fca9e4da00fd113
+draw f 2 12/19.9/2026 opt 13 orientation: 101 bytes bc1fe044cc05779e
+draw f 2 12/19.9/2026 opt 13 want: 984 bytes 1700a6fda50324b6
+draw f 2 12/19.9/2026 opt 14 umbra: 0 bytes 14650fb0739d0383
+draw f 2 12/19.9/2026 opt 14 sub: 84 bytes 70edee896794b6ac
+draw f 2 12/19.9/2026 opt 14 libr: 34 bytes ea661e4eef97f13d
+draw f 2 12/19.9/2026 opt 14 grid: 9231 bytes 5908ae675575f078
+draw f 2 12/19.9/2026 opt 14 labels: 4751 bytes cfa932882f89a302
+draw f 2 12/19.9/2026 opt 14 orientation: 101 bytes 994814a27cc2f824
+draw f 2 12/19.9/2026 opt 14 want: 984 bytes 1700a6fda50324b6
+draw f 2 12/19.9/2026 opt 15 umbra: 0 bytes 14650fb0739d0383
+draw f 2 12/19.9/2026 opt 15 sub: 84 bytes 67b2043620ff7913
+  line 1 1 318 292 326 300
+  line 1 1 318 300 326 292
+  arc 1 1 186 307 4 4 0 23040
+draw f 2 12/19.9/2026 opt 15 libr: 34 bytes 29cfed56e588165a
+  fillarc 1 1 432 213 6 6 0 23040
+draw f 2 12/19.9/2026 opt 15 grid: 9231 bytes 459bb73a51247854
+draw f 2 12/19.9/2026 opt 15 labels: 4751 bytes 1216b57910b7281b
+  hook 0
+  arc 1 1 342 420 5 5 0 23040
+  string 1 1 344 417 Chang'e 3
+  arc 1 1 177 320 5 5 0 23040
+  string 1 1 179 317 Luna 18
+  arc 1 1 410 304 5 5 0 23040
+  string 1 1 412 301 Surveyor 1
+  string 1 1 311 471 Peary
+  string 1 1 294 468 De Sitter
+  string 1 1 355 465 Pascal
+  string 1 1 339 463 Philolaus
+  string 1 1 315 458 Epigenes
+  string 1 1 246 455 Hayn
+  string 1 1 361 451 J. Herschel
+  string 1 1 246 447 De La Rue
+  string 1 1 390 444 Oenopides
+  string 1 1 353 439 La Condamine
+  string 1 1 411 435 Repsold
+  string 1 1 355 432 Maupertuis
+  string 1 1 368 427 Jura, Montes
+  string 1 1 414 426 Dechen
+  string 1 1 254 423 Burg
+  string 1 1 390 421 Louville
+  string 1 1 217 419 Shuckburgh
+  string 1 1 389 417 Mairan
+  string 1 1 242 414 Grove
+  string 1 1 283 411 Calippus
+  string 1 1 277 407 Calippus, Rima
+  string 1 1 423 403 Naumann
+  string 1 1 228 399 Hall
+  string 1 1 446 397 Aston
+  string 1 1 242 395 Posidonius, Rimae
+  string 1 1 197 393 Burckhardt
+  string 1 1 397 390 Angstrom
+  string 1 1 423 389 Whiston, Dorsa
+  string 1 1 406 388 Van Biesbroeck
+  string 1 1 453 386 Voskresenskiy
+  string 1 1 430 385 Golgi
+  string 1 1 419 385 Herodotus, Mons
+  string 1 1 423 383 Raman
+  string 1 1 258 383 Azara, Dorsum
+  string 1 1 448 382 Russell
+  arc 1 1 293 379 5 5 0 23040
+  string 1 1 295 376 Apollo 15
+  string 1 1 294 380 Hadley Delta, Mons
+  string 1 1 287 378 Joy
+  string 1 1 323 376 MacMillan
+  string 1 1 273 375 Hornsby
+  string 1 1 417 374 Herodotus
+  string 1 1 240 372 Borel
+  string 1 1 229 370 Littrow
+  string 1 1 444 368 Seleucus
+  string 1 1 315 366 Huxley
+  arc 1 1 228 364 5 5 0 23040
+  string 1 1 230 361 Apollo 17
+  string 1 1 168 366 Cannon
+  string 1 1 460 363 Balboa
+  string 1 1 434 362 Procellarum, Oceanus
+  string 1 1 359 360 Draper
+  string 1 1 462 358 Dalton
+  string 1 1 454 357 Krafft
+  string 1 1 197 356 Proclus
+  string 1 1 267 353 Hiemalis, Lacus
+  string 1 1 231 351 Jansen, Rima
+  string 1 1 167 350 Hansen
+  string 1 1 293 348 Vaporum, Mare
+  string 1 1 416 346 Marius A
+  string 1 1 256 344 Honoris, Sinus
+  string 1 1 339 341 Stadius
+  string 1 1 356 339 Copernicus
+  string 1 1 262 337 Julius Caesar
+  string 1 1 400 334 Kepler
+  string 1 1 282 332 Hyginus, Rima
+  string 1 1 309 330 Bode
+  string 1 1 269 329 Silberschlag
+  string 1 1 398 325 Encke
+  string 1 1 293 324 Triesnecker
+  string 1 1 212 322 Menzel
+  string 1 1 160 320 Schubert
+  string 1 1 263 319 D'Arrest
+  string 1 1 189 317 Anville
+  string 1 1 241 316 Collins
+  string 1 1 198 315 Secchi, Rimae
+  arc 1 1 240 312 5 5 0 23040
+  string 1 1 242 309 Apollo 11
+  string 1 1 289 312 Rhaeticus
+  string 1 1 322 163 Newton
+  string 1 1 316 167 Moretus
+  string 1 1 353 170 Kircher
+  string 1 1 334 174 Blancanus
+  string 1 1 344 178 Scheiner
+  string 1 1 360 181 Weigel
+  string 1 1 271 186 Asclepi
+  string 1 1 368 191 Schiller
+  string 1 1 216 194 Lyot
+  string 1 1 381 196 Noggerath
+  string 1 1 253 200 Dove
+  string 1 1 245 201 Lockyer
+  string 1 1 223 202 Mallet
+  string 1 1 206 205 Oken
+  string 1 1 289 208 Faraday
+  string 1 1 294 210 Stofler
+  string 1 1 342 214 Heinsius
+  string 1 1 232 215 Brenner
+  string 1 1 414 217 Lacroix
+  string 1 1 323 221 Ball
+  string 1 1 239 225 Stiborius
+  string 1 1 352 227 Cichus
+  string 1 1 204 229 Stevinus
+  string 1 1 349 230 Weiss
+  string 1 1 393 233 Lee
+  string 1 1 351 235 Hesiodus, Rima
+  string 1 1 260 236 Wilkins
+  string 1 1 396 238 Doppelmayer
+  string 1 1 392 240 Puiseux
+  string 1 1 186 243 Palitzsch, Vallis
+  string 1 1 329 244 Lippershey
+  string 1 1 188 246 Petavius
+  string 1 1 251 248 Altai, Rupes
+  string 1 1 283 250 Playfair
+  string 1 1 256 253 Fermat
+  string 1 1 335 254 Nicollet
+  string 1 1 345 256 Nubium, Mare
+  string 1 1 175 258 Balmer
+  string 1 1 199 261 Monge
+  string 1 1 246 264 Catharina
+  string 1 1 196 266 Cook
+  string 1 1 288 268 Argelander
+  string 1 1 432 269 Fontana
+  string 1 1 200 272 Colombo
+  string 1 1 294 273 Parrot
+  string 1 1 311 275 Alphonsus
+  string 1 1 164 278 Ansgarius
+  string 1 1 221 280 Daguerre
+  string 1 1 333 281 Kundt
+  string 1 1 212 283 Gaudibert
+  string 1 1 265 284 Dollond
+  string 1 1 247 285 Penck, Mons
+  string 1 1 322 287 Palisa
+  arc 1 1 260 286 5 5 0 23040
+  string 1 1 262 283 Apollo 16
+  string 1 1 171 290 Somerville
+  string 1 1 187 291 Fecunditatis, Mare
+  string 1 1 376 293 Riphaeus, Montes
+  string 1 1 348 296 Parry, Rimae
+  string 1 1 454 297 Grimaldi
+  string 1 1 444 299 Damoiseau
+  string 1 1 307 301 Sporer
+  arc 1 1 348 300 5 5 0 23040
+  string 1 1 350 297 Apollo 14
+  string 1 1 461 303 Riccioli
+  arc 1 1 363 302 5 5 0 23040
+  string 1 1 365 299 Apollo 12
+  string 1 1 301 306 Reumur
+  string 1 1 160 307 Van Vleck
+  string 1 1 275 309 Lade
+  string 1 1 240 311 Moltke
+draw f 2 12/19.9/2026 opt 15 orientation: 101 bytes 2f9f1beae3c8fced
+  hook 0
+  string 1 1 314 127 S
+  string 1 1 314 514 N
+  string 1 1 123 322 E
+  string 1 1 505 322 W
+draw f 2 12/19.9/2026 opt 15 want: 984 bytes 1700a6fda50324b6
+draw f 2 9/7.76/2025 opt 0 umbra: 91 bytes 23c21134609bbfaf
+  arc 0 1 -71 -258 836 836 0 23040
+  hook 1
+  arc 0 1 -378 -565 1450 1450 0 23040
+  hook 2
+draw f 2 9/7.76/2025 opt 0 sub: 84 bytes 7d9ef789cef4bb5f
+  line 1 1 316 317 324 325
+  line 1 1 316 325 324 317
+  arc 1 1 318 320 4 4 0 23040
+draw f 2 9/7.76/2025 opt 0 libr: 34 bytes 1d3d2a19883944f3
+  fillarc 1 1 160 300 6 6 0 23040
+draw f 2 9/7.76/2025 opt 0 grid: 9231 bytes ae2c4168bd9d0088
+draw f 2 9/7.76/2025 opt 0 labels: 9 bytes 13a89c0532c6c45a
+  hook 0
+draw f 2 9/7.76/2025 opt 0 orientation: 101 bytes 6d07a7ec955617e6
+  hook 0
+  string 1 1 314 128 N
+  string 1 1 314 514 S
+  string 1 1 123 322 W
+  string 1 1 505 322 E
+draw f 2 9/7.76/2025 opt 0 want: 984 bytes 6931f983fd301ca3
+draw f 2 9/7.76/2025 opt 1 umbra: 92 bytes 7b25e422d8c37c51
+draw f 2 9/7.76/2025 opt 1 sub: 84 bytes ccf0a450e90ded0f
+draw f 2 9/7.76/2025 opt 1 libr: 34 bytes f613397d59f0799e
+draw f 2 9/7.76/2025 opt 1 grid: 9231 bytes e003cc09745ea1e8
+draw f 2 9/7.76/2025 opt 1 labels: 9 bytes 13a89c0532c6c45a
+draw f 2 9/7.76/2025 opt 1 orientation: 101 bytes bc1fe044cc05779e
+draw f 2 9/7.76/2025 opt 1 want: 984 bytes 6931f983fd301ca3
+draw f 2 9/7.76/2025 opt 2 umbra: 89 bytes eb5902185da32566
+draw f 2 9/7.76/2025 opt 2 sub: 84 bytes 98a83742cafe7362
+draw f 2 9/7.76/2025 opt 2 libr: 34 bytes 531aa70db04116c9
+draw f 2 9/7.76/2025 opt 2 grid: 9231 bytes 5908ae675575f078
+draw f 2 9/7.76/2025 opt 2 labels: 9 bytes 13a89c0532c6c45a
+draw f 2 9/7.76/2025 opt 2 orientation: 101 bytes 994814a27cc2f824
+draw f 2 9/7.76/2025 opt 2 want: 984 bytes 6931f983fd301ca3
+draw f 2 9/7.76/2025 opt 3 umbra: 90 bytes d4898b3249937218
+draw f 2 9/7.76/2025 opt 3 sub: 84 bytes f3d9f92f33dc526e
+draw f 2 9/7.76/2025 opt 3 libr: 34 bytes 83c1ac91fcddde30
+draw f 2 9/7.76/2025 opt 3 grid: 9231 bytes 459bb73a51247854
+draw f 2 9/7.76/2025 opt 3 labels: 9 bytes 13a89c0532c6c45a
+draw f 2 9/7.76/2025 opt 3 orientation: 101 bytes 2f9f1beae3c8fced
+draw f 2 9/7.76/2025 opt 3 want: 984 bytes 6931f983fd301ca3
+draw f 2 9/7.76/2025 opt 4 umbra: 91 bytes 23c21134609bbfaf
+draw f 2 9/7.76/2025 opt 4 sub: 84 bytes 7d9ef789cef4bb5f
+draw f 2 9/7.76/2025 opt 4 libr: 34 bytes 1d3d2a19883944f3
+draw f 2 9/7.76/2025 opt 4 grid: 9231 bytes ae2c4168bd9d0088
+draw f 2 9/7.76/2025 opt 4 labels: 4385 bytes 4589c68fce29bef7
+draw f 2 9/7.76/2025 opt 4 orientation: 101 bytes 120355ff3ffdcd0b
+draw f 2 9/7.76/2025 opt 4 want: 984 bytes 2462b185ddaa898e
+draw f 2 9/7.76/2025 opt 5 umbra: 92 bytes 7b25e422d8c37c51
+  arc 0 1 -131 -258 836 836 0 23040
+  hook 1
+  arc 0 1 -438 -565 1450 1450 0 23040
+  hook 2
+draw f 2 9/7.76/2025 opt 5 sub: 84 bytes ccf0a450e90ded0f
+  line 1 1 310 317 318 325
+  line 1 1 310 325 318 317
+  arc 1 1 312 320 4 4 0 23040
+draw f 2 9/7.76/2025 opt 5 libr: 34 bytes f613397d59f0799e
+  fillarc 1 1 468 300 6 6 0 23040
+draw f 2 9/7.76/2025 opt 5 grid: 9231 bytes e003cc09745ea1e8
+draw f 2 9/7.76/2025 opt 5 labels: 4385 bytes e94a9398fba52034
+  hook 0
+  arc 1 1 342 210 5 5 0 23040
+  string 1 1 344 207 Chang'e 3
+  arc 1 1 177 310 5 5 0 23040
+  string 1 1 179 307 Luna 18
+  arc 1 1 410 326 5 5 0 23040
+  string 1 1 412 323 Surveyor 1
+  string 1 1 311 163 Peary
+  string 1 1 294 166 De Sitter
+  string 1 1 355 169 Pascal
+  string 1 1 339 171 Philolaus
+  string 1 1 315 176 Epigenes
+  string 1 1 246 179 Hayn
+  string 1 1 361 183 J. Herschel
+  string 1 1 246 187 De La Rue
+  string 1 1 390 190 Oenopides
+  string 1 1 353 195 La Condamine
+  string 1 1 411 199 Repsold
+  string 1 1 355 202 Maupertuis
+  string 1 1 368 207 Jura, Montes
+  string 1 1 414 208 Dechen
+  string 1 1 254 211 Burg
+  string 1 1 390 213 Louville
+  string 1 1 217 215 Shuckburgh
+  string 1 1 389 217 Mairan
+  string 1 1 242 220 Grove
+  string 1 1 283 223 Calippus
+  string 1 1 277 227 Calippus, Rima
+  string 1 1 423 231 Naumann
+  string 1 1 228 235 Hall
+  string 1 1 446 237 Aston
+  string 1 1 242 239 Posidonius, Rimae
+  string 1 1 197 241 Burckhardt
+  string 1 1 397 244 Angstrom
+  string 1 1 423 245 Whiston, Dorsa
+  string 1 1 406 246 Van Biesbroeck
+  string 1 1 453 248 Voskresenskiy
+  string 1 1 430 249 Golgi
+  string 1 1 419 249 Herodotus, Mons
+  string 1 1 423 251 Raman
+  string 1 1 258 251 Azara, Dorsum
+  string 1 1 448 252 Russell
+  string 1 1 294 254 Hadley Delta, Mons
+  string 1 1 287 256 Joy
+  string 1 1 323 258 MacMillan
+  string 1 1 273 259 Hornsby
+  string 1 1 417 260 Herodotus
+  string 1 1 240 262 Borel
+  string 1 1 229 264 Littrow
+  string 1 1 444 266 Seleucus
+  string 1 1 315 268 Huxley
+  string 1 1 168 268 Cannon
+  string 1 1 460 271 Balboa
+  string 1 1 434 272 Procellarum, Oceanus
+  string 1 1 359 274 Draper
+  string 1 1 462 276 Dalton
+  string 1 1 454 277 Krafft
+  string 1 1 197 278 Proclus
+  string 1 1 267 281 Hiemalis, Lacus
+  string 1 1 231 283 Jansen, Rima
+  string 1 1 167 284 Hansen
+  string 1 1 293 286 Vaporum, Mare
+  string 1 1 416 288 Marius A
+  string 1 1 256 290 Honoris, Sinus
+  string 1 1 339 293 Stadius
+  string 1 1 356 295 Copernicus
+  string 1 1 262 297 Julius Caesar
+  string 1 1 400 300 Kepler
+  string 1 1 282 302 Hyginus, Rima
+  string 1 1 309 304 Bode
+  string 1 1 269 305 Silberschlag
+  string 1 1 398 309 Encke
+  string 1 1 293 310 Triesnecker
+  string 1 1 212 312 Menzel
+  string 1 1 160 314 Schubert
+  string 1 1 263 315 D'Arrest
+  string 1 1 189 317 Anville
+  string 1 1 241 318 Collins
+  string 1 1 198 319 Secchi, Rimae
+  string 1 1 289 322 Rhaeticus
+  string 1 1 322 471 Newton
+  string 1 1 316 467 Moretus
+  string 1 1 353 464 Kircher
+  string 1 1 334 460 Blancanus
+  string 1 1 344 456 Scheiner
+  string 1 1 360 453 Weigel
+  string 1 1 271 448 Asclepi
+  string 1 1 368 443 Schiller
+  string 1 1 216 440 Lyot
+  string 1 1 381 438 Noggerath
+  string 1 1 253 434 Dove
+  string 1 1 245 433 Lockyer
+  string 1 1 223 432 Mallet
+  string 1 1 206 429 Oken
+  string 1 1 289 426 Faraday
+  string 1 1 294 424 Stofler
+  string 1 1 342 420 Heinsius
+  string 1 1 232 419 Brenner
+  string 1 1 414 417 Lacroix
+  string 1 1 323 413 Ball
+  string 1 1 239 409 Stiborius
+  string 1 1 352 407 Cichus
+  string 1 1 204 405 Stevinus
+  string 1 1 349 404 Weiss
+  string 1 1 393 401 Lee
+  string 1 1 351 399 Hesiodus, Rima
+  string 1 1 260 398 Wilkins
+  string 1 1 396 396 Doppelmayer
+  string 1 1 392 394 Puiseux
+  string 1 1 186 391 Palitzsch, Vallis
+  string 1 1 329 390 Lippershey
+  string 1 1 188 388 Petavius
+  string 1 1 251 386 Altai, Rupes
+  string 1 1 283 384 Playfair
+  string 1 1 256 381 Fermat
+  string 1 1 335 380 Nicollet
+  string 1 1 345 378 Nubium, Mare
+  string 1 1 175 376 Balmer
+  string 1 1 199 373 Monge
+  string 1 1 246 370 Catharina
+  string 1 1 196 368 Cook
+  string 1 1 288 366 Argelander
+  string 1 1 432 365 Fontana
+  string 1 1 200 362 Colombo
+  string 1 1 294 361 Parrot
+  string 1 1 311 359 Alphonsus
+  string 1 1 164 356 Ansgarius
+  string 1 1 221 354 Daguerre
+  string 1 1 333 353 Kundt
+  string 1 1 212 351 Gaudibert
+  string 1 1 265 350 Dollond
+  string 1 1 247 349 Penck, Mons
+  string 1 1 322 347 Palisa
+  string 1 1 171 344 Somerville
+  string 1 1 187 343 Fecunditatis, Mare
+  string 1 1 376 341 Riphaeus, Montes
+  string 1 1 348 338 Parry, Rimae
+  string 1 1 454 337 Grimaldi
+  string 1 1 444 335 Damoiseau
+  string 1 1 307 333 Sporer
+  string 1 1 461 331 Riccioli
+  string 1 1 301 328 Reumur
+  string 1 1 160 327 Van Vleck
+  string 1 1 275 325 Lade
+  string 1 1 240 323 Moltke
+draw f 2 9/7.76/2025 opt 5 orientation: 101 bytes 34f852db47285aa3
+  hook 0
+  string 1 1 313 127 N
+  string 1 1 313 514 S
+  string 1 1 121 322 E
+  string 1 1 505 322 W
+draw f 2 9/7.76/2025 opt 5 want: 984 bytes 2462b185ddaa898e
+draw f 2 9/7.76/2025 opt 6 umbra: 89 bytes eb5902185da32566
+draw f 2 9/7.76/2025 opt 6 sub: 84 bytes 98a83742cafe7362
+draw f 2 9/7.76/2025 opt 6 libr: 34 bytes 531aa70db04116c9
+draw f 2 9/7.76/2025 opt 6 grid: 9231 bytes 5908ae675575f078
+draw f 2 9/7.76/2025 opt 6 labels: 4385 bytes 1651c51e401d287a
+draw f 2 9/7.76/2025 opt 6 orientation: 101 bytes 04c27c55e85a9704
+draw f 2 9/7.76/2025 opt 6 want: 984 bytes 2462b185ddaa898e
+draw f 2 9/7.76/2025 opt 7 umbra: 90 bytes d4898b3249937218
+draw f 2 9/7.76/2025 opt 7 sub: 84 bytes f3d9f92f33dc526e
+draw f 2 9/7.76/2025 opt 7 libr: 34 bytes 83c1ac91fcddde30
+draw f 2 9/7.76/2025 opt 7 grid: 9231 bytes 459bb73a51247854
+draw f 2 9/7.76/2025 opt 7 labels: 4385 bytes a75365e618552ccd
+draw f 2 9/7.76/2025 opt 7 orientation: 101 bytes 5a129ce1fe472b50
+draw f 2 9/7.76/2025 opt 7 want: 984 bytes 2462b185ddaa898e
+draw f 2 9/7.76/2025 opt 8 umbra: 91 bytes 23c21134609bbfaf
+draw f 2 9/7.76/2025 opt 8 sub: 84 bytes 7d9ef789cef4bb5f
+draw f 2 9/7.76/2025 opt 8 libr: 34 bytes 1d3d2a19883944f3
+draw f 2 9/7.76/2025 opt 8 grid: 9231 bytes ae2c4168bd9d0088
+draw f 2 9/7.76/2025 opt 8 labels: 375 bytes bff87d407204431d
+draw f 2 9/7.76/2025 opt 8 orientation: 101 bytes c32daa6523d43612
+draw f 2 9/7.76/2025 opt 8 want: 984 bytes d4e62cab7e8324eb
+draw f 2 9/7.76/2025 opt 9 umbra: 92 bytes 7b25e422d8c37c51
+draw f 2 9/7.76/2025 opt 9 sub: 84 bytes ccf0a450e90ded0f
+draw f 2 9/7.76/2025 opt 9 libr: 34 bytes f613397d59f0799e
+draw f 2 9/7.76/2025 opt 9 grid: 9231 bytes e003cc09745ea1e8
+draw f 2 9/7.76/2025 opt 9 labels: 375 bytes a0b82b134d6be329
+draw f 2 9/7.76/2025 opt 9 orientation: 101 bytes 5b72916915837803
+draw f 2 9/7.76/2025 opt 9 want: 984 bytes d4e62cab7e8324eb
+draw f 2 9/7.76/2025 opt 10 umbra: 89 bytes eb5902185da32566
+  arc 0 1 -71 56 836 836 0 23040
+  hook 1
+  arc 0 1 -378 -251 1450 1450 0 23040
+  hook 2
+draw f 2 9/7.76/2025 opt 10 sub: 84 bytes 98a83742cafe7362
+  line 1 1 316 309 324 317
+  line 1 1 316 317 324 309
+  arc 1 1 318 310 4 4 0 23040
+draw f 2 9/7.76/2025 opt 10 libr: 34 bytes 531aa70db04116c9
+  fillarc 1 1 160 328 6 6 0 23040
+draw f 2 9/7.76/2025 opt 10 grid: 9231 bytes 5908ae675575f078
+draw f 2 9/7.76/2025 opt 10 labels: 375 bytes 58d308bc49785762
+  hook 0
+  arc 1 1 337 379 5 5 0 23040
+  string 1 1 339 376 Apollo 15
+  arc 1 1 402 364 5 5 0 23040
+  string 1 1 404 361 Apollo 17
+  arc 1 1 390 312 5 5 0 23040
+  string 1 1 392 309 Apollo 11
+  arc 1 1 370 286 5 5 0 23040
+  string 1 1 372 283 Apollo 16
+  arc 1 1 282 300 5 5 0 23040
+  string 1 1 284 297 Apollo 14
+  arc 1 1 267 302 5 5 0 23040
+  string 1 1 269 299 Apollo 12
+draw f 2 9/7.76/2025 opt 10 orientation: 101 bytes 9cbb86d4d4897ee9
+  hook 0
+  string 1 1 313 128 S
+  string 1 1 313 514 N
+  string 1 1 122 322 W
+  string 1 1 505 322 E
+draw f 2 9/7.76/2025 opt 10 want: 984 bytes d4e62cab7e8324eb
+draw f 2 9/7.76/2025 opt 11 umbra: 90 bytes d4898b3249937218
+draw f 2 9/7.76/2025 opt 11 sub: 84 bytes f3d9f92f33dc526e
+draw f 2 9/7.76/2025 opt 11 libr: 34 bytes 83c1ac91fcddde30
+draw f 2 9/7.76/2025 opt 11 grid: 9231 bytes 459bb73a51247854
+draw f 2 9/7.76/2025 opt 11 labels: 375 bytes e2b37f0ab3144f9e
+draw f 2 9/7.76/2025 opt 11 orientation: 101 bytes 72d78c479ef9ab79
+draw f 2 9/7.76/2025 opt 11 want: 984 bytes d4e62cab7e8324eb
+draw f 2 9/7.76/2025 opt 12 umbra: 91 bytes 23c21134609bbfaf
+draw f 2 9/7.76/2025 opt 12 sub: 84 bytes 7d9ef789cef4bb5f
+draw f 2 9/7.76/2025 opt 12 libr: 34 bytes 1d3d2a19883944f3
+draw f 2 9/7.76/2025 opt 12 grid: 9231 bytes ae2c4168bd9d0088
+draw f 2 9/7.76/2025 opt 12 labels: 4751 bytes 78815d3e9e084a0a
+draw f 2 9/7.76/2025 opt 12 orientation: 101 bytes 6d07a7ec955617e6
+draw f 2 9/7.76/2025 opt 12 want: 984 bytes 1700a6fda50324b6
+draw f 2 9/7.76/2025 opt 13 umbra: 92 bytes 7b25e422d8c37c51
+draw f 2 9/7.76/2025 opt 13 sub: 84 bytes ccf0a450e90ded0f
+draw f 2 9/7.76/2025 opt 13 libr: 34 bytes f613397d59f0799e
+draw f 2 9/7.76/2025 opt 13 grid: 9231 bytes e003cc09745ea1e8
+draw f 2 9/7.76/2025 opt 13 labels: 4751 bytes 6fca9e4da00fd113
+draw f 2 9/7.76/2025 opt 13 orientation: 101 bytes bc1fe044cc05779e
+draw f 2 9/7.76/2025 opt 13 want: 984 bytes 1700a6fda50324b6
+draw f 2 9/7.76/2025 opt 14 umbra: 89 bytes eb5902185da32566
+draw f 2 9/7.76/2025 opt 14 sub: 84 bytes 98a83742cafe7362
+draw f 2 9/7.76/2025 opt 14 libr: 34 bytes 531aa70db04116c9
+draw f 2 9/7.76/2025 opt 14 grid: 9231 bytes 5908ae675575f078
+draw f 2 9/7.76/2025 opt 14 labels: 4751 bytes cfa932882f89a302
+draw f 2 9/7.76/2025 opt 14 orientation: 101 bytes 994814a27cc2f824
+draw f 2 9/7.76/2025 opt 14 want: 984 bytes 1700a6fda50324b6
+draw f 2 9/7.76/2025 opt 15 umbra: 90 bytes d4898b3249937218
+  arc 0 1 -131 56 836 836 0 23040
+  hook 1
+  arc 0 1 -438 -251 1450 1450 0 23040
+  hook 2
+draw f 2 9/7.76/2025 opt 15 sub: 84 bytes f3d9f92f33dc526e
+  line 1 1 310 309 318 317
+  line 1 1 310 317 318 309
+  arc 1 1 312 310 4 4 0 23040
+draw f 2 9/7.76/2025 opt 15 libr: 34 bytes 83c1ac91fcddde30
+  fillarc 1 1 468 328 6 6 0 23040
+draw f 2 9/7.76/2025 opt 15 grid: 9231 bytes 459bb73a51247854
+draw f 2 9/7.76/2025 opt 15 labels: 4751 bytes 1216b57910b7281b
+  hook 0
+  arc 1 1 342 420 5 5 0 23040
+  string 1 1 344 417 Chang'e 3
+  arc 1 1 177 320 5 5 0 23040
+  string 1 1 179 317 Luna 18
+  arc 1 1 410 304 5 5 0 23040
+  string 1 1 412 301 Surveyor 1
+  string 1 1 311 471 Peary
+  string 1 1 294 468 De Sitter
+  string 1 1 355 465 Pascal
+  string 1 1 339 463 Philolaus
+  string 1 1 315 458 Epigenes
+  string 1 1 246 455 Hayn
+  string 1 1 361 451 J. Herschel
+  string 1 1 246 447 De La Rue
+  string 1 1 390 444 Oenopides
+  string 1 1 353 439 La Condamine
+  string 1 1 411 435 Repsold
+  string 1 1 355 432 Maupertuis
+  string 1 1 368 427 Jura, Montes
+  string 1 1 414 426 Dechen
+  string 1 1 254 423 Burg
+  string 1 1 390 421 Louville
+  string 1 1 217 419 Shuckburgh
+  string 1 1 389 417 Mairan
+  string 1 1 242 414 Grove
+  string 1 1 283 411 Calippus
+  string 1 1 277 407 Calippus, Rima
+  string 1 1 423 403 Naumann
+  string 1 1 228 399 Hall
+  string 1 1 446 397 Aston
+  string 1 1 242 395 Posidonius, Rimae
+  string 1 1 197 393 Burckhardt
+  string 1 1 397 390 Angstrom
+  string 1 1 423 389 Whiston, Dorsa
+  string 1 1 406 388 Van Biesbroeck
+  string 1 1 453 386 Voskresenskiy
+  string 1 1 430 385 Golgi
+  string 1 1 419 385 Herodotus, Mons
+  string 1 1 423 383 Raman
+  string 1 1 258 383 Azara, Dorsum
+  string 1 1 448 382 Russell
+  arc 1 1 293 379 5 5 0 23040
+  string 1 1 295 376 Apollo 15
+  string 1 1 294 380 Hadley Delta, Mons
+  string 1 1 287 378 Joy
+  string 1 1 323 376 MacMillan
+  string 1 1 273 375 Hornsby
+  string 1 1 417 374 Herodotus
+  string 1 1 240 372 Borel
+  string 1 1 229 370 Littrow
+  string 1 1 444 368 Seleucus
+  string 1 1 315 366 Huxley
+  arc 1 1 228 364 5 5 0 23040
+  string 1 1 230 361 Apollo 17
+  string 1 1 168 366 Cannon
+  string 1 1 460 363 Balboa
+  string 1 1 434 362 Procellarum, Oceanus
+  string 1 1 359 360 Draper
+  string 1 1 462 358 Dalton
+  string 1 1 454 357 Krafft
+  string 1 1 197 356 Proclus
+  string 1 1 267 353 Hiemalis, Lacus
+  string 1 1 231 351 Jansen, Rima
+  string 1 1 167 350 Hansen
+  string 1 1 293 348 Vaporum, Mare
+  string 1 1 416 346 Marius A
+  string 1 1 256 344 Honoris, Sinus
+  string 1 1 339 341 Stadius
+  string 1 1 356 339 Copernicus
+  string 1 1 262 337 Julius Caesar
+  string 1 1 400 334 Kepler
+  string 1 1 282 332 Hyginus, Rima
+  string 1 1 309 330 Bode
+  string 1 1 269 329 Silberschlag
+  string 1 1 398 325 Encke
+  string 1 1 293 324 Triesnecker
+  string 1 1 212 322 Menzel
+  string 1 1 160 320 Schubert
+  string 1 1 263 319 D'Arrest
+  string 1 1 189 317 Anville
+  string 1 1 241 316 Collins
+  string 1 1 198 315 Secchi, Rimae
+  arc 1 1 240 312 5 5 0 23040
+  string 1 1 242 309 Apollo 11
+  string 1 1 289 312 Rhaeticus
+  string 1 1 322 163 Newton
+  string 1 1 316 167 Moretus
+  string 1 1 353 170 Kircher
+  string 1 1 334 174 Blancanus
+  string 1 1 344 178 Scheiner
+  string 1 1 360 181 Weigel
+  string 1 1 271 186 Asclepi
+  string 1 1 368 191 Schiller
+  string 1 1 216 194 Lyot
+  string 1 1 381 196 Noggerath
+  string 1 1 253 200 Dove
+  string 1 1 245 201 Lockyer
+  string 1 1 223 202 Mallet
+  string 1 1 206 205 Oken
+  string 1 1 289 208 Faraday
+  string 1 1 294 210 Stofler
+  string 1 1 342 214 Heinsius
+  string 1 1 232 215 Brenner
+  string 1 1 414 217 Lacroix
+  string 1 1 323 221 Ball
+  string 1 1 239 225 Stiborius
+  string 1 1 352 227 Cichus
+  string 1 1 204 229 Stevinus
+  string 1 1 349 230 Weiss
+  string 1 1 393 233 Lee
+  string 1 1 351 235 Hesiodus, Rima
+  string 1 1 260 236 Wilkins
+  string 1 1 396 238 Doppelmayer
+  string 1 1 392 240 Puiseux
+  string 1 1 186 243 Palitzsch, Vallis
+  string 1 1 329 244 Lippershey
+  string 1 1 188 246 Petavius
+  string 1 1 251 248 Altai, Rupes
+  string 1 1 283 250 Playfair
+  string 1 1 256 253 Fermat
+  string 1 1 335 254 Nicollet
+  string 1 1 345 256 Nubium, Mare
+  string 1 1 175 258 Balmer
+  string 1 1 199 261 Monge
+  string 1 1 246 264 Catharina
+  string 1 1 196 266 Cook
+  string 1 1 288 268 Argelander
+  string 1 1 432 269 Fontana
+  string 1 1 200 272 Colombo
+  string 1 1 294 273 Parrot
+  string 1 1 311 275 Alphonsus
+  string 1 1 164 278 Ansgarius
+  string 1 1 221 280 Daguerre
+  string 1 1 333 281 Kundt
+  string 1 1 212 283 Gaudibert
+  string 1 1 265 284 Dollond
+  string 1 1 247 285 Penck, Mons
+  string 1 1 322 287 Palisa
+  arc 1 1 260 286 5 5 0 23040
+  string 1 1 262 283 Apollo 16
+  string 1 1 171 290 Somerville
+  string 1 1 187 291 Fecunditatis, Mare
+  string 1 1 376 293 Riphaeus, Montes
+  string 1 1 348 296 Parry, Rimae
+  string 1 1 454 297 Grimaldi
+  string 1 1 444 299 Damoiseau
+  string 1 1 307 301 Sporer
+  arc 1 1 348 300 5 5 0 23040
+  string 1 1 350 297 Apollo 14
+  string 1 1 461 303 Riccioli
+  arc 1 1 363 302 5 5 0 23040
+  string 1 1 365 299 Apollo 12
+  string 1 1 301 306 Reumur
+  string 1 1 160 307 Van Vleck
+  string 1 1 275 309 Lade
+  string 1 1 240 311 Moltke
+draw f 2 9/7.76/2025 opt 15 orientation: 101 bytes 2f9f1beae3c8fced
+  hook 0
+  string 1 1 314 127 S
+  string 1 1 314 514 N
+  string 1 1 123 322 E
+  string 1 1 505 322 W
+draw f 2 9/7.76/2025 opt 15 want: 984 bytes 1700a6fda50324b6
+draw f 2 1/1/1990 opt 0 umbra: 0 bytes 14650fb0739d0383
+draw f 2 1/1/1990 opt 0 sub: 88 bytes 11bc1aed4588cf23
+  line 1 1 314 321 322 329
+  line 1 1 314 329 322 321
+  fillarc 1 1 203 317 4 4 0 23040
+draw f 2 1/1/1990 opt 0 libr: 34 bytes f14f1c68a8e9fddb
+  fillarc 1 1 163 347 6 6 0 23040
+draw f 2 1/1/1990 opt 0 grid: 9231 bytes ae2c4168bd9d0088
+draw f 2 1/1/1990 opt 0 labels: 9 bytes 13a89c0532c6c45a
+  hook 0
+draw f 2 1/1/1990 opt 0 orientation: 101 bytes 6d07a7ec955617e6
+  hook 0
+  string 1 1 314 128 N
+  string 1 1 314 514 S
+  string 1 1 123 322 W
+  string 1 1 505 322 E
+draw f 2 1/1/1990 opt 0 want: 984 bytes 6931f983fd301ca3
+draw f 2 1/1/1990 opt 1 umbra: 0 bytes 14650fb0739d0383
+draw f 2 1/1/1990 opt 1 sub: 88 bytes fa73a3eac70c0ee7
+draw f 2 1/1/1990 opt 1 libr: 34 bytes 014e38316aa6fe4c
+draw f 2 1/1/1990 opt 1 grid: 9231 bytes e003cc09745ea1e8
+draw f 2 1/1/1990 opt 1 labels: 9 bytes 13a89c0532c6c45a
+draw f 2 1/1/1990 opt 1 orientation: 101 bytes bc1fe044cc05779e
+draw f 2 1/1/1990 opt 1 want: 984 bytes 6931f983fd301ca3
+draw f 2 1/1/1990 opt 2 umbra: 0 bytes 14650fb0739d0383
+draw f 2 1/1/1990 opt 2 sub: 88 bytes 47668872acbe93e9
+draw f 2 1/1/1990 opt 2 libr: 34 bytes 35142759080b6418
+draw f 2 1/1/1990 opt 2 grid: 9231 bytes 5908ae675575f078
+draw f 2 1/1/1990 opt 2 labels: 9 bytes 13a89c0532c6c45a
+draw f 2 1/1/1990 opt 2 orientation: 101 bytes 994814a27cc2f824
+draw f 2 1/1/1990 opt 2 want: 984 bytes 6931f983fd301ca3
+draw f 2 1/1/1990 opt 3 umbra: 0 bytes 14650fb0739d0383
+draw f 2 1/1/1990 opt 3 sub: 88 bytes 3b569cf45ff954a9
+draw f 2 1/1/1990 opt 3 libr: 34 bytes a91099db51257577
+draw f 2 1/1/1990 opt 3 grid: 9231 bytes 459bb73a51247854
+draw f 2 1/1/1990 opt 3 labels: 9 bytes 13a89c0532c6c45a
+draw f 2 1/1/1990 opt 3 orientation: 101 bytes 2f9f1beae3c8fced
+draw f 2 1/1/1990 opt 3 want: 984 bytes 6931f983fd301ca3
+draw f 2 1/1/1990 opt 4 umbra: 0 bytes 14650fb0739d0383
+draw f 2 1/1/1990 opt 4 sub: 88 bytes 11bc1aed4588cf23
+draw f 2 1/1/1990 opt 4 libr: 34 bytes f14f1c68a8e9fddb
+draw f 2 1/1/1990 opt 4 grid: 9231 bytes ae2c4168bd9d0088
+draw f 2 1/1/1990 opt 4 labels: 4385 bytes 4589c68fce29bef7
+draw f 2 1/1/1990 opt 4 orientation: 101 bytes 120355ff3ffdcd0b
+draw f 2 1/1/1990 opt 4 want: 984 bytes 2462b185ddaa898e
+draw f 2 1/1/1990 opt 5 umbra: 0 bytes 14650fb0739d0383
+draw f 2 1/1/1990 opt 5 sub: 88 bytes fa73a3eac70c0ee7
+  line 1 1 312 321 320 329
+  line 1 1 312 329 320 321
+  fillarc 1 1 427 317 4 4 0 23040
+draw f 2 1/1/1990 opt 5 libr: 34 bytes 014e38316aa6fe4c
+  fillarc 1 1 465 347 6 6 0 23040
+draw f 2 1/1/1990 opt 5 grid: 9231 bytes e003cc09745ea1e8
+draw f 2 1/1/1990 opt 5 labels: 4385 bytes e94a9398fba52034
+  hook 0
+  arc 1 1 342 210 5 5 0 23040
+  string 1 1 344 207 Chang'e 3
+  arc 1 1 177 310 5 5 0 23040
+  string 1 1 179 307 Luna 18
+  arc 1 1 410 326 5 5 0 23040
+  string 1 1 412 323 Surveyor 1
+  string 1 1 311 163 Peary
+  string 1 1 294 166 De Sitter
+  string 1 1 355 169 Pascal
+  string 1 1 339 171 Philolaus
+  string 1 1 315 176 Epigenes
+  string 1 1 246 179 Hayn
+  string 1 1 361 183 J. Herschel
+  string 1 1 246 187 De La Rue
+  string 1 1 390 190 Oenopides
+  string 1 1 353 195 La Condamine
+  string 1 1 411 199 Repsold
+  string 1 1 355 202 Maupertuis
+  string 1 1 368 207 Jura, Montes
+  string 1 1 414 208 Dechen
+  string 1 1 254 211 Burg
+  string 1 1 390 213 Louville
+  string 1 1 217 215 Shuckburgh
+  string 1 1 389 217 Mairan
+  string 1 1 242 220 Grove
+  string 1 1 283 223 Calippus
+  string 1 1 277 227 Calippus, Rima
+  string 1 1 423 231 Naumann
+  string 1 1 228 235 Hall
+  string 1 1 446 237 Aston
+  string 1 1 242 239 Posidonius, Rimae
+  string 1 1 197 241 Burckhardt
+  string 1 1 397 244 Angstrom
+  string 1 1 423 245 Whiston, Dorsa
+  string 1 1 406 246 Van Biesbroeck
+  string 1 1 453 248 Voskresenskiy
+  string 1 1 430 249 Golgi
+  string 1 1 419 249 Herodotus, Mons
+  string 1 1 423 251 Raman
+  string 1 1 258 251 Azara, Dorsum
+  string 1 1 448 252 Russell
+  string 1 1 294 254 Hadley Delta, Mons
+  string 1 1 287 256 Joy
+  string 1 1 323 258 MacMillan
+  string 1 1 273 259 Hornsby
+  string 1 1 417 260 Herodotus
+  string 1 1 240 262 Borel
+  string 1 1 229 264 Littrow
+  string 1 1 444 266 Seleucus
+  string 1 1 315 268 Huxley
+  string 1 1 168 268 Cannon
+  string 1 1 460 271 Balboa
+  string 1 1 434 272 Procellarum, Oceanus
+  string 1 1 359 274 Draper
+  string 1 1 462 276 Dalton
+  string 1 1 454 277 Krafft
+  string 1 1 197 278 Proclus
+  string 1 1 267 281 Hiemalis, Lacus
+  string 1 1 231 283 Jansen, Rima
+  string 1 1 167 284 Hansen
+  string 1 1 293 286 Vaporum, Mare
+  string 1 1 416 288 Marius A
+  string 1 1 256 290 Honoris, Sinus
+  string 1 1 339 293 Stadius
+  string 1 1 356 295 Copernicus
+  string 1 1 262 297 Julius Caesar
+  string 1 1 400 300 Kepler
+  string 1 1 282 302 Hyginus, Rima
+  string 1 1 309 304 Bode
+  string 1 1 269 305 Silberschlag
+  string 1 1 398 309 Encke
+  string 1 1 293 310 Triesnecker
+  string 1 1 212 312 Menzel
+  string 1 1 160 314 Schubert
+  string 1 1 263 315 D'Arrest
+  string 1 1 189 317 Anville
+  string 1 1 241 318 Collins
+  string 1 1 198 319 Secchi, Rimae
+  string 1 1 289 322 Rhaeticus
+  string 1 1 322 471 Newton
+  string 1 1 316 467 Moretus
+  string 1 1 353 464 Kircher
+  string 1 1 334 460 Blancanus
+  string 1 1 344 456 Scheiner
+  string 1 1 360 453 Weigel
+  string 1 1 271 448 Asclepi
+  string 1 1 368 443 Schiller
+  string 1 1 216 440 Lyot
+  string 1 1 381 438 Noggerath
+  string 1 1 253 434 Dove
+  string 1 1 245 433 Lockyer
+  string 1 1 223 432 Mallet
+  string 1 1 206 429 Oken
+  string 1 1 289 426 Faraday
+  string 1 1 294 424 Stofler
+  string 1 1 342 420 Heinsius
+  string 1 1 232 419 Brenner
+  string 1 1 414 417 Lacroix
+  string 1 1 323 413 Ball
+  string 1 1 239 409 Stiborius
+  string 1 1 352 407 Cichus
+  string 1 1 204 405 Stevinus
+  string 1 1 349 404 Weiss
+  string 1 1 393 401 Lee
+  string 1 1 351 399 Hesiodus, Rima
+  string 1 1 260 398 Wilkins
+  string 1 1 396 396 Doppelmayer
+  string 1 1 392 394 Puiseux
+  string 1 1 186 391 Palitzsch, Vallis
+  string 1 1 329 390 Lippershey
+  string 1 1 188 388 Petavius
+  string 1 1 251 386 Altai, Rupes
+  string 1 1 283 384 Playfair
+  string 1 1 256 381 Fermat
+  string 1 1 335 380 Nicollet
+  string 1 1 345 378 Nubium, Mare
+  string 1 1 175 376 Balmer
+  string 1 1 199 373 Monge
+  string 1 1 246 370 Catharina
+  string 1 1 196 368 Cook
+  string 1 1 288 366 Argelander
+  string 1 1 432 365 Fontana
+  string 1 1 200 362 Colombo
+  string 1 1 294 361 Parrot
+  string 1 1 311 359 Alphonsus
+  string 1 1 164 356 Ansgarius
+  string 1 1 221 354 Daguerre
+  string 1 1 333 353 Kundt
+  string 1 1 212 351 Gaudibert
+  string 1 1 265 350 Dollond
+  string 1 1 247 349 Penck, Mons
+  string 1 1 322 347 Palisa
+  string 1 1 171 344 Somerville
+  string 1 1 187 343 Fecunditatis, Mare
+  string 1 1 376 341 Riphaeus, Montes
+  string 1 1 348 338 Parry, Rimae
+  string 1 1 454 337 Grimaldi
+  string 1 1 444 335 Damoiseau
+  string 1 1 307 333 Sporer
+  string 1 1 461 331 Riccioli
+  string 1 1 301 328 Reumur
+  string 1 1 160 327 Van Vleck
+  string 1 1 275 325 Lade
+  string 1 1 240 323 Moltke
+draw f 2 1/1/1990 opt 5 orientation: 101 bytes 34f852db47285aa3
+  hook 0
+  string 1 1 313 127 N
+  string 1 1 313 514 S
+  string 1 1 121 322 E
+  string 1 1 505 322 W
+draw f 2 1/1/1990 opt 5 want: 984 bytes 2462b185ddaa898e
+draw f 2 1/1/1990 opt 6 umbra: 0 bytes 14650fb0739d0383
+draw f 2 1/1/1990 opt 6 sub: 88 bytes 47668872acbe93e9
+draw f 2 1/1/1990 opt 6 libr: 34 bytes 35142759080b6418
+draw f 2 1/1/1990 opt 6 grid: 9231 bytes 5908ae675575f078
+draw f 2 1/1/1990 opt 6 labels: 4385 bytes 1651c51e401d287a
+draw f 2 1/1/1990 opt 6 orientation: 101 bytes 04c27c55e85a9704
+draw f 2 1/1/1990 opt 6 want: 984 bytes 2462b185ddaa898e
+draw f 2 1/1/1990 opt 7 umbra: 0 bytes 14650fb0739d0383
+draw f 2 1/1/1990 opt 7 sub: 88 bytes 3b569cf45ff954a9
+draw f 2 1/1/1990 opt 7 libr: 34 bytes a91099db51257577
+draw f 2 1/1/1990 opt 7 grid: 9231 bytes 459bb73a51247854
+draw f 2 1/1/1990 opt 7 labels: 4385 bytes a75365e618552ccd
+draw f 2 1/1/1990 opt 7 orientation: 101 bytes 5a129ce1fe472b50
+draw f 2 1/1/1990 opt 7 want: 984 bytes 2462b185ddaa898e
+draw f 2 1/1/1990 opt 8 umbra: 0 bytes 14650fb0739d0383
+draw f 2 1/1/1990 opt 8 sub: 88 bytes 11bc1aed4588cf23
+draw f 2 1/1/1990 opt 8 libr: 34 bytes f14f1c68a8e9fddb
+draw f 2 1/1/1990 opt 8 grid: 9231 bytes ae2c4168bd9d0088
+draw f 2 1/1/1990 opt 8 labels: 375 bytes bff87d407204431d
+draw f 2 1/1/1990 opt 8 orientation: 101 bytes c32daa6523d43612
+draw f 2 1/1/1990 opt 8 want: 984 bytes d4e62cab7e8324eb
+draw f 2 1/1/1990 opt 9 umbra: 0 bytes 14650fb0739d0383
+draw f 2 1/1/1990 opt 9 sub: 88 bytes fa73a3eac70c0ee7
+draw f 2 1/1/1990 opt 9 libr: 34 bytes 014e38316aa6fe4c
+draw f 2 1/1/1990 opt 9 grid: 9231 bytes e003cc09745ea1e8
+draw f 2 1/1/1990 opt 9 labels: 375 bytes a0b82b134d6be329
+draw f 2 1/1/1990 opt 9 orientation: 101 bytes 5b72916915837803
+draw f 2 1/1/1990 opt 9 want: 984 bytes d4e62cab7e8324eb
+draw f 2 1/1/1990 opt 10 umbra: 0 bytes 14650fb0739d0383
+draw f 2 1/1/1990 opt 10 sub: 88 bytes 47668872acbe93e9
+  line 1 1 314 305 322 313
+  line 1 1 314 313 322 305
+  fillarc 1 1 203 313 4 4 0 23040
+draw f 2 1/1/1990 opt 10 libr: 34 bytes 35142759080b6418
+  fillarc 1 1 163 281 6 6 0 23040
+draw f 2 1/1/1990 opt 10 grid: 9231 bytes 5908ae675575f078
+draw f 2 1/1/1990 opt 10 labels: 375 bytes 58d308bc49785762
+  hook 0
+  arc 1 1 337 379 5 5 0 23040
+  string 1 1 339 376 Apollo 15
+  arc 1 1 402 364 5 5 0 23040
+  string 1 1 404 361 Apollo 17
+  arc 1 1 390 312 5 5 0 23040
+  string 1 1 392 309 Apollo 11
+  arc 1 1 370 286 5 5 0 23040
+  string 1 1 372 283 Apollo 16
+  arc 1 1 282 300 5 5 0 23040
+  string 1 1 284 297 Apollo 14
+  arc 1 1 267 302 5 5 0 23040
+  string 1 1 269 299 Apollo 12
+draw f 2 1/1/1990 opt 10 orientation: 101 bytes 9cbb86d4d4897ee9
+  hook 0
+  string 1 1 313 128 S
+  string 1 1 313 514 N
+  string 1 1 122 322 W
+  string 1 1 505 322 E
+draw f 2 1/1/1990 opt 10 want: 984 bytes d4e62cab7e8324eb
+draw f 2 1/1/1990 opt 11 umbra: 0 bytes 14650fb0739d0383
+draw f 2 1/1/1990 opt 11 sub: 88 bytes 3b569cf45ff954a9
+draw f 2 1/1/1990 opt 11 libr: 34 bytes a91099db51257577
+draw f 2 1/1/1990 opt 11 grid: 9231 bytes 459bb73a51247854
+draw f 2 1/1/1990 opt 11 labels: 375 bytes e2b37f0ab3144f9e
+draw f 2 1/1/1990 opt 11 orientation: 101 bytes 72d78c479ef9ab79
+draw f 2 1/1/1990 opt 11 want: 984 bytes d4e62cab7e8324eb
+draw f 2 1/1/1990 opt 12 umbra: 0 bytes 14650fb0739d0383
+draw f 2 1/1/1990 opt 12 sub: 88 bytes 11bc1aed4588cf23
+draw f 2 1/1/1990 opt 12 libr: 34 bytes f14f1c68a8e9fddb
+draw f 2 1/1/1990 opt 12 grid: 9231 bytes ae2c4168bd9d0088
+draw f 2 1/1/1990 opt 12 labels: 4751 bytes 78815d3e9e084a0a
+draw f 2 1/1/1990 opt 12 orientation: 101 bytes 6d07a7ec955617e6
+draw f 2 1/1/1990 opt 12 want: 984 bytes 1700a6fda50324b6
+draw f 2 1/1/1990 opt 13 umbra: 0 bytes 14650fb0739d0383
+draw f 2 1/1/1990 opt 13 sub: 88 bytes fa73a3eac70c0ee7
+draw f 2 1/1/1990 opt 13 libr: 34 bytes 014e38316aa6fe4c
+draw f 2 1/1/1990 opt 13 grid: 9231 bytes e003cc09745ea1e8
+draw f 2 1/1/1990 opt 13 labels: 4751 bytes 6fca9e4da00fd113
+draw f 2 1/1/1990 opt 13 orientation: 101 bytes bc1fe044cc05779e
+draw f 2 1/1/1990 opt 13 want: 984 bytes 1700a6fda50324b6
+draw f 2 1/1/1990 opt 14 umbra: 0 bytes 14650fb0739d0383
+draw f 2 1/1/1990 opt 14 sub: 88 bytes 47668872acbe93e9
+draw f 2 1/1/1990 opt 14 libr: 34 bytes 35142759080b6418
+draw f 2 1/1/1990 opt 14 grid: 9231 bytes 5908ae675575f078
+draw f 2 1/1/1990 opt 14 labels: 4751 bytes cfa932882f89a302
+draw f 2 1/1/1990 opt 14 orientation: 101 bytes 994814a27cc2f824
+draw f 2 1/1/1990 opt 14 want: 984 bytes 1700a6fda50324b6
+draw f 2 1/1/1990 opt 15 umbra: 0 bytes 14650fb0739d0383
+draw f 2 1/1/1990 opt 15 sub: 88 bytes 3b569cf45ff954a9
+  line 1 1 312 305 320 313
+  line 1 1 312 313 320 305
+  fillarc 1 1 427 313 4 4 0 23040
+draw f 2 1/1/1990 opt 15 libr: 34 bytes a91099db51257577
+  fillarc 1 1 465 281 6 6 0 23040
+draw f 2 1/1/1990 opt 15 grid: 9231 bytes 459bb73a51247854
+draw f 2 1/1/1990 opt 15 labels: 4751 bytes 1216b57910b7281b
+  hook 0
+  arc 1 1 342 420 5 5 0 23040
+  string 1 1 344 417 Chang'e 3
+  arc 1 1 177 320 5 5 0 23040
+  string 1 1 179 317 Luna 18
+  arc 1 1 410 304 5 5 0 23040
+  string 1 1 412 301 Surveyor 1
+  string 1 1 311 471 Peary
+  string 1 1 294 468 De Sitter
+  string 1 1 355 465 Pascal
+  string 1 1 339 463 Philolaus
+  string 1 1 315 458 Epigenes
+  string 1 1 246 455 Hayn
+  string 1 1 361 451 J. Herschel
+  string 1 1 246 447 De La Rue
+  string 1 1 390 444 Oenopides
+  string 1 1 353 439 La Condamine
+  string 1 1 411 435 Repsold
+  string 1 1 355 432 Maupertuis
+  string 1 1 368 427 Jura, Montes
+  string 1 1 414 426 Dechen
+  string 1 1 254 423 Burg
+  string 1 1 390 421 Louville
+  string 1 1 217 419 Shuckburgh
+  string 1 1 389 417 Mairan
+  string 1 1 242 414 Grove
+  string 1 1 283 411 Calippus
+  string 1 1 277 407 Calippus, Rima
+  string 1 1 423 403 Naumann
+  string 1 1 228 399 Hall
+  string 1 1 446 397 Aston
+  string 1 1 242 395 Posidonius, Rimae
+  string 1 1 197 393 Burckhardt
+  string 1 1 397 390 Angstrom
+  string 1 1 423 389 Whiston, Dorsa
+  string 1 1 406 388 Van Biesbroeck
+  string 1 1 453 386 Voskresenskiy
+  string 1 1 430 385 Golgi
+  string 1 1 419 385 Herodotus, Mons
+  string 1 1 423 383 Raman
+  string 1 1 258 383 Azara, Dorsum
+  string 1 1 448 382 Russell
+  arc 1 1 293 379 5 5 0 23040
+  string 1 1 295 376 Apollo 15
+  string 1 1 294 380 Hadley Delta, Mons
+  string 1 1 287 378 Joy
+  string 1 1 323 376 MacMillan
+  string 1 1 273 375 Hornsby
+  string 1 1 417 374 Herodotus
+  string 1 1 240 372 Borel
+  string 1 1 229 370 Littrow
+  string 1 1 444 368 Seleucus
+  string 1 1 315 366 Huxley
+  arc 1 1 228 364 5 5 0 23040
+  string 1 1 230 361 Apollo 17
+  string 1 1 168 366 Cannon
+  string 1 1 460 363 Balboa
+  string 1 1 434 362 Procellarum, Oceanus
+  string 1 1 359 360 Draper
+  string 1 1 462 358 Dalton
+  string 1 1 454 357 Krafft
+  string 1 1 197 356 Proclus
+  string 1 1 267 353 Hiemalis, Lacus
+  string 1 1 231 351 Jansen, Rima
+  string 1 1 167 350 Hansen
+  string 1 1 293 348 Vaporum, Mare
+  string 1 1 416 346 Marius A
+  string 1 1 256 344 Honoris, Sinus
+  string 1 1 339 341 Stadius
+  string 1 1 356 339 Copernicus
+  string 1 1 262 337 Julius Caesar
+  string 1 1 400 334 Kepler
+  string 1 1 282 332 Hyginus, Rima
+  string 1 1 309 330 Bode
+  string 1 1 269 329 Silberschlag
+  string 1 1 398 325 Encke
+  string 1 1 293 324 Triesnecker
+  string 1 1 212 322 Menzel
+  string 1 1 160 320 Schubert
+  string 1 1 263 319 D'Arrest
+  string 1 1 189 317 Anville
+  string 1 1 241 316 Collins
+  string 1 1 198 315 Secchi, Rimae
+  arc 1 1 240 312 5 5 0 23040
+  string 1 1 242 309 Apollo 11
+  string 1 1 289 312 Rhaeticus
+  string 1 1 322 163 Newton
+  string 1 1 316 167 Moretus
+  string 1 1 353 170 Kircher
+  string 1 1 334 174 Blancanus
+  string 1 1 344 178 Scheiner
+  string 1 1 360 181 Weigel
+  string 1 1 271 186 Asclepi
+  string 1 1 368 191 Schiller
+  string 1 1 216 194 Lyot
+  string 1 1 381 196 Noggerath
+  string 1 1 253 200 Dove
+  string 1 1 245 201 Lockyer
+  string 1 1 223 202 Mallet
+  string 1 1 206 205 Oken
+  string 1 1 289 208 Faraday
+  string 1 1 294 210 Stofler
+  string 1 1 342 214 Heinsius
+  string 1 1 232 215 Brenner
+  string 1 1 414 217 Lacroix
+  string 1 1 323 221 Ball
+  string 1 1 239 225 Stiborius
+  string 1 1 352 227 Cichus
+  string 1 1 204 229 Stevinus
+  string 1 1 349 230 Weiss
+  string 1 1 393 233 Lee
+  string 1 1 351 235 Hesiodus, Rima
+  string 1 1 260 236 Wilkins
+  string 1 1 396 238 Doppelmayer
+  string 1 1 392 240 Puiseux
+  string 1 1 186 243 Palitzsch, Vallis
+  string 1 1 329 244 Lippershey
+  string 1 1 188 246 Petavius
+  string 1 1 251 248 Altai, Rupes
+  string 1 1 283 250 Playfair
+  string 1 1 256 253 Fermat
+  string 1 1 335 254 Nicollet
+  string 1 1 345 256 Nubium, Mare
+  string 1 1 175 258 Balmer
+  string 1 1 199 261 Monge
+  string 1 1 246 264 Catharina
+  string 1 1 196 266 Cook
+  string 1 1 288 268 Argelander
+  string 1 1 432 269 Fontana
+  string 1 1 200 272 Colombo
+  string 1 1 294 273 Parrot
+  string 1 1 311 275 Alphonsus
+  string 1 1 164 278 Ansgarius
+  string 1 1 221 280 Daguerre
+  string 1 1 333 281 Kundt
+  string 1 1 212 283 Gaudibert
+  string 1 1 265 284 Dollond
+  string 1 1 247 285 Penck, Mons
+  string 1 1 322 287 Palisa
+  arc 1 1 260 286 5 5 0 23040
+  string 1 1 262 283 Apollo 16
+  string 1 1 171 290 Somerville
+  string 1 1 187 291 Fecunditatis, Mare
+  string 1 1 376 293 Riphaeus, Montes
+  string 1 1 348 296 Parry, Rimae
+  string 1 1 454 297 Grimaldi
+  string 1 1 444 299 Damoiseau
+  string 1 1 307 301 Sporer
+  arc 1 1 348 300 5 5 0 23040
+  string 1 1 350 297 Apollo 14
+  string 1 1 461 303 Riccioli
+  arc 1 1 363 302 5 5 0 23040
+  string 1 1 365 299 Apollo 12
+  string 1 1 301 306 Reumur
+  string 1 1 160 307 Van Vleck
+  string 1 1 275 309 Lade
+  string 1 1 240 311 Moltke
+draw f 2 1/1/1990 opt 15 orientation: 101 bytes 2f9f1beae3c8fced
+  hook 0
+  string 1 1 314 127 S
+  string 1 1 314 514 N
+  string 1 1 123 322 E
+  string 1 1 505 322 W
+draw f 2 1/1/1990 opt 15 want: 984 bytes 1700a6fda50324b6

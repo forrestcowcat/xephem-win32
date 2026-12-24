@@ -1,0 +1,6 @@
+/* the icon of both Windows programs: 72, Forrest Cowcat's COWCAT; to 48 pixels only the ears and the arches,
+ * the word can not be read that small.  73: twice, since Qt's windows (the Motif program with QRhi or QPainter)
+ * look for the name IDI_ICON1; everything else, and the file's own icon, is number 1
+ */
+1 ICON "xephem.ico"
+IDI_ICON1 ICON "xephem.ico"
