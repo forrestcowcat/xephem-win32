@@ -1,14 +1,14 @@
 # deploy_win.ps1 -- requested by Forrest Cowcat: make a folder (and a zip of it) that runs on another
 # Windows computer, from a finished build.  No .pdb goes in.
 #
-#   deploy\deploy_win.cmd                     build_win32 and build_motif, whichever are there
+#   deploy\deploy_win.cmd                     build_win32, build_motif and build_motif_rhi, whichever are there
 #   deploy\deploy_win.cmd -Build build        another build folder
 #   deploy\deploy_win.cmd -Qt C:\Qt\6.12.0\msvc2022_64    when the build does not say where its Qt is
 #   deploy\deploy_win.cmd -NoZip              the folder only
 #
 # Output: dist\xephem-<version>-win32-x64 and dist\xephem-<version>-motif-x64, each with xephem.exe, its
 # data (xephem\), the Visual C++ runtime DLLs, licenses\ and README.txt; the Motif one also has Qt
-# (windeployqt), locale\ and XKeysymDB.  Whether a program needs Qt is read from the program itself.
+# (windeployqt), locale\ and XKeysymDB.  A Motif one built without Qt is -motif-noqt-x64.  Whether a program needs Qt is read from the program itself.
 # After CowKit's deploy_msvc.ps1 (cowkit_originals/deploy).
 param(
    [string[]] $Build = @(),
@@ -69,7 +69,7 @@ function Deploy([string]$buildDir) {
    if ($text.Contains('VCRUNTIME140D.dll')) { Fail "$exe is a Debug build: build with -DCMAKE_BUILD_TYPE=Release" }
    $isQt = $text.Contains('Qt6Gui.dll')
    $isMotif = Test-Path (Join-Path $buildDir 'XKeysymDB')
-   $kind = $(if ($isMotif) { 'motif' } else { 'win32' })
+   $kind = $(if (-not $isMotif) { 'win32' } elseif ($isQt) { 'motif' } else { 'motif-noqt' })
    $dir = Join-Path $Out "xephem-$Version-$kind-x64"
    Write-Host "== $exe -> $dir"
 
@@ -141,7 +141,7 @@ function Deploy([string]$buildDir) {
 }
 
 if (-not $Build) {
-   $Build = @('build_win32', 'build_motif' | ForEach-Object { Join-Path $Root $_ } | Where-Object { Test-Path $_ })
+   $Build = @('build_win32', 'build_motif', 'build_motif_rhi' | ForEach-Object { Join-Path $Root $_ } | Where-Object { Test-Path $_ })
    if (-not $Build) { Fail 'no build_win32 or build_motif here: build first, or give the build folder with -Build' }
 }
 foreach ($b in $Build) { Deploy $b }

@@ -94,7 +94,7 @@ Windows 见下面的"在 Windows 上编"（10 起，走猫包）。
 - 改的地方都标了 `[patched] 10`：data/net.cpp（Winsock：WSAStartup、recv / send / closesocket、非阻塞 connect 的超时）、GUI/xephem/winopen.cpp（新）、xephem.cpp（没有 SIGPIPE / SIGCHLD；HOME 没设时用 USERPROFILE）、saveres.cpp（Windows 的 rename 不覆盖，存第二次时 .bak 已在）、splash.cpp（不开 splash）、各处关套接字改 net_close。猫包 0.37.23.05 的 prelude 补了 fnmatch、strptime、pipe、O_NONBLOCK，sscanf 不换成 sscanf_s（COWKIT_POSIX_PLAIN_SCANF），见它的 CHANGES。
 
 ### 打包给别人用
-编好 `build_win32`、`build_motif` 以后运行 `deploy\deploy_win.cmd`（别的文件夹用 `-Build <文件夹>`），`dist` 里就有 `xephem-<版本>-win32-x64` 和 `xephem-<版本>-motif-x64`，各带一个 zip：程序、数据、VC++ 运行库、许可证，Motif 版还有 Qt。不带 pdb。
+编好 `build_win32`、`build_motif`、`build_motif_rhi` 以后运行 `deploy\deploy_win.cmd`（别的文件夹用 `-Build <文件夹>`），`dist` 里就有 `xephem-<版本>-win32-x64`、`xephem-<版本>-motif-x64` 和 `xephem-<版本>-motif-noqt-x64`（Motif 配 `XEPHEM_DRAW=WIN32RHI`），各带一个 zip：程序、数据、VC++ 运行库、许可证，`-motif-x64` 还有 Qt。不带 pdb。
 
 ## 界面和画法分开选（50 起）
 Forrest 2026-12-22 定的：用哪种界面、画面怎么送到屏幕，在 CMake 里各选各的。XEPHEM_GUI 选界面（MOTIF、WIN32、OFF），XEPHEM_DRAW 选画法：

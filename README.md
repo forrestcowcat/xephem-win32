@@ -65,6 +65,7 @@ Porting old programs leaves behind code that other ports can use. It is collecte
 | Linux, system Motif + real X server | GCC 13 | ctest 29/29, 0 warnings in our own code; GUI test script 45 pass |
 | Linux, CowKit (Qt 6, X via xcb or offscreen) | GCC 13 | ctest 43/43; main window pixel-identical to system Motif on a real X server |
 | Windows 10, Motif on CowKit, QRhi Direct3D 11 | MSVC (VS 2026), Qt 6.12 | runs; ctest 33/33 |
+| Windows 10, Motif on CowKit, Win32RHI Direct3D 11, no Qt | MSVC (VS 2026) | runs; ctest 53/53 |
 | Windows 10, native Win32, Win32RHI Direct3D 11 | MSVC (VS 2026) | runs; ctest 19/19, 0 warnings |
 
 Not working in the Motif program on Windows, because it needs FIFOs: the FIFO remote control (the native Win32 program has it, through named pipes). (DSS image download no longer forks since 16, and since 62 https on Windows goes through WinHTTP; the INDI panel no longer wraps its socket in a `FILE` since 17.) The opening splash window is also off on Windows. These get replaced as the windows are split.
@@ -121,7 +122,7 @@ cmake --build build
 
 Since 50 the native main window works: the time, date, site and night boxes, the calendar, stepping, looping and Update. A ctest (`win32_mainwin_vs_motif`) clicks the same things in the real Motif program and compares every label.
 
-**Windows, folders to give away**: with the builds in `build_win32` and `build_motif` (or `-Build <folder>`), `deploy\deploy_win.cmd` makes `dist\xephem-<version>-win32-x64` and `-motif-x64` and a zip of each: the program, its data, the Visual C++ runtime, the licences and, for the Motif version, Qt. No `.pdb`.
+**Windows, folders to give away**: with the builds in `build_win32`, `build_motif` and `build_motif_rhi` (or `-Build <folder>`), `deploy\deploy_win.cmd` makes `dist\xephem-<version>-win32-x64`, `-motif-x64` and `-motif-noqt-x64` (Motif with `XEPHEM_DRAW=WIN32RHI`) and a zip of each: the program, its data, the Visual C++ runtime, the licences and, for `-motif-x64`, Qt. No `.pdb`.
 
 **Interface and drawing are separate choices** (since 50): `XEPHEM_GUI` picks the first, `XEPHEM_DRAW` the second.
 
