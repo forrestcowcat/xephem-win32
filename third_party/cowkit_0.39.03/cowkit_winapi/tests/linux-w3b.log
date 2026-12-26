@@ -1,0 +1,472 @@
+=== out ===
+== emptywin ==
+== msgtrace ==
+This plugin does not support grabbing the mouse
+This plugin does not support grabbing the mouse
+0 W3 WM_NCCREATE 0 0
+0 W3 WM_NCDESTROY 0 0
+0 W4 WM_NCCREATE 0 0
+0 W4 WM_NCCALCSIZE 0 0
+0 W4 WM_CREATE 0 0
+0 W4 WM_DESTROY 0 0
+0 W4 WM_NCDESTROY 0 0
+0 W5 WM_NCCREATE 0 0
+0 W5 WM_NCCALCSIZE 0 0
+0 W5 WM_CREATE 0 0
+0 W5 WM_APP + 2 0 0
+1 W5 WM_DESTROY 0 0
+1 W5 WM_NCDESTROY 0 0
+0 W1 WM_NCCREATE 0 0
+0 W1 WM_NCCALCSIZE 0 0
+0 W1 WM_CREATE 0 0
+0 W2 WM_NCCREATE 0 0
+0 W2 WM_NCCALCSIZE 0 0
+0 W2 WM_CREATE 0 0
+0 W1 WM_SHOWWINDOW 1 0
+0 W2 WM_SHOWWINDOW 1 0
+0 W1 WM_PAINT 0 0
+1 W1 WM_ERASEBKGND 0 0
+0 W2 WM_PAINT 0 0
+1 W2 WM_ERASEBKGND 0 0
+0 W2 WM_WINDOWPOSCHANGING 0 20
+0 W2 WM_WINDOWPOSCHANGED 0 20
+1 W2 WM_MOVE 0 393221
+1 W2 WM_SIZE 0 3276860
+0 W2 WM_PAINT 0 0
+1 W2 WM_ERASEBKGND 0 0
+0 W2 WM_SETFOCUS 0 0
+0 W2 WM_CAPTURECHANGED 0 0
+0 W1 WM_APP 0 0
+1 W1 WM_APP + 1 1 2
+0 W1 WM_APP + 1 7 9
+0 W2 WM_PAINT 0 0
+0 W1 WM_DESTROY 0 0
+0 W2 WM_KILLFOCUS 0 0
+0 W2 WM_DESTROY 0 0
+0 W2 WM_NCDESTROY 0 0
+0 W1 WM_NCDESTROY 0 0
+PASS msgtrace
+== gditest ==
+PASS gditest
+== qt_smoke ==
+This plugin does not support grabbing the mouse
+This plugin does not support grabbing the mouse
+This plugin does not support grabbing the mouse
+This plugin does not support grabbing the mouse
+This plugin does not support grabbing the mouse
+This plugin does not support grabbing the mouse
+PASS capture transfer, queued coordinates, disable and callback destruction
+PASS qt_smoke
+== hellowin ==
+=== san ===
+== emptywin ==
+== msgtrace ==
+This plugin does not support grabbing the mouse
+This plugin does not support grabbing the mouse
+0 W3 WM_NCCREATE 0 0
+0 W3 WM_NCDESTROY 0 0
+0 W4 WM_NCCREATE 0 0
+0 W4 WM_NCCALCSIZE 0 0
+0 W4 WM_CREATE 0 0
+0 W4 WM_DESTROY 0 0
+0 W4 WM_NCDESTROY 0 0
+0 W5 WM_NCCREATE 0 0
+0 W5 WM_NCCALCSIZE 0 0
+0 W5 WM_CREATE 0 0
+0 W5 WM_APP + 2 0 0
+1 W5 WM_DESTROY 0 0
+1 W5 WM_NCDESTROY 0 0
+0 W1 WM_NCCREATE 0 0
+0 W1 WM_NCCALCSIZE 0 0
+0 W1 WM_CREATE 0 0
+0 W2 WM_NCCREATE 0 0
+0 W2 WM_NCCALCSIZE 0 0
+0 W2 WM_CREATE 0 0
+0 W1 WM_SHOWWINDOW 1 0
+0 W2 WM_SHOWWINDOW 1 0
+0 W1 WM_PAINT 0 0
+1 W1 WM_ERASEBKGND 0 0
+0 W2 WM_PAINT 0 0
+1 W2 WM_ERASEBKGND 0 0
+0 W2 WM_WINDOWPOSCHANGING 0 20
+0 W2 WM_WINDOWPOSCHANGED 0 20
+1 W2 WM_MOVE 0 393221
+1 W2 WM_SIZE 0 3276860
+0 W2 WM_PAINT 0 0
+1 W2 WM_ERASEBKGND 0 0
+0 W2 WM_SETFOCUS 0 0
+0 W2 WM_CAPTURECHANGED 0 0
+0 W1 WM_APP 0 0
+1 W1 WM_APP + 1 1 2
+0 W1 WM_APP + 1 7 9
+0 W2 WM_PAINT 0 0
+0 W1 WM_DESTROY 0 0
+0 W2 WM_KILLFOCUS 0 0
+0 W2 WM_DESTROY 0 0
+0 W2 WM_NCDESTROY 0 0
+0 W1 WM_NCDESTROY 0 0
+PASS msgtrace
+== gditest ==
+PASS gditest
+== qt_smoke ==
+This plugin does not support grabbing the mouse
+This plugin does not support grabbing the mouse
+This plugin does not support grabbing the mouse
+This plugin does not support grabbing the mouse
+This plugin does not support grabbing the mouse
+This plugin does not support grabbing the mouse
+PASS capture transfer, queued coordinates, disable and callback destruction
+PASS qt_smoke
+== hellowin ==
+=== desk ===
+== emptywin ==
+== msgtrace ==
+This plugin does not support propagateSizeHints()
+This plugin does not support raise()
+This plugin does not support raise()
+This plugin does not support grabbing the mouse
+This plugin does not support grabbing the mouse
+This plugin does not support raise()
+0 W3 WM_NCCREATE 0 0
+0 W3 WM_NCDESTROY 0 0
+0 W4 WM_NCCREATE 0 0
+0 W4 WM_NCCALCSIZE 0 0
+0 W4 WM_CREATE 0 0
+0 W4 WM_DESTROY 0 0
+0 W4 WM_NCDESTROY 0 0
+0 W5 WM_NCCREATE 0 0
+0 W5 WM_NCCALCSIZE 0 0
+0 W5 WM_CREATE 0 0
+0 W5 WM_APP + 2 0 0
+1 W5 WM_DESTROY 0 0
+1 W5 WM_NCDESTROY 0 0
+0 W1 WM_NCCREATE 0 0
+0 W1 WM_NCCALCSIZE 0 0
+0 W1 WM_CREATE 0 0
+0 W2 WM_NCCREATE 0 0
+0 W2 WM_NCCALCSIZE 0 0
+0 W2 WM_CREATE 0 0
+0 W1 WM_SHOWWINDOW 1 0
+0 W2 WM_SHOWWINDOW 1 0
+0 W1 WM_PAINT 0 0
+1 W1 WM_ERASEBKGND 0 0
+0 W2 WM_PAINT 0 0
+1 W2 WM_ERASEBKGND 0 0
+0 W2 WM_WINDOWPOSCHANGING 0 20
+0 W2 WM_WINDOWPOSCHANGED 0 20
+1 W2 WM_MOVE 0 393221
+1 W2 WM_SIZE 0 3276860
+0 W2 WM_PAINT 0 0
+1 W2 WM_ERASEBKGND 0 0
+0 W2 WM_SETFOCUS 0 0
+0 W2 WM_CAPTURECHANGED 0 0
+0 W1 WM_APP 0 0
+1 W1 WM_APP + 1 1 2
+0 W1 WM_APP + 1 7 9
+0 W2 WM_PAINT 0 0
+0 W1 WM_DESTROY 0 0
+0 W2 WM_KILLFOCUS 0 0
+0 W2 WM_DESTROY 0 0
+0 W2 WM_NCDESTROY 0 0
+0 W1 WM_NCDESTROY 0 0
+PASS msgtrace
+== gditest ==
+This plugin does not support propagateSizeHints()
+This plugin does not support raise()
+This plugin does not support raise()
+PASS gditest
+== qt_smoke ==
+This plugin does not support propagateSizeHints()
+This plugin does not support raise()
+This plugin does not support raise()
+This plugin does not support raise()
+This plugin does not support raise()
+This plugin does not support grabbing the mouse
+This plugin does not support grabbing the mouse
+This plugin does not support grabbing the mouse
+This plugin does not support grabbing the mouse
+This plugin does not support grabbing the mouse
+This plugin does not support grabbing the mouse
+(haptic click)
+This plugin does not support raise()
+This plugin does not support raise()
+This plugin does not support raise()
+PASS capture transfer, queued coordinates, disable and callback destruction
+PASS title drag + coordinates
+PASS direct touch tap + long press
+PASS touchpad two-finger wheel
+PASS qt_smoke
+== hellowin ==
+This plugin does not support propagateSizeHints()
+This plugin does not support raise()
+This plugin does not support raise()
+This plugin does not support raise()
+This plugin does not support raise()
+== touch 1 ==
+This plugin does not support propagateSizeHints()
+This plugin does not support raise()
+This plugin does not support raise()
+This plugin does not support raise()
+This plugin does not support raise()
+This plugin does not support grabbing the mouse
+This plugin does not support grabbing the mouse
+This plugin does not support grabbing the mouse
+This plugin does not support grabbing the mouse
+This plugin does not support grabbing the mouse
+This plugin does not support grabbing the mouse
+(haptic click)
+This plugin does not support raise()
+This plugin does not support raise()
+This plugin does not support raise()
+PASS capture transfer, queued coordinates, disable and callback destruction
+PASS title drag + coordinates
+PASS direct touch tap + long press
+PASS touchpad two-finger wheel
+PASS qt_smoke
+== touch 1.25 ==
+This plugin does not support propagateSizeHints()
+This plugin does not support raise()
+This plugin does not support raise()
+This plugin does not support raise()
+This plugin does not support raise()
+This plugin does not support grabbing the mouse
+This plugin does not support grabbing the mouse
+This plugin does not support grabbing the mouse
+This plugin does not support grabbing the mouse
+This plugin does not support grabbing the mouse
+This plugin does not support grabbing the mouse
+(haptic click)
+This plugin does not support raise()
+This plugin does not support raise()
+This plugin does not support raise()
+PASS capture transfer, queued coordinates, disable and callback destruction
+PASS title drag + coordinates
+PASS direct touch tap + long press
+PASS touchpad two-finger wheel
+PASS qt_smoke
+== touch 2 ==
+This plugin does not support propagateSizeHints()
+This plugin does not support raise()
+This plugin does not support raise()
+This plugin does not support raise()
+This plugin does not support raise()
+This plugin does not support grabbing the mouse
+This plugin does not support grabbing the mouse
+This plugin does not support grabbing the mouse
+This plugin does not support grabbing the mouse
+This plugin does not support grabbing the mouse
+This plugin does not support grabbing the mouse
+(haptic click)
+This plugin does not support raise()
+This plugin does not support raise()
+This plugin does not support raise()
+PASS capture transfer, queued coordinates, disable and callback destruction
+PASS title drag + coordinates
+PASS direct touch tap + long press
+PASS touchpad two-finger wheel
+PASS qt_smoke
+=== dasan ===
+== emptywin ==
+== msgtrace ==
+This plugin does not support propagateSizeHints()
+This plugin does not support raise()
+This plugin does not support raise()
+This plugin does not support grabbing the mouse
+This plugin does not support grabbing the mouse
+This plugin does not support raise()
+0 W3 WM_NCCREATE 0 0
+0 W3 WM_NCDESTROY 0 0
+0 W4 WM_NCCREATE 0 0
+0 W4 WM_NCCALCSIZE 0 0
+0 W4 WM_CREATE 0 0
+0 W4 WM_DESTROY 0 0
+0 W4 WM_NCDESTROY 0 0
+0 W5 WM_NCCREATE 0 0
+0 W5 WM_NCCALCSIZE 0 0
+0 W5 WM_CREATE 0 0
+0 W5 WM_APP + 2 0 0
+1 W5 WM_DESTROY 0 0
+1 W5 WM_NCDESTROY 0 0
+0 W1 WM_NCCREATE 0 0
+0 W1 WM_NCCALCSIZE 0 0
+0 W1 WM_CREATE 0 0
+0 W2 WM_NCCREATE 0 0
+0 W2 WM_NCCALCSIZE 0 0
+0 W2 WM_CREATE 0 0
+0 W1 WM_SHOWWINDOW 1 0
+0 W2 WM_SHOWWINDOW 1 0
+0 W1 WM_PAINT 0 0
+1 W1 WM_ERASEBKGND 0 0
+0 W2 WM_PAINT 0 0
+1 W2 WM_ERASEBKGND 0 0
+0 W2 WM_WINDOWPOSCHANGING 0 20
+0 W2 WM_WINDOWPOSCHANGED 0 20
+1 W2 WM_MOVE 0 393221
+1 W2 WM_SIZE 0 3276860
+0 W2 WM_PAINT 0 0
+1 W2 WM_ERASEBKGND 0 0
+0 W2 WM_SETFOCUS 0 0
+0 W2 WM_CAPTURECHANGED 0 0
+0 W1 WM_APP 0 0
+1 W1 WM_APP + 1 1 2
+0 W1 WM_APP + 1 7 9
+0 W2 WM_PAINT 0 0
+0 W1 WM_DESTROY 0 0
+0 W2 WM_KILLFOCUS 0 0
+0 W2 WM_DESTROY 0 0
+0 W2 WM_NCDESTROY 0 0
+0 W1 WM_NCDESTROY 0 0
+PASS msgtrace
+== gditest ==
+This plugin does not support propagateSizeHints()
+This plugin does not support raise()
+This plugin does not support raise()
+PASS gditest
+== qt_smoke ==
+This plugin does not support propagateSizeHints()
+This plugin does not support raise()
+This plugin does not support raise()
+This plugin does not support raise()
+This plugin does not support raise()
+This plugin does not support grabbing the mouse
+This plugin does not support grabbing the mouse
+This plugin does not support grabbing the mouse
+This plugin does not support grabbing the mouse
+This plugin does not support grabbing the mouse
+This plugin does not support grabbing the mouse
+(haptic click)
+This plugin does not support raise()
+This plugin does not support raise()
+This plugin does not support raise()
+PASS capture transfer, queued coordinates, disable and callback destruction
+PASS title drag + coordinates
+PASS direct touch tap + long press
+PASS touchpad two-finger wheel
+PASS qt_smoke
+== hellowin ==
+This plugin does not support propagateSizeHints()
+This plugin does not support raise()
+This plugin does not support raise()
+This plugin does not support raise()
+This plugin does not support raise()
+== touch 1 ==
+This plugin does not support propagateSizeHints()
+This plugin does not support raise()
+This plugin does not support raise()
+This plugin does not support raise()
+This plugin does not support raise()
+This plugin does not support grabbing the mouse
+This plugin does not support grabbing the mouse
+This plugin does not support grabbing the mouse
+This plugin does not support grabbing the mouse
+This plugin does not support grabbing the mouse
+This plugin does not support grabbing the mouse
+(haptic click)
+This plugin does not support raise()
+This plugin does not support raise()
+This plugin does not support raise()
+PASS capture transfer, queued coordinates, disable and callback destruction
+PASS title drag + coordinates
+PASS direct touch tap + long press
+PASS touchpad two-finger wheel
+PASS qt_smoke
+== touch 1.25 ==
+This plugin does not support propagateSizeHints()
+This plugin does not support raise()
+This plugin does not support raise()
+This plugin does not support raise()
+This plugin does not support raise()
+This plugin does not support grabbing the mouse
+This plugin does not support grabbing the mouse
+This plugin does not support grabbing the mouse
+This plugin does not support grabbing the mouse
+This plugin does not support grabbing the mouse
+This plugin does not support grabbing the mouse
+(haptic click)
+This plugin does not support raise()
+This plugin does not support raise()
+This plugin does not support raise()
+PASS capture transfer, queued coordinates, disable and callback destruction
+PASS title drag + coordinates
+PASS direct touch tap + long press
+PASS touchpad two-finger wheel
+PASS qt_smoke
+== touch 2 ==
+This plugin does not support propagateSizeHints()
+This plugin does not support raise()
+This plugin does not support raise()
+This plugin does not support raise()
+This plugin does not support raise()
+This plugin does not support grabbing the mouse
+This plugin does not support grabbing the mouse
+This plugin does not support grabbing the mouse
+This plugin does not support grabbing the mouse
+This plugin does not support grabbing the mouse
+This plugin does not support grabbing the mouse
+(haptic click)
+This plugin does not support raise()
+This plugin does not support raise()
+This plugin does not support raise()
+PASS capture transfer, queued coordinates, disable and callback destruction
+PASS title drag + coordinates
+PASS direct touch tap + long press
+PASS touchpad two-finger wheel
+PASS qt_smoke
+=== dsan ===
+== emptywin ==
+== msgtrace ==
+This plugin does not support propagateSizeHints()
+kit/cowkit_originals/android/androidDesktop_qt.cpp:465:36: runtime error: downcast of address 0x504000003b50 which does not point to an object of type 'QMdiSubWindow'
+0x504000003b50: note: object is of type 'QMainWindow'
+ 00 00 00 00  30 00 b9 74 fa 7f 00 00  80 0f 00 00 60 51 00 00  e8 01 b9 74 fa 7f 00 00  00 00 be be
+              ^~~~~~~~~~~~~~~~~~~~~~~
+              vptr for 'QMainWindow'
+exit 1
+== gditest ==
+This plugin does not support propagateSizeHints()
+kit/cowkit_originals/android/androidDesktop_qt.cpp:465:36: runtime error: downcast of address 0x504000003850 which does not point to an object of type 'QMdiSubWindow'
+0x504000003850: note: object is of type 'QMainWindow'
+ 00 00 00 00  30 00 79 79 8f 7f 00 00  80 0f 00 00 60 51 00 00  e8 01 79 79 8f 7f 00 00  00 00 be be
+              ^~~~~~~~~~~~~~~~~~~~~~~
+              vptr for 'QMainWindow'
+exit 1
+== qt_smoke ==
+This plugin does not support propagateSizeHints()
+kit/cowkit_originals/android/androidDesktop_qt.cpp:465:36: runtime error: downcast of address 0x504000003790 which does not point to an object of type 'QMdiSubWindow'
+0x504000003790: note: object is of type 'QMainWindow'
+ 00 00 00 00  30 00 b9 72 07 7f 00 00  80 0f 00 00 60 51 00 00  e8 01 b9 72 07 7f 00 00  00 00 be be
+              ^~~~~~~~~~~~~~~~~~~~~~~
+              vptr for 'QMainWindow'
+exit 1
+== hellowin ==
+This plugin does not support propagateSizeHints()
+kit/cowkit_originals/android/androidDesktop_qt.cpp:465:36: runtime error: downcast of address 0x5040000036d0 which does not point to an object of type 'QMdiSubWindow'
+0x5040000036d0: note: object is of type 'QMainWindow'
+ 00 00 00 00  30 00 59 15 f5 7f 00 00  80 0f 00 00 60 51 00 00  e8 01 59 15 f5 7f 00 00  00 00 be be
+              ^~~~~~~~~~~~~~~~~~~~~~~
+              vptr for 'QMainWindow'
+exit 1
+== touch 1 ==
+This plugin does not support propagateSizeHints()
+kit/cowkit_originals/android/androidDesktop_qt.cpp:465:36: runtime error: downcast of address 0x504000003750 which does not point to an object of type 'QMdiSubWindow'
+0x504000003750: note: object is of type 'QMainWindow'
+ 00 00 00 00  30 00 f9 9f d9 7f 00 00  80 0f 00 00 60 51 00 00  e8 01 f9 9f d9 7f 00 00  00 00 be be
+              ^~~~~~~~~~~~~~~~~~~~~~~
+              vptr for 'QMainWindow'
+exit 1
+== touch 1.25 ==
+This plugin does not support propagateSizeHints()
+kit/cowkit_originals/android/androidDesktop_qt.cpp:465:36: runtime error: downcast of address 0x504000003750 which does not point to an object of type 'QMdiSubWindow'
+0x504000003750: note: object is of type 'QMainWindow'
+ 00 00 00 00  30 00 79 1c ae 7f 00 00  80 0f 00 00 60 51 00 00  e8 01 79 1c ae 7f 00 00  00 00 be be
+              ^~~~~~~~~~~~~~~~~~~~~~~
+              vptr for 'QMainWindow'
+exit 1
+== touch 2 ==
+This plugin does not support propagateSizeHints()
+kit/cowkit_originals/android/androidDesktop_qt.cpp:465:36: runtime error: downcast of address 0x504000003750 which does not point to an object of type 'QMdiSubWindow'
+0x504000003750: note: object is of type 'QMainWindow'
+ 00 00 00 00  30 00 b9 09 32 7f 00 00  80 0f 00 00 60 51 00 00  e8 01 b9 09 32 7f 00 00  00 00 be be
+              ^~~~~~~~~~~~~~~~~~~~~~~
+              vptr for 'QMainWindow'
+exit 1

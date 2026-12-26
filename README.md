@@ -18,6 +18,12 @@ This tree is XEphem 4.3.0 translated to **C++17**, with three goals:
 
 The same CowKit layer also runs the author's Motif port of **Consed** (a DNA sequence finishing tool). So there are now two unrelated 1990s Motif programs, a sequence viewer and a planetarium, drawing through Direct3D 11 on the same self-written libX11.
 
+**The loop is closed.** XEphem started as a Motif / X11 program. This tree made it a native Win32 program as well. That Win32 program, recompiled against CowKit's `cowkit_winapi`, now runs on Linux again. Motif goes to Windows, Win32 leaves Windows: a two-way moving company for old GUI programs.
+
+![XEphem's native Win32 interface running on Linux: Sky View](docs/linux_yours_skyview.png)
+
+*The native Win32 interface as an ordinary Linux program (Ubuntu 24.04 in WSLg). No Wine and no `kernel32.dll`: the Win32 functions are compiled into the program.*
+
 ## How it works
 
 ```
@@ -40,9 +46,9 @@ Porting old programs leaves behind code that other ports can use. It is collecte
 
 **How CowKit came about.** The author was porting Consed, a bioinformatics program for finishing DNA sequences that also uses Motif, and meant to stop once it ran on Qt 6. Then came another idea: build Motif itself with Microsoft's compiler (MSVC), with no X server at all. The pieces that were missing for that were written one after another, and they grew into CowKit. Consed has an academic license, so that work cannot be shown in public. XEphem is open source and uses Motif too, so it was chosen to show what CowKit can do.
 
-The author also moved the Vital synthesizer to Qt 6. Vital is built on JUCE, and what JUCE has and Qt lacks was written in C++17 with Claude; that is `cowkit_juce`. After that there was no stopping. The next goal is to take native Win32 programs straight to Linux and Android, without Wine. That is `cowkit_winapi`, and the missing Win32 functions are being added now.
+The author also moved the Vital synthesizer to Qt 6. Vital is built on JUCE, and what JUCE has and Qt lacks was written in C++17 with Claude; that is `cowkit_juce`. After that there was no stopping. The next step was the other way round: take native Win32 programs straight to Linux, without Wine. That is `cowkit_winapi`, and it works: XEphem's native Win32 version now runs on Linux from the same source, without Qt, Wine or Motif. Android comes later.
 
-**CowKit** (猫包, "cat bag", MIT) holds what other toolkits and systems have and yours does not. Version 0.38.00 is in this repository, in [`third_party/cowkit_0.38.00`](third_party/cowkit_0.38.00/README.md), and its own repository is [forrestcowcat/cowkit](https://github.com/forrestcowcat/cowkit).
+**CowKit** (猫包, "cat bag", MIT) holds what other toolkits and systems have and yours does not. Version 0.39.03 is in this repository, in [`third_party/cowkit_0.39.03`](third_party/cowkit_0.39.03/README.md), and its own repository is [forrestcowcat/cowkit](https://github.com/forrestcowcat/cowkit).
 
 | Part | What it can do | In XEphem |
 |---|---|---|
@@ -50,7 +56,7 @@ The author also moved the Vital synthesizer to Qt 6. Vital is built on JUCE, and
 | `cowkit_motif` | Motif's drawing area, scales, scrolled windows and FIFOs, X resource files and themes, for native Win32 programs; another half is for Qt programs | The native Win32 version |
 | `win32rhi` | Puts a picture on a window with Direct3D 11 / 12 / 9, OpenGL, Vulkan or OpenGL ES, without Qt | Both on Windows |
 | `cowkit_posix` | The Unix headers and functions Windows lacks: files, processes, signals, threads | Both on Windows |
-| `cowkit_winapi` (YOURS) | Recompiles Win32 programs, source unchanged, for Linux and Android. **Not finished**: windows, messages and drawing work, and its demo `hellowin` opens two windows on Linux that take the mouse and keyboard. Controls, menus and dialogs do not exist yet | Not yet. It is to bring the native Win32 version to Linux without Wine, and to Android |
+| `cowkit_winapi` (YOURS: Your Old USER32, Recompiled from Source) | The Win32 API as a library for Linux: a Win32 program is recompiled and becomes an ordinary Linux program. It has windows, messages, GDI, controls, menus, dialogs and resources; file dialogs and links are the system's own. Two programs run on it: XEphem and the original Nestopia 1.40. Not there yet: printing, input methods for Chinese and Japanese, Android | The native Win32 version on Linux |
 | `cowkit_juce` | JUCE's widgets, layout, MIDI and audio classes for Qt 6 | No |
 | `cowkit_originals` | Themes, performance display, HDR, packaging scripts, and a desktop with touch input for Qt programs on Android | No |
 | `cowkit_win32` | The functions Windows XP lacks, so that newly built programs can start there | No |
@@ -71,6 +77,7 @@ The author also moved the Vital synthesizer to Qt 6. Vital is built on JUCE, and
 | Windows 10, Motif on CowKit, QRhi Direct3D 11 | MSVC (VS 2026), Qt 6.12 | runs; ctest 33/33 |
 | Windows 10, Motif on CowKit, Win32RHI Direct3D 11, no Qt | MSVC (VS 2026) | runs; ctest 53/53 |
 | Windows 10, native Win32, Win32RHI Direct3D 11 | MSVC (VS 2026) | runs; ctest 19/19, 0 warnings |
+| Linux, native Win32 through `cowkit_winapi`, no Qt, no Wine, no Motif | GCC 13 | runs (tried on Ubuntu 24.04 in WSLg): main window, Sky View, Moon View, menus, help, file dialog. Drawn by the CPU (GDI): Sky View drags at about 29 FPS in WSLg, with stutters. The sources of `GUI/win32` are the same as on Windows; [YOURS_ON_LINUX.md](YOURS_ON_LINUX.md) (Chinese) lists the few other files that changed |
 
 Not working in the Motif program on Windows, because it needs FIFOs: the FIFO remote control (the native Win32 program has it, through named pipes). (DSS image download no longer forks since 16, and since 62 https on Windows goes through WinHTTP; the INDI panel no longer wraps its socket in a `FILE` since 17.) The opening splash window is also off on Windows. These get replaced as the windows are split.
 
@@ -103,6 +110,17 @@ sudo apt install build-essential cmake ninja-build qt6-base-dev libssl-dev
 cmake -S . -B build_ck -G Ninja -DXEPHEM_COWKIT=ON
 cmake --build build_ck && (cd build_ck && ctest --output-on-failure)
 ```
+
+**Linux, the native Win32 interface** (`cowkit_winapi`; no Qt, no Wine, no Motif)
+```sh
+sudo apt install build-essential cmake pkg-config libssl-dev libxcb1-dev libfreetype-dev libfontconfig-dev zenity xdg-utils binutils-mingw-w64-x86-64
+cmake -S . -B build-yours -DXEPHEM_GUI=WIN32 -DYOURS_PLATFORM=xcb -DCMAKE_BUILD_TYPE=Release
+cmake --build build-yours --target xephem -j4
+./build-yours/xephem
+# a .tar.gz and a .deb for other computers, in dist/ (needs dpkg-dev)
+bash third_party/cowkit_0.39.03/cowkit_winapi/deploy/deploy_yours.sh
+```
+The MinGW package is only for `windres`, which reads the `.rc` file; the program is an ordinary Linux one.
 
 **Windows, MSVC** (x64 Native Tools Command Prompt, Qt 6 for MSVC)
 ```bat

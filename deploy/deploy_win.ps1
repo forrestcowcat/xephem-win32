@@ -105,10 +105,10 @@ function Deploy([string]$buildDir) {
    $files = [ordered]@{
       'LICENSE' = 'XEphem.txt'
       'libjpegd/README' = 'libjpeg.txt'; 'deploy/licenses/libpng.txt' = 'libpng.txt'; 'libz/README' = 'zlib.txt'; 'liblilxml/LICENSE' = 'lilxml.txt'
-      'third_party/cowkit_0.38.00/LICENSE' = 'CowKit.txt'
-      'third_party/cowkit_0.38.00/cowkit_x11/x11ColorNames_LICENSE.txt' = 'CowKit_color_names.txt'
-      'third_party/cowkit_0.38.00/cowkit_x11/fonts/NOTICE.txt' = 'CowKit_fonts.txt'
-      'third_party/cowkit_0.38.00/cowkit_x11/core/mi/NOTICE.txt' = 'CowKit_mi.txt'
+      'third_party/cowkit_0.39.03/LICENSE' = 'CowKit.txt'
+      'third_party/cowkit_0.39.03/cowkit_x11/x11ColorNames_LICENSE.txt' = 'CowKit_color_names.txt'
+      'third_party/cowkit_0.39.03/cowkit_x11/fonts/NOTICE.txt' = 'CowKit_fonts.txt'
+      'third_party/cowkit_0.39.03/cowkit_x11/core/mi/NOTICE.txt' = 'CowKit_mi.txt'
    }
    if ($isMotif) {
       $files['third_party/motif/COPYING'] = 'Motif_LGPL-2.1.txt'

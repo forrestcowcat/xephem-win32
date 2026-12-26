@@ -5,15 +5,21 @@
 原版 C 代码翻成 C++17，界面仍是原版 Motif，外观和数值与原版一致。requested by Forrest Cowcat。
 原作者 Elwood Charles Downey，MIT 许可（LICENSE）；原版说明在 README.original.md。
 
+**闭环了。** XEphem 本来是 Motif / X11 程序，这个仓库又给它做了一套原生 Win32 界面；现在这套 Win32 界面用猫包的 `cowkit_winapi` 重新编译，又跑回了 Linux。Motif 进 Windows，Win32 出 Windows：一家给老 GUI 程序双向搬家的公司。
+
+![XEphem 的原生 Win32 界面在 Linux 上：Sky View](docs/linux_yours_skyview.png)
+
+*原生 Win32 界面，编成普通的 Linux 程序（WSLg 里的 Ubuntu 24.04）。没有 Wine，也没有 `kernel32.dll`：Win32 函数编进了程序里。*
+
 ## 猫包和菲猫包
 
 移植老程序时攒下来的、别的程序也用得上的代码，收在同一个作者的两个包里。
 
 **猫包是怎么来的。** 作者在移植一款叫 Consed 的生物信息软件（做 DNA 序列收尾的），它也用 Motif，本来打算移植到 Qt 6 就收手。后来想到：能不能用微软的编译器（MSVC）直接编 Motif，连 X server 都不要？缺什么就补什么，一路补下来就成了猫包。Consed 是学术授权，不能公开展示；XEphem 是开源的，也用 Motif，所以选它来展示猫包能做什么。
 
-作者还把 Vital 合成器搬到了 Qt 6。Vital 是用 JUCE 写的，JUCE 有而 Qt 没有的东西，就让 Claude 用 C++17 实现出来，这就是 `cowkit_juce`。然后就一发不可收拾了：下一步想把纯 Win32 程序直接搬到 Linux 和安卓，不用 Wine。这就是 `cowkit_winapi`，现在正在补 Win32 的 API。
+作者还把 Vital 合成器搬到了 Qt 6。Vital 是用 JUCE 写的，JUCE 有而 Qt 没有的东西，就让 Claude 用 C++17 实现出来，这就是 `cowkit_juce`。然后就一发不可收拾了：下一步反过来，把纯 Win32 程序直接搬到 Linux，不用 Wine。这就是 `cowkit_winapi`，已经能用了：XEphem 的 Win32 版用同一份源码在 Linux 上跑，不要 Qt、Wine、Motif。安卓以后再说。
 
-**猫包 CowKit**（MIT）收的是别的界面库和系统有、而你手上这套没有的东西。0.38.00 就在这个仓库里：[`third_party/cowkit_0.38.00`](third_party/cowkit_0.38.00/README.zh-CN.md)，它自己的仓库是 [forrestcowcat/cowkit](https://github.com/forrestcowcat/cowkit)。
+**猫包 CowKit**（MIT）收的是别的界面库和系统有、而你手上这套没有的东西。0.39.03 就在这个仓库里：[`third_party/cowkit_0.39.03`](third_party/cowkit_0.39.03/README.zh-CN.md)，它自己的仓库是 [forrestcowcat/cowkit](https://github.com/forrestcowcat/cowkit)。
 
 | 部分 | 能干什么 | XEphem 用在哪 |
 |---|---|---|
@@ -21,7 +27,7 @@
 | `cowkit_motif` | 给原生 Win32 程序的 Motif 画图区、刻度条、滚动窗口、FIFO，X 资源文件，主题；另一半给 Qt 程序用 | 纯 Win32 版 |
 | `win32rhi` | 不要 Qt，用 Direct3D 11 / 12 / 9、OpenGL、Vulkan 或 OpenGL ES 把画面送上窗口 | Windows 上两版都用得到 |
 | `cowkit_posix` | Windows 缺的 Unix 头文件和函数：文件、进程、信号、线程 | Windows 上两版都用 |
-| `cowkit_winapi`（YOURS） | Win32 程序不改源码，重新编译到 Linux 和安卓。**还没做完**：窗口、消息、画图有了，演示程序 `hellowin` 在 Linux 上能开两个收鼠标键盘的窗口；控件、菜单、对话框还没有 | 现在没用。以后靠它把纯 Win32 版搬到 Linux（不经过 Wine）和安卓 |
+| `cowkit_winapi`（YOURS：Your Old USER32, Recompiled from Source） | Linux 上的 Win32 API 库：Win32 程序重新编译，就是普通的 Linux 程序。窗口、消息、GDI、控件、菜单、对话框、资源都有；选文件、开链接用系统自己的。靠它跑起来的有两个：XEphem 和 Nestopia 1.40 原版。还没有：打印、中日文输入法、安卓 | Linux 上的纯 Win32 版 |
 | `cowkit_juce` | 给 Qt 6 用的 JUCE 控件、排字、MIDI、音频类 | 没用 |
 | `cowkit_originals` | 主题、性能显示、HDR、打包脚本，还有 Qt 程序上安卓要的桌面和触摸 | 没用 |
 | `cowkit_win32` | Windows XP 缺的函数，让新编的程序能在 XP 上启动 | 没用 |
@@ -40,6 +46,9 @@
     cd build && ctest --output-on-failure && cd ..
     ./run.sh
 
+## 在 Linux 上编 Win32 界面（不要 Qt、Wine、Motif）
+编法、打包、测过什么见 [YOURS_ON_LINUX.md](YOURS_ON_LINUX.md)。
+
 ## 自动界面测试
     apt install -y xvfb xdotool x11-utils imagemagick
     python3 tests/gui_test.py
@@ -51,7 +60,7 @@ run.sh 用 TELHOME 环境变量把数据目录指到本目录的 GUI/xephem（13
 Windows 见下面的"在 Windows 上编"（10 起，走猫包）。
 
 ## 在猫包上编（Qt 6，不要 X server）
-界面还是原版 Motif，代码一行不改；底下的 libX11 换成猫包的 cowkit_x11（Qt 6 画），Xt、Xmu、Motif 从源码编在它上面，跟 Consed 的 Motif 线一个做法。源码都在 third_party/：cowkit_0.38.00（猫包，48 起：Forrest 给的 0.37.35.00 加上这边的修复，见它的 CHANGES；39 到 47 是 0.37.30），x11/ 和 motif/（取自 Consed qt3b_m7_01）。做法在 cowkit/cowkit.cmake。
+界面还是原版 Motif，代码一行不改；底下的 libX11 换成猫包的 cowkit_x11（Qt 6 画），Xt、Xmu、Motif 从源码编在它上面，跟 Consed 的 Motif 线一个做法。源码都在 third_party/：cowkit_0.39.03（猫包，48 起：Forrest 给的 0.37.35.00 加上这边的修复，见它的 CHANGES；39 到 47 是 0.37.30），x11/ 和 motif/（取自 Consed qt3b_m7_01）。做法在 cowkit/cowkit.cmake。
 
     apt install -y build-essential cmake ninja-build qt6-base-dev libssl-dev
     cmake -S . -B build_ck -G Ninja -DXEPHEM_COWKIT=ON 2>&1 | tee configure_ck.log
@@ -201,7 +210,7 @@ Spotify 只能跳过去播，没法在 Motif 窗口里内嵌：它的嵌入播�
 | data | 星表、天体数据库、表达式、时间、文件路径；host.h 是对界面的全部要求 | 不能 |
 | GUI/xephem | Motif 界面；host_motif.cpp 是唯一两边都认识的文件 | 能 |
 | libjpegd、libpng、libz | 第三方 C，原样 | - |
-| third_party | 猫包 cowkit_0.38.00、libX11 / Xt / Xmu 源码（x11）、Motif 2.3.8（motif），只在 XEPHEM_COWKIT=ON 时编 | - |
+| third_party | 猫包 cowkit_0.39.03、libX11 / Xt / Xmu 源码（x11）、Motif 2.3.8（motif），只在 XEPHEM_COWKIT=ON 时编 | - |
 | cowkit | 猫包那条编法（cowkit.cmake、Linux 用的 config.h、Xlib 的 locale 和 XKeysymDB） | - |
 
 "不能"由 ctest 的 layers_have_no_gui 检查（禁 Xm、X11、Qt、windows.h、xephem.h）。

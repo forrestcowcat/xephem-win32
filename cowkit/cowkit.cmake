@@ -1,11 +1,11 @@
 # XEPHEM_COWKIT=ON: the same Motif program with no X server -- libX11 is CowKit's cowkit_x11
 # (Qt 6 underneath), Xt / Xmu / Motif are built here from source on top of it, as the user's
-# Consed Motif line does.  Sources: third_party/ (cowkit_0.38.00; x11/ and motif/ from Consed
+# Consed Motif line does.  Sources: third_party/ (cowkit_0.39.03; x11/ and motif/ from Consed
 # qt3b_m7_01).  requested by Forrest Cowcat.
 # [patched] 10: included once (on Windows the top CMakeLists does it first, for the POSIX prelude)
 include_guard(GLOBAL)
 set(XEPHEM_TP ${CMAKE_SOURCE_DIR}/third_party)
-set(XEPHEM_COWKIT_DIR ${XEPHEM_TP}/cowkit_0.38.00)
+set(XEPHEM_COWKIT_DIR ${XEPHEM_TP}/cowkit_0.39.03)
 include(${CMAKE_CURRENT_LIST_DIR}/xlibs_sources.cmake)
 
 set(COWKIT_JUCE OFF CACHE BOOL "" FORCE)

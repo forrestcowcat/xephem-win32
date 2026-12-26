@@ -1,0 +1,4 @@
+menu tree state radio OK
+cursor accelerator OK
+dialog tab escape enter OK
+PASS menu_test

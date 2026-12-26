@@ -15,7 +15,7 @@
 /* winopen.h: [patched] 10 -- Windows only (winopen.cpp), requested by Forrest Cowcat */
 #ifndef WINOPEN_H
 #define WINOPEN_H
-#ifdef _WIN32
+#if defined(_WIN32) || defined(XEPHEM_YOURS)
 extern int xe_shell_open (const char *what);		/* 0 if Windows opened it */
 extern int xe_has_url_handler (const char *scheme);	/* e.g. "spotify" */
 #endif

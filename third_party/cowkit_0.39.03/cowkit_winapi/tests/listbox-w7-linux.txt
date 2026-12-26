@@ -1,0 +1,5 @@
+strings exact wrap OK
+single multiple silent OK
+NOSEL current=-1 changes=0
+top extent scroll OK
+PASS listbox_test

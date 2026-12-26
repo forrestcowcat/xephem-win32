@@ -17,13 +17,14 @@
  * version's.  So when TELHOME is not given, look for the data around xephem.exe and set it.  When
  * there is none, all is as before.  Both programs use it; apart from the X headers, as winopen.cpp.
  */
-#ifdef _WIN32
+#if defined(_WIN32) || defined(XEPHEM_YOURS)
 #include <stdlib.h>
 #include <string>
 #include <windows.h>
 
 #include "finddata.h"
 
+#ifdef _WIN32
 /* s with / for \ in the characters getenv and fopen use, "" if it has others */
 static std::string
 narrow (std::wstring s)
@@ -42,13 +43,24 @@ narrow (std::wstring s)
 	return (a);
 }
 
+#else
+static std::string
+narrow (std::wstring s)
+{
+	std::string a (s.size()*4 + 1, 0);
+	int n = WideCharToMultiByte (CP_UTF8, 0, s.c_str(), -1, &a[0], (int)a.size(), NULL, NULL);
+	a.resize (n > 0 ? n - 1 : 0);
+	return (a);
+}
+#endif
+
 void
 xe_find_data ()
 {
 	/* the folder that has xephem\auxil, from xephem.exe's: a release (xephem\ or GUI\xephem\ beside
 	 * the program, or a bin\ beside it), this tree's build\, Visual Studio's build\Release\ */
 	static const wchar_t *const places[] = {L"", L"/GUI", L"/..", L"/../GUI", L"/../../GUI"};
-	wchar_t exe[4096], full[4096], brief[4096];
+	wchar_t exe[4096], full[4096];
 
 	if (getenv ("TELHOME"))
 	    return;
@@ -66,11 +78,14 @@ xe_find_data ()
 	    if (GetFileAttributesW ((d + L"/xephem/auxil/xephem_sites").c_str()) == INVALID_FILE_ATTRIBUTES)
 		continue;
 	    std::string a = narrow (d);
+#ifdef _WIN32
 	    if (a.empty()) {		/* a folder name this code page can not write: its 8.3 name */
+		wchar_t brief[4096];
 		n = GetShortPathNameW (full, brief, 4096);
 		if (n > 0 && n < 4096)
 		    a = narrow (brief);
 	    }
+#endif
 	    if (a.empty())
 		continue;
 	    (void) setenv ("TELHOME", a.c_str(), 1);
