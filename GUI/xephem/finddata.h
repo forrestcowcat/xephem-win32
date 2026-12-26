@@ -15,7 +15,7 @@
 /* finddata.h: 74 -- Windows only (finddata.cpp), requested by Forrest Cowcat */
 #ifndef FINDDATA_H
 #define FINDDATA_H
-#ifdef _WIN32
+#if defined(_WIN32) || defined(XEPHEM_YOURS)
 extern void xe_find_data (void);	/* before the resources are read */
 #endif
 #endif

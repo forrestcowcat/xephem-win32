@@ -1,0 +1,18 @@
+subclass OK
+insert: n-102 n-102 n-102
+select 1: 1:0>3
+select 2: 1:3>1 1:1>0 2:0>3
+not allowed:
+Return: n-4
+report view OK
+insert with boxes: n-102 0:0>1000 n-102 1:0>1000
+check 1: 1:1000>2000
+delete one: n-103
+delete all: n-104 n-103
+check boxes OK
+select 103: 103:0>3
+select none: -1:3>0
+owner data OK
+progress, tip OK
+DrawText OK
+PASS common_test

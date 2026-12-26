@@ -17,7 +17,7 @@
  * a spotify: link in Spotify).  Kept apart from the X headers: windows.h and Xlib share names.
  * On other systems the callers fork a shell as before and this file is empty.
  */
-#ifdef _WIN32
+#if defined(_WIN32) || defined(XEPHEM_YOURS)	/* the Win32 interface on Linux: CowKit's cowkit_winapi */
 #undef NOGDI	/* [patched] 11: the build sets NOGDI for astro.h's FIXED; this file has no astro.h */
 #include <string.h>
 #include <string>
@@ -31,6 +31,11 @@ xe_shell_open (const char *what)
 {
 	std::string w = what ? what : "";
 
+#ifndef _WIN32
+	std::wstring u (w.size() + 1, 0);
+	MultiByteToWideChar (CP_UTF8, 0, w.c_str(), -1, &u[0], (int)u.size());
+	return ((INT_PTR)ShellExecuteW (NULL, L"open", u.c_str(), NULL, NULL, SW_SHOWNORMAL) > 32 ? 0 : -1);
+#else
 	/* a file path (not a link): Windows' own separators */
 	if (w.find ("://") == std::string::npos && w.compare (0, 8, "spotify:") != 0)
 	    for (char &c : w)
@@ -38,16 +43,22 @@ xe_shell_open (const char *what)
 		    c = '\\';
 	HINSTANCE h = ShellExecuteA (NULL, "open", w.c_str(), NULL, NULL, SW_SHOWNORMAL);
 	return ((INT_PTR)h > 32 ? 0 : -1);
+#endif
 }
 
 int
 xe_has_url_handler (const char *scheme)
 {
+#ifndef _WIN32
+	(void) scheme;		/* no registry: the https page does as well */
+	return (0);
+#else
 	HKEY k;
 
 	if (RegOpenKeyExA (HKEY_CLASSES_ROOT, scheme, 0, KEY_READ, &k) != ERROR_SUCCESS)
 	    return (0);
 	RegCloseKey (k);
 	return (1);
+#endif
 }
 #endif

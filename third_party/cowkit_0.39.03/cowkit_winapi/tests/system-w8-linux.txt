@@ -1,0 +1,5 @@
+strings OK
+names, locks, clock OK
+rectangles, screen OK
+screen DC, text, edge OK
+PASS system_test

@@ -1,0 +1,77 @@
+/*
+ * CowKit Copyright (c) 2026 Forrest Cowcat. MIT License (see LICENSE).
+ * 兽人ID(ORCID): https://orcid.org/0000-0001-6239-5720
+ * YOURS (cowkit_winapi), requested by Forrest Cowcat. Source-level Win32 subset.
+ *
+ * 如果我是dj 你会爱我吗
+ * If I were a DJ, would you love me?
+ *
+ * @forrestcowcat | Spotify: ... | ASOT 1251: ...
+ * https://open.spotify.com/artist/3eb84Zpkfx3p3G3XPa1Gjz
+ * https://www.youtube.com/watch?v=rkD7QUqlqDw
+ * "To John Ioannidis, your code fire burns forever in this repository."
+ *
+ * Permission is hereby granted, free of charge, to any person obtaining a copy of this software
+ * and associated documentation files, to deal in the software without restriction, subject to
+ * the conditions in LICENSE. THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND.
+ */
+#include <windows.h>
+#include <commctrl.h>
+STRINGTABLE
+BEGIN
+    100 "Hello"
+    101 "a tab\tand 1"
+END
+200 RCDATA BEGIN "bytes", 0x1234 END
+FILES THING BEGIN "named" END
+300 MENU
+BEGIN
+    POPUP "&File"
+    BEGIN
+        MENUITEM "&Open\tCtrl+O", 301
+        MENUITEM SEPARATOR
+        MENUITEM "&Grey", 302, GRAYED
+        POPUP "&More"
+        BEGIN
+            MENUITEM "&Deep", 303, CHECKED
+        END
+    END
+    MENUITEM "&Help", 304
+END
+400 ACCELERATORS
+BEGIN
+    "O", 301, VIRTKEY, CONTROL
+    VK_F4, 304, VIRTKEY, ALT
+END
+500 DIALOGEX 10, 20, 200, 100
+STYLE DS_SETFONT | DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "Template"
+FONT 8, "MS Shell Dlg", 400, 0, 1
+BEGIN
+    GROUPBOX "Box", -1, 5, 5, 190, 60
+    EDITTEXT 501, 10, 20, 60, 14, ES_AUTOHSCROLL
+    CONTROL "Check", 502, "Button", BS_AUTOCHECKBOX | WS_TABSTOP, 10, 40, 50, 10
+    CONTROL "", 503, "msctls_trackbar32", TBS_BOTH | TBS_NOTICKS | WS_TABSTOP, 80, 20, 60, 14
+    DEFPUSHBUTTON "OK", IDOK, 40, 75, 50, 14
+    PUSHBUTTON "Cancel", IDCANCEL, 100, 75, 50, 14
+END
+1 VERSIONINFO
+FILEVERSION 1,40,0,1
+PRODUCTVERSION 1,40,0,1
+FILEFLAGSMASK 0x3fL
+FILEOS 0x40004L
+FILETYPE 1
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "040904b0"
+        BEGIN
+            VALUE "FileVersion", "1.40"
+            VALUE "ProductName", "programs_test"
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x409, 1200
+    END
+END

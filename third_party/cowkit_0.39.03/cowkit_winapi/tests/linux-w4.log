@@ -1,0 +1,652 @@
+W4 Linux / direct builds -Wall -Wextra -Werror / ASAN_OPTIONS=detect_leaks=0
+=== qt-regression ===
+== emptywin ==
+== msgtrace ==
+0 W3 WM_NCCREATE 0 0
+0 W3 WM_NCDESTROY 0 0
+0 W4 WM_NCCREATE 0 0
+0 W4 WM_NCCALCSIZE 0 0
+0 W4 WM_CREATE 0 0
+0 W4 WM_DESTROY 0 0
+0 W4 WM_NCDESTROY 0 0
+0 W5 WM_NCCREATE 0 0
+0 W5 WM_NCCALCSIZE 0 0
+0 W5 WM_CREATE 0 0
+0 W5 WM_APP + 2 0 0
+1 W5 WM_DESTROY 0 0
+1 W5 WM_NCDESTROY 0 0
+0 W1 WM_NCCREATE 0 0
+0 W1 WM_NCCALCSIZE 0 0
+0 W1 WM_CREATE 0 0
+0 W2 WM_NCCREATE 0 0
+0 W2 WM_NCCALCSIZE 0 0
+0 W2 WM_CREATE 0 0
+0 W2 WM_SIZE 0 13107520
+0 W2 WM_MOVE 0 1441807
+0 W1 WM_SHOWWINDOW 1 0
+0 W1 WM_WINDOWPOSCHANGING 0 67
+0 W1 WM_SETFOCUS 0 0
+0 W1 WM_ERASEBKGND 0 0
+0 W1 WM_WINDOWPOSCHANGED 0 67
+0 W1 WM_SIZE 0 13107520
+0 W1 WM_MOVE 0 1441807
+0 W2 WM_SHOWWINDOW 1 0
+0 W2 WM_WINDOWPOSCHANGING 0 87
+0 W1 WM_ERASEBKGND 0 0
+0 W2 WM_WINDOWPOSCHANGED 0 87
+0 W1 WM_PAINT 0 0
+0 W2 WM_PAINT 0 0
+1 W2 WM_ERASEBKGND 0 0
+0 W2 WM_WINDOWPOSCHANGING 0 20
+0 W2 WM_NCCALCSIZE 1 0
+0 W1 WM_ERASEBKGND 0 0
+0 W2 WM_WINDOWPOSCHANGED 0 20
+1 W2 WM_MOVE 0 393221
+1 W2 WM_SIZE 0 3276860
+0 W1 WM_PAINT 0 0
+0 W2 WM_PAINT 0 0
+1 W2 WM_ERASEBKGND 0 0
+0 W1 WM_KILLFOCUS 2 0
+0 W2 WM_SETFOCUS 1 0
+This plugin does not support grabbing the mouse
+This plugin does not support grabbing the mouse
+0 W2 WM_CAPTURECHANGED 0 0
+0 W1 WM_APP 0 0
+1 W1 WM_APP + 1 1 2
+0 W1 WM_APP + 1 7 9
+stage: child invalidation
+0 W2 WM_PAINT 0 0
+child rect: 1 2 40 41
+0 W1 WM_WINDOWPOSCHANGING 0 151
+0 W1 WM_WINDOWPOSCHANGED 0 151
+0 W2 WM_KILLFOCUS 0 0
+0 W1 WM_DESTROY 0 0
+0 W2 WM_DESTROY 0 0
+0 W2 WM_NCDESTROY 0 0
+0 W1 WM_NCDESTROY 0 0
+drain: message=32805
+quit: code=17 drained=1 marker=ok
+PASS msgtrace
+== gditest ==
+PASS gditest
+== qt_smoke ==
+This plugin does not support grabbing the mouse
+This plugin does not support grabbing the mouse
+This plugin does not support grabbing the mouse
+This plugin does not support grabbing the mouse
+This plugin does not support grabbing the mouse
+This plugin does not support grabbing the mouse
+This plugin does not support grabbing the mouse
+This plugin does not support grabbing the mouse
+PASS merged paint and client coordinate mapping
+PASS capture transfer, queued coordinates, disable and callback destruction
+PASS W4 host input, checkbox, notifying label and focus
+PASS qt_smoke
+== hellowin ==
+0 W1 WM_NCCREATE 0 0
+0 W1 WM_NCCALCSIZE 0 0
+0 W1 WM_CREATE 0 0
+0 W2 WM_NCCREATE 0 0
+0 W2 WM_NCCALCSIZE 0 0
+0 W2 WM_CREATE 0 0
+0 W2 WM_SIZE 0 13107520
+0 W2 WM_MOVE 0 1441807
+0 W6 WM_NCCREATE 0 0
+0 W6 WM_NCCALCSIZE 0 0
+0 W6 WM_CREATE 0 0
+0 W6 WM_SIZE 0 13107520
+0 W6 WM_MOVE 0 1441807
+0 W1 WM_SHOWWINDOW 1 0
+0 W1 WM_WINDOWPOSCHANGING 0 67
+0 W1 WM_SETFOCUS 0 0
+0 W1 WM_ERASEBKGND 0 0
+0 W1 WM_WINDOWPOSCHANGED 0 67
+0 W1 WM_SIZE 0 13107520
+0 W1 WM_MOVE 0 1441807
+0 W2 WM_SHOWWINDOW 1 0
+0 W2 WM_WINDOWPOSCHANGING 0 87
+0 W1 WM_ERASEBKGND 0 0
+0 W2 WM_WINDOWPOSCHANGED 0 87
+0 W6 WM_SHOWWINDOW 1 0
+0 W6 WM_WINDOWPOSCHANGING 0 87
+0 W1 WM_ERASEBKGND 0 0
+0 W6 WM_WINDOWPOSCHANGED 0 87
+0 W1 WM_KILLFOCUS 2 0
+0 W2 WM_SETFOCUS 1 0
+This plugin does not support grabbing the mouse
+This plugin does not support grabbing the mouse
+This plugin does not support grabbing the mouse
+0 W2 WM_CAPTURECHANGED 0 6
+This plugin does not support grabbing the mouse
+0 W6 WM_CAPTURECHANGED 0 0
+0 W2 WM_CANCELMODE 0 0
+0 W2 WM_KILLFOCUS 0 0
+0 W2 WM_ENABLE 0 0
+0 W2 WM_ENABLE 1 0
+0 W6 WM_SETFOCUS 0 0
+0 W2 WM_APP + 1 11 12
+0 W6 WM_APP + 1 22 23
+0 W1 WM_TIMER 93 0
+0 W6 WM_SHOWWINDOW 0 0
+0 W6 WM_WINDOWPOSCHANGING 0 151
+0 W1 WM_ERASEBKGND 0 0
+0 W6 WM_WINDOWPOSCHANGED 0 151
+0 W6 WM_KILLFOCUS 1 0
+0 W1 WM_SETFOCUS 6 0
+0 W6 WM_DESTROY 0 0
+0 W6 WM_NCDESTROY 0 0
+0 W1 WM_WINDOWPOSCHANGING 0 151
+0 W1 WM_WINDOWPOSCHANGED 0 151
+0 W1 WM_KILLFOCUS 0 0
+0 W1 WM_DESTROY 0 0
+0 W2 WM_DESTROY 0 0
+0 W2 WM_NCDESTROY 0 0
+0 W1 WM_NCDESTROY 0 0
+PASS msgtrace
+PASS A=B left=15 right=9 wheel=720
+PASS coordinate round trip and surviving B wheel=600
+=== qt-ctrl ===
+This plugin does not support grabbing the mouse
+This plugin does not support grabbing the mouse
+WM_COMMAND id=2 code=0 source=2
+This plugin does not support grabbing the mouse
+This plugin does not support grabbing the mouse
+WM_COMMAND id=12 code=0 source=12
+This plugin does not support grabbing the mouse
+This plugin does not support grabbing the mouse
+WM_COMMAND id=5 code=0 source=5
+This plugin does not support grabbing the mouse
+This plugin does not support grabbing the mouse
+WM_COMMAND id=3 code=0 source=3
+This plugin does not support grabbing the mouse
+This plugin does not support grabbing the mouse
+WM_COMMAND id=4 code=0 source=4
+WM_COMMAND id=6 code=0 source=6
+This plugin does not support grabbing the mouse
+This plugin does not support grabbing the mouse
+This plugin does not support grabbing the mouse
+This plugin does not support grabbing the mouse
+WM_COMMAND id=6 code=0 source=6
+WM_COMMAND id=7 code=0 source=7
+This plugin does not support grabbing the mouse
+This plugin does not support grabbing the mouse
+This plugin does not support grabbing the mouse
+This plugin does not support grabbing the mouse
+WM_CTLCOLORSTATIC id=1
+WM_CTLCOLORSTATIC id=2
+WM_CTLCOLORSTATIC id=3
+WM_CTLCOLORSTATIC id=4
+WM_CTLCOLORSTATIC id=5
+WM_CTLCOLORSTATIC id=7
+WM_CTLCOLORSTATIC id=8
+WM_CTLCOLORSTATIC id=9
+WM_DRAWITEM id=10 type=4 action=1 state=0
+WM_DRAWITEM id=11 type=5 action=1 state=0
+WM_CTLCOLORSTATIC id=12
+WM_CTLCOLORSTATIC id=14
+This plugin does not support grabbing the mouse
+WM_DRAWITEM id=10 type=4 action=1 state=17
+This plugin does not support grabbing the mouse
+WM_DRAWITEM id=10 type=4 action=1 state=16
+WM_COMMAND id=10 code=0 source=10
+owner-selected=1
+This plugin does not support grabbing the mouse
+This plugin does not support grabbing the mouse
+WM_COMMAND id=15 code=0 source=15
+PASS controls_test
+WM_COMMAND id=2 code=0 source=2
+WM_COMMAND id=12 code=0 source=12
+WM_COMMAND id=5 code=0 source=5
+WM_COMMAND id=3 code=0 source=3
+WM_COMMAND id=4 code=0 source=4
+WM_COMMAND id=6 code=0 source=6
+WM_COMMAND id=6 code=0 source=6
+WM_COMMAND id=7 code=0 source=7
+WM_CTLCOLORSTATIC id=9
+WM_DRAWITEM id=10 type=4 action=1 state=0
+WM_DRAWITEM id=11 type=5 action=1 state=0
+WM_CTLCOLORSTATIC id=14
+WM_COMMAND id=15 code=0 source=15
+PASS controls_test
+=== qtsan-regression ===
+== emptywin ==
+== msgtrace ==
+0 W3 WM_NCCREATE 0 0
+0 W3 WM_NCDESTROY 0 0
+0 W4 WM_NCCREATE 0 0
+0 W4 WM_NCCALCSIZE 0 0
+0 W4 WM_CREATE 0 0
+0 W4 WM_DESTROY 0 0
+0 W4 WM_NCDESTROY 0 0
+0 W5 WM_NCCREATE 0 0
+0 W5 WM_NCCALCSIZE 0 0
+0 W5 WM_CREATE 0 0
+0 W5 WM_APP + 2 0 0
+1 W5 WM_DESTROY 0 0
+1 W5 WM_NCDESTROY 0 0
+0 W1 WM_NCCREATE 0 0
+0 W1 WM_NCCALCSIZE 0 0
+0 W1 WM_CREATE 0 0
+0 W2 WM_NCCREATE 0 0
+0 W2 WM_NCCALCSIZE 0 0
+0 W2 WM_CREATE 0 0
+0 W2 WM_SIZE 0 13107520
+0 W2 WM_MOVE 0 1441807
+0 W1 WM_SHOWWINDOW 1 0
+0 W1 WM_WINDOWPOSCHANGING 0 67
+0 W1 WM_SETFOCUS 0 0
+0 W1 WM_ERASEBKGND 0 0
+0 W1 WM_WINDOWPOSCHANGED 0 67
+0 W1 WM_SIZE 0 13107520
+0 W1 WM_MOVE 0 1441807
+0 W2 WM_SHOWWINDOW 1 0
+0 W2 WM_WINDOWPOSCHANGING 0 87
+0 W1 WM_ERASEBKGND 0 0
+0 W2 WM_WINDOWPOSCHANGED 0 87
+0 W1 WM_PAINT 0 0
+0 W2 WM_PAINT 0 0
+1 W2 WM_ERASEBKGND 0 0
+0 W2 WM_WINDOWPOSCHANGING 0 20
+0 W2 WM_NCCALCSIZE 1 0
+0 W1 WM_ERASEBKGND 0 0
+0 W2 WM_WINDOWPOSCHANGED 0 20
+1 W2 WM_MOVE 0 393221
+1 W2 WM_SIZE 0 3276860
+0 W1 WM_PAINT 0 0
+0 W2 WM_PAINT 0 0
+1 W2 WM_ERASEBKGND 0 0
+0 W1 WM_KILLFOCUS 2 0
+0 W2 WM_SETFOCUS 1 0
+This plugin does not support grabbing the mouse
+This plugin does not support grabbing the mouse
+0 W2 WM_CAPTURECHANGED 0 0
+0 W1 WM_APP 0 0
+1 W1 WM_APP + 1 1 2
+0 W1 WM_APP + 1 7 9
+stage: child invalidation
+0 W2 WM_PAINT 0 0
+child rect: 1 2 40 41
+0 W1 WM_WINDOWPOSCHANGING 0 151
+0 W1 WM_WINDOWPOSCHANGED 0 151
+0 W2 WM_KILLFOCUS 0 0
+0 W1 WM_DESTROY 0 0
+0 W2 WM_DESTROY 0 0
+0 W2 WM_NCDESTROY 0 0
+0 W1 WM_NCDESTROY 0 0
+drain: message=32805
+quit: code=17 drained=1 marker=ok
+PASS msgtrace
+== gditest ==
+PASS gditest
+== qt_smoke ==
+This plugin does not support grabbing the mouse
+This plugin does not support grabbing the mouse
+This plugin does not support grabbing the mouse
+This plugin does not support grabbing the mouse
+This plugin does not support grabbing the mouse
+This plugin does not support grabbing the mouse
+This plugin does not support grabbing the mouse
+This plugin does not support grabbing the mouse
+PASS merged paint and client coordinate mapping
+PASS capture transfer, queued coordinates, disable and callback destruction
+PASS W4 host input, checkbox, notifying label and focus
+PASS qt_smoke
+== hellowin ==
+0 W1 WM_NCCREATE 0 0
+0 W1 WM_NCCALCSIZE 0 0
+0 W1 WM_CREATE 0 0
+0 W2 WM_NCCREATE 0 0
+0 W2 WM_NCCALCSIZE 0 0
+0 W2 WM_CREATE 0 0
+0 W2 WM_SIZE 0 13107520
+0 W2 WM_MOVE 0 1441807
+0 W6 WM_NCCREATE 0 0
+0 W6 WM_NCCALCSIZE 0 0
+0 W6 WM_CREATE 0 0
+0 W6 WM_SIZE 0 13107520
+0 W6 WM_MOVE 0 1441807
+0 W1 WM_SHOWWINDOW 1 0
+0 W1 WM_WINDOWPOSCHANGING 0 67
+0 W1 WM_SETFOCUS 0 0
+0 W1 WM_ERASEBKGND 0 0
+0 W1 WM_WINDOWPOSCHANGED 0 67
+0 W1 WM_SIZE 0 13107520
+0 W1 WM_MOVE 0 1441807
+0 W2 WM_SHOWWINDOW 1 0
+0 W2 WM_WINDOWPOSCHANGING 0 87
+0 W1 WM_ERASEBKGND 0 0
+0 W2 WM_WINDOWPOSCHANGED 0 87
+0 W6 WM_SHOWWINDOW 1 0
+0 W6 WM_WINDOWPOSCHANGING 0 87
+0 W1 WM_ERASEBKGND 0 0
+0 W6 WM_WINDOWPOSCHANGED 0 87
+0 W1 WM_KILLFOCUS 2 0
+0 W2 WM_SETFOCUS 1 0
+This plugin does not support grabbing the mouse
+This plugin does not support grabbing the mouse
+This plugin does not support grabbing the mouse
+0 W2 WM_CAPTURECHANGED 0 6
+This plugin does not support grabbing the mouse
+0 W6 WM_CAPTURECHANGED 0 0
+0 W2 WM_CANCELMODE 0 0
+0 W2 WM_KILLFOCUS 0 0
+0 W2 WM_ENABLE 0 0
+0 W2 WM_ENABLE 1 0
+0 W6 WM_SETFOCUS 0 0
+0 W2 WM_APP + 1 11 12
+0 W6 WM_APP + 1 22 23
+0 W1 WM_TIMER 93 0
+0 W6 WM_SHOWWINDOW 0 0
+0 W6 WM_WINDOWPOSCHANGING 0 151
+0 W1 WM_ERASEBKGND 0 0
+0 W6 WM_WINDOWPOSCHANGED 0 151
+0 W6 WM_KILLFOCUS 1 0
+0 W1 WM_SETFOCUS 6 0
+0 W6 WM_DESTROY 0 0
+0 W6 WM_NCDESTROY 0 0
+0 W1 WM_WINDOWPOSCHANGING 0 151
+0 W1 WM_WINDOWPOSCHANGED 0 151
+0 W1 WM_KILLFOCUS 0 0
+0 W1 WM_DESTROY 0 0
+0 W2 WM_DESTROY 0 0
+0 W2 WM_NCDESTROY 0 0
+0 W1 WM_NCDESTROY 0 0
+PASS msgtrace
+PASS A=B left=15 right=9 wheel=720
+PASS coordinate round trip and surviving B wheel=600
+=== qtsan-ctrl ===
+This plugin does not support grabbing the mouse
+This plugin does not support grabbing the mouse
+WM_COMMAND id=2 code=0 source=2
+This plugin does not support grabbing the mouse
+This plugin does not support grabbing the mouse
+WM_COMMAND id=12 code=0 source=12
+This plugin does not support grabbing the mouse
+This plugin does not support grabbing the mouse
+WM_COMMAND id=5 code=0 source=5
+This plugin does not support grabbing the mouse
+This plugin does not support grabbing the mouse
+WM_COMMAND id=3 code=0 source=3
+This plugin does not support grabbing the mouse
+This plugin does not support grabbing the mouse
+WM_COMMAND id=4 code=0 source=4
+WM_COMMAND id=6 code=0 source=6
+This plugin does not support grabbing the mouse
+This plugin does not support grabbing the mouse
+This plugin does not support grabbing the mouse
+This plugin does not support grabbing the mouse
+WM_COMMAND id=6 code=0 source=6
+WM_COMMAND id=7 code=0 source=7
+This plugin does not support grabbing the mouse
+This plugin does not support grabbing the mouse
+This plugin does not support grabbing the mouse
+This plugin does not support grabbing the mouse
+WM_CTLCOLORSTATIC id=1
+WM_CTLCOLORSTATIC id=2
+WM_CTLCOLORSTATIC id=3
+WM_CTLCOLORSTATIC id=4
+WM_CTLCOLORSTATIC id=5
+WM_CTLCOLORSTATIC id=7
+WM_CTLCOLORSTATIC id=8
+WM_CTLCOLORSTATIC id=9
+WM_DRAWITEM id=10 type=4 action=1 state=0
+WM_DRAWITEM id=11 type=5 action=1 state=0
+WM_CTLCOLORSTATIC id=12
+WM_CTLCOLORSTATIC id=14
+This plugin does not support grabbing the mouse
+WM_DRAWITEM id=10 type=4 action=1 state=17
+This plugin does not support grabbing the mouse
+WM_DRAWITEM id=10 type=4 action=1 state=16
+WM_COMMAND id=10 code=0 source=10
+owner-selected=1
+This plugin does not support grabbing the mouse
+This plugin does not support grabbing the mouse
+WM_COMMAND id=15 code=0 source=15
+PASS controls_test
+WM_COMMAND id=2 code=0 source=2
+WM_COMMAND id=12 code=0 source=12
+WM_COMMAND id=5 code=0 source=5
+WM_COMMAND id=3 code=0 source=3
+WM_COMMAND id=4 code=0 source=4
+WM_COMMAND id=6 code=0 source=6
+WM_COMMAND id=6 code=0 source=6
+WM_COMMAND id=7 code=0 source=7
+WM_CTLCOLORSTATIC id=9
+WM_DRAWITEM id=10 type=4 action=1 state=0
+WM_DRAWITEM id=11 type=5 action=1 state=0
+WM_CTLCOLORSTATIC id=14
+WM_COMMAND id=15 code=0 source=15
+PASS controls_test
+=== b4desktop ===
+This plugin does not support propagateSizeHints()
+This plugin does not support raise()
+This plugin does not support raise()
+This plugin does not support raise()
+This plugin does not support raise()
+This plugin does not support grabbing the mouse
+This plugin does not support grabbing the mouse
+This plugin does not support grabbing the mouse
+This plugin does not support grabbing the mouse
+This plugin does not support grabbing the mouse
+This plugin does not support grabbing the mouse
+This plugin does not support grabbing the mouse
+This plugin does not support grabbing the mouse
+(haptic click)
+This plugin does not support raise()
+This plugin does not support raise()
+This plugin does not support raise()
+PASS merged paint and client coordinate mapping
+PASS capture transfer, queued coordinates, disable and callback destruction
+PASS W4 host input, checkbox, notifying label and focus
+PASS title drag + coordinates
+PASS direct touch tap + long press
+PASS touchpad two-finger wheel
+PASS qt_smoke
+This plugin does not support propagateSizeHints()
+This plugin does not support raise()
+This plugin does not support raise()
+This plugin does not support raise()
+This plugin does not support raise()
+This plugin does not support grabbing the mouse
+This plugin does not support grabbing the mouse
+This plugin does not support grabbing the mouse
+This plugin does not support grabbing the mouse
+This plugin does not support grabbing the mouse
+This plugin does not support grabbing the mouse
+This plugin does not support grabbing the mouse
+This plugin does not support grabbing the mouse
+(haptic click)
+This plugin does not support raise()
+This plugin does not support raise()
+This plugin does not support raise()
+PASS merged paint and client coordinate mapping
+PASS capture transfer, queued coordinates, disable and callback destruction
+PASS W4 host input, checkbox, notifying label and focus
+PASS title drag + coordinates
+PASS direct touch tap + long press
+PASS touchpad two-finger wheel
+PASS qt_smoke
+This plugin does not support propagateSizeHints()
+This plugin does not support raise()
+This plugin does not support raise()
+This plugin does not support raise()
+This plugin does not support raise()
+This plugin does not support grabbing the mouse
+This plugin does not support grabbing the mouse
+This plugin does not support grabbing the mouse
+This plugin does not support grabbing the mouse
+This plugin does not support grabbing the mouse
+This plugin does not support grabbing the mouse
+This plugin does not support grabbing the mouse
+This plugin does not support grabbing the mouse
+(haptic click)
+This plugin does not support raise()
+This plugin does not support raise()
+This plugin does not support raise()
+PASS merged paint and client coordinate mapping
+PASS capture transfer, queued coordinates, disable and callback destruction
+PASS W4 host input, checkbox, notifying label and focus
+PASS title drag + coordinates
+PASS direct touch tap + long press
+PASS touchpad two-finger wheel
+PASS qt_smoke
+This plugin does not support propagateSizeHints()
+This plugin does not support raise()
+This plugin does not support raise()
+This plugin does not support grabbing the mouse
+This plugin does not support grabbing the mouse
+WM_COMMAND id=2 code=0 source=2
+This plugin does not support grabbing the mouse
+This plugin does not support grabbing the mouse
+WM_COMMAND id=12 code=0 source=12
+This plugin does not support grabbing the mouse
+This plugin does not support grabbing the mouse
+WM_COMMAND id=5 code=0 source=5
+This plugin does not support grabbing the mouse
+This plugin does not support grabbing the mouse
+WM_COMMAND id=3 code=0 source=3
+This plugin does not support grabbing the mouse
+This plugin does not support grabbing the mouse
+WM_COMMAND id=4 code=0 source=4
+WM_COMMAND id=6 code=0 source=6
+This plugin does not support grabbing the mouse
+This plugin does not support grabbing the mouse
+This plugin does not support grabbing the mouse
+This plugin does not support grabbing the mouse
+WM_COMMAND id=6 code=0 source=6
+WM_COMMAND id=7 code=0 source=7
+This plugin does not support grabbing the mouse
+This plugin does not support grabbing the mouse
+This plugin does not support grabbing the mouse
+This plugin does not support grabbing the mouse
+WM_CTLCOLORSTATIC id=1
+WM_CTLCOLORSTATIC id=2
+WM_CTLCOLORSTATIC id=3
+WM_CTLCOLORSTATIC id=4
+WM_CTLCOLORSTATIC id=5
+WM_CTLCOLORSTATIC id=7
+WM_CTLCOLORSTATIC id=8
+WM_CTLCOLORSTATIC id=9
+WM_DRAWITEM id=10 type=4 action=1 state=0
+WM_DRAWITEM id=11 type=5 action=1 state=0
+WM_CTLCOLORSTATIC id=12
+WM_CTLCOLORSTATIC id=14
+This plugin does not support grabbing the mouse
+WM_DRAWITEM id=10 type=4 action=1 state=17
+This plugin does not support grabbing the mouse
+WM_DRAWITEM id=10 type=4 action=1 state=16
+WM_COMMAND id=10 code=0 source=10
+owner-selected=1
+This plugin does not support grabbing the mouse
+This plugin does not support grabbing the mouse
+WM_COMMAND id=15 code=0 source=15
+PASS controls_test
+=== xcb-ctrl ===
+WM_COMMAND id=2 code=0 source=2
+WM_COMMAND id=12 code=0 source=12
+WM_COMMAND id=5 code=0 source=5
+WM_COMMAND id=3 code=0 source=3
+WM_COMMAND id=4 code=0 source=4
+WM_COMMAND id=6 code=0 source=6
+WM_COMMAND id=6 code=0 source=6
+WM_COMMAND id=7 code=0 source=7
+WM_CTLCOLORSTATIC id=9
+WM_DRAWITEM id=10 type=4 action=1 state=0
+WM_DRAWITEM id=11 type=5 action=1 state=0
+WM_CTLCOLORSTATIC id=14
+WM_COMMAND id=15 code=0 source=15
+PASS controls_test
+=== xcbsan-ctrl ===
+WM_COMMAND id=2 code=0 source=2
+WM_COMMAND id=12 code=0 source=12
+WM_COMMAND id=5 code=0 source=5
+WM_COMMAND id=3 code=0 source=3
+WM_COMMAND id=4 code=0 source=4
+WM_COMMAND id=6 code=0 source=6
+WM_COMMAND id=6 code=0 source=6
+WM_COMMAND id=7 code=0 source=7
+WM_CTLCOLORSTATIC id=9
+WM_DRAWITEM id=10 type=4 action=1 state=0
+WM_DRAWITEM id=11 type=5 action=1 state=0
+WM_CTLCOLORSTATIC id=14
+WM_COMMAND id=15 code=0 source=15
+PASS controls_test
+=== xcb-off ===
+SKIP no X server
+=== xcb-software ===
+SKIP no X server
+=== xcbsan-off ===
+SKIP no X server
+=== xcbsan-software ===
+SKIP no X server
+=== audit4 ===
+Exact provider matches 41
+GetDlgItem(HWND__*, int)
+MoveWindow(HWND__*, int, int, int, int, int)
+SetCapture(HWND__*)
+ShowWindow(HWND__*, int)
+GetSysColor(int)
+DeleteObject(void*)
+EnableWindow(HWND__*, int)
+GetDlgCtrlID(HWND__*)
+SelectObject(HDC__*, void*)
+SendMessageW(HWND__*, unsigned int, unsigned long, long)
+SetTextColor(HDC__*, unsigned int)
+UpdateWindow(HWND__*)
+DestroyWindow(HWND__*)
+GetClientRect(HWND__*, RECT*)
+DefWindowProcW(HWND__*, unsigned int, unsigned long, long)
+GetStockObject(int)
+GetWindowTextW(HWND__*, wchar_t*, int)
+InvalidateRect(HWND__*, RECT const*, int)
+ReleaseCapture()
+SetWindowTextW(HWND__*, wchar_t const*)
+CreateWindowExW(unsigned int, wchar_t const*, wchar_t const*, unsigned int, int, int, int, int, HWND__*, HMENU__*, HINSTANCE__*, void*)
+IsWindowVisible(HWND__*)
+CreateDIBSection(HDC__*, BITMAPINFO const*, unsigned int, void**, void*, unsigned int)
+GetModuleHandleW(wchar_t const*)
+GetSysColorBrush(int)
+RegisterClassExW(WNDCLASSEXW const*)
+CreateCompatibleDC(HDC__*)
+CreateCompatibleBitmap(HDC__*, int, int)
+GetDC(HWND__*)
+BitBlt(HDC__*, int, int, int, int, HDC__*, int, int, unsigned int)
+DeleteDC(HDC__*)
+FillRect(HDC__*, RECT const*, HBRUSH__*)
+GdiFlush()
+GetPixel(HDC__*, int, int)
+IsWindow(HWND__*)
+DrawTextW(HDC__*, wchar_t const*, int, RECT*, unsigned int)
+ReleaseDC(HWND__*, HDC__*)
+SetBkMode(HDC__*, int)
+yours::pointerMessage(HWND__*, unsigned int, POINT)
+yours::acceptsPointerFocus(HWND__*)
+yours::hitChild(HWND__*, POINT)
+Other dependencies to review (includes runtime and third-party libraries) 25
+_Unwind_Resume
+std::basic_ios<char, std::char_traits<char> >::operator bool() const
+std::basic_ostream<char, std::char_traits<char> >::write(char const*, long)
+std::basic_ofstream<char, std::char_traits<char> >::close()
+std::basic_ofstream<char, std::char_traits<char> >::basic_ofstream(char const*, std::_Ios_Openmode)
+std::basic_ofstream<char, std::char_traits<char> >::~basic_ofstream()
+std::__throw_bad_alloc()
+std::__throw_length_error(char const*)
+std::__throw_bad_array_new_length()
+operator delete(void*, unsigned long)
+operator new(unsigned long)
+__cxa_begin_catch
+__cxa_end_catch
+__cxa_rethrow
+__gxx_personality_v0
+fprintf
+memcpy
+memmove
+printf
+puts
+setvbuf
+stderr
+stdout
+strcmp
+wcscmp
+Matched symbols still undefined in executable 0
+

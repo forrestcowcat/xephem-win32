@@ -1,0 +1,11 @@
+WM_COMMAND id=2 code=0 source=2
+WM_COMMAND id=12 code=0 source=12
+WM_COMMAND id=5 code=0 source=5
+WM_COMMAND id=3 code=0 source=3
+WM_COMMAND id=4 code=0 source=4
+WM_COMMAND id=6 code=0 source=6
+WM_COMMAND id=6 code=0 source=6
+WM_COMMAND id=7 code=0 source=7
+WM_COMMAND id=10 code=0 source=10
+WM_COMMAND id=15 code=0 source=15
+PASS controls_test

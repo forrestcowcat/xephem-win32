@@ -1057,3 +1057,15 @@ Forrest 用 MSVC 编 73：两版都编过，ctest 19/19（纯 Win32）和 33/33�
 | 不给 TELHOME 直接开 xephem.exe，设置文件里的 ShareDir 指着不存在的 12 版文件夹（Wine） | 73 弹出和 Forrest 截图一样的错；74 的 Win32 版在 build\、发布包布局、中文文件夹里都能开，Motif 版在 build_motif\ 里能开；给了 TELHOME 的照旧用它；附近没有数据时和以前一样报错 |
 | 猫包 Qt 后端的 Windows 那一半 | 用 Qt 6.8.4 的 Windows 头文件和 MinGW 查过语法 |
 没测的：真 Windows、MSVC 19.52；Windows 上的 Motif + QRhi 版没有编成程序；系统 Motif 版的 view_shots 和 gui_test.py 没有重跑；新小图标在任务栏、资源管理器里的样子；HDR（猫包 0.37.40 起最亮只到 SDR 白的 2 倍）。
+
+# 74 之后：猫包换成 0.39.03，Win32 界面能在 Linux 上编（2026-12-26）
+版本号没变，还是 4.3.0.74；data/ 没动。
+
+| 测试 | 结果 |
+|---|---|
+| 从头编：Linux 的 Win32 界面（cowkit_winapi，xcb）、Linux 系统 Motif、MinGW 的 Win32 + WIN32RHI、MinGW 的 Motif + WIN32RHI | 都成。Win32 的两种 0 警告；系统 Motif 版 4 条，都在 sunmenu.cpp（这次没动它）；MinGW 的 Motif 版的警告都在第三方 motif、x11 |
+| ctest，Linux 的 Win32 界面 / 系统 Motif 版 | 27/28 / 28/29。没过的都是 imtools_without_gui：空时区那几行，这台机器给出 UTC，期望是空的。换猫包之前的代码在同一台机器上也这样 |
+| ctest，Wine 9，MinGW 的 Win32 版（America/New_York）和 Motif 版 | 各 19/20。astro_regression 的脚本不经过 wine 启动 exe，手动比输出，相同（Win32 版） |
+| deploy_yours.sh | 打出 .tar.gz 和 .deb，tar.gz 那个文件夹里的程序能打开 |
+| 看画面 | Linux 的 Win32 界面：主窗口、View 菜单、Sky View；Wine 里的 Win32 版：主窗口 |
+没测的：MSVC、真 Windows；用 Qt 的版本（猫包 Qt 版、Motif + QRhi）；view_shots.py 和 gui_test.py。
